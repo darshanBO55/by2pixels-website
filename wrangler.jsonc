@@ -1,0 +1,11 @@
+{
+  // Cloudflare Worker that serves this folder as static files (by2pixels.com and www).
+  // Deploy: npx wrangler deploy   (files listed in .assetsignore are not uploaded)
+  "name": "by2pixels-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

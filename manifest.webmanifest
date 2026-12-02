@@ -1,0 +1,13 @@
+{
+  "name": "By2Pixels",
+  "short_name": "By2Pixels",
+  "description": "Website, digital marketing, influencer marketing and AI automation agency in Bengaluru.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#020617",
+  "icons": [
+    { "src": "/assets/img/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

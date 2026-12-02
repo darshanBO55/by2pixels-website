@@ -1,0 +1,9 @@
+.taste-skill/
+.DS_Store
+node_modules/
+.wrangler/
+__pycache__/
+assets/img/logo-b2p.png
+assets/img/logo-b2p-480.png
+assets/img/logo-b2p-light-480.png
+assets/img/chat.jpg

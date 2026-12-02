@@ -1,0 +1,3904 @@
+{
+ "about-us": {
+  "title": "About By2Pixels - Website, Marketing & AI Automation Company",
+  "desc": "By2Pixels is a Bangalore digital company building high-converting websites, marketing campaigns and AI automation systems that help brands grow faster.",
+  "eyebrow": "About By2Pixels",
+  "h1": "We build digital experiences that help businesses grow.",
+  "sub": "By2Pixels combines modern website design, AI automation and smart business systems to help local businesses and growing brands build a stronger digital presence — and save time on repetitive tasks.",
+  "sections": [
+   {
+    "cls": "section-tight",
+    "eyebrow": "Who We Are",
+    "h2": "An online presence should do more than just look good.",
+    "p": "At By2Pixels, we believe your website, marketing and customer communication should actively attract customers, capture leads, automate conversations, and help your business grow — not just sit there looking polished. From creating a high-converting website to automating your WhatsApp conversations, bookings, follow-ups and customer interactions, we build technology that works for your business — even when you're busy.",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "What We Do",
+    "h2": "Websites that convert, and automation that never sleeps.",
+    "p": "",
+    "cards": [
+     [
+      "Websites That Convert",
+      "Modern, professional, fast and fully responsive websites designed around your business and your customers."
+     ],
+     [
+      "AI Automation for Business",
+      "We help businesses automate repetitive tasks and customer interactions using AI-powered systems."
+     ]
+    ],
+    "links": [
+     "website-development.html"
+    ],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "section-tight",
+    "eyebrow": "The Problem We Solve",
+    "h2": "Less manual work. More opportunities.",
+    "p": "Every missed call, unanswered message, forgotten follow-up or empty appointment slot can mean a lost opportunity. That's where By2Pixels comes in. We connect your website, AI, messaging platforms, lead systems and booking processes into a smarter workflow that helps your business respond faster and stay connected with customers.",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Why By2Pixels",
+    "h2": "One partner for every digital channel.",
+    "p": "Instead of managing separate systems for your website, customer communication, bookings and follow-ups, we bring everything together into one streamlined digital ecosystem. We focus on three things.",
+    "cards": [
+     [
+      "Look Better",
+      "Create a professional digital presence that makes your business stand out."
+     ],
+     [
+      "Respond Faster",
+      "Use AI and automation to engage customers whenever they reach out."
+     ],
+     [
+      "Grow Smarter",
+      "Automate repetitive processes so you can spend more time focusing on your business."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "ai-automation": {
+  "title": "AI Automation Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels builds AI chatbots, voice bots and workflow automation that qualify leads, book appointments and automate WhatsApp & Instagram for Bangalore businesses.",
+  "eyebrow": "04 — AI Automation",
+  "h1": "Automation that never clocks out.",
+  "sub": "AI chatbots, voice bots and workflow automation that qualify leads, book appointments, send reminders, chase reviews and reply on WhatsApp & Instagram — instantly, 24/7, without adding headcount.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "04 — Automation",
+    "h2": "AI automation built to save hours, not just look clever.",
+    "p": "By2Pixels designs and deploys AI chatbots, voice bots and workflow automations that plug directly into how your business already runs — qualifying leads, booking appointments, sending reminders, generating reviews and handling WhatsApp & Instagram conversations without a human on the other end. Every automation is measured the same way we measure everything else: hours saved, leads captured, and revenue protected.",
+    "cards": [
+     [
+      "AI Chatbots & Voice Bots",
+      "24/7 website, WhatsApp and phone-call bots that answer questions, capture details and sound like your best rep."
+     ],
+     [
+      "Lead Qualification",
+      "Every inbound lead scored and sorted automatically, so your sales team only calls the ones ready to buy."
+     ],
+     [
+      "Automated Booking Systems",
+      "Calendar-synced booking flows that let customers self-schedule appointments without a single phone call."
+     ],
+     [
+      "Appointment Reminders",
+      "Automatic SMS, WhatsApp and email reminders that cut no-shows without anyone lifting a phone."
+     ],
+     [
+      "Review Generation",
+      "Happy customers automatically prompted for a Google review, right after their best moment with you."
+     ],
+     [
+      "WhatsApp Automation",
+      "Broadcasts, catalogs and instant replies on WhatsApp Business — your busiest channel, fully automated."
+     ],
+     [
+      "Instagram Automation",
+      "Auto-replies to comments and DMs that turn \"link in bio?\" moments into booked leads, instantly."
+     ]
+    ],
+    "links": [
+     "ai-chatbots-voice-bots.html",
+     "lead-qualification.html",
+     "automated-booking-systems.html",
+     "appointment-reminders.html",
+     "review-generation.html",
+     "whatsapp-automation.html",
+     "instagram-automation.html"
+    ],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Built For",
+    "h2": "High-volume, high-repetition businesses",
+    "p": "If your team answers the same five questions all day, our automations were built for you.",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": [
+     "If your team answers the same five questions all day, our automations were built for you."
+    ]
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deploy AI automation",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Discovery & Mapping",
+      "We map your existing calls, DMs, bookings and follow-ups to find the repetitive touchpoints worth automating first."
+     ],
+     [
+      "Bot & Flow Design",
+      "Conversation scripts, voice prompts and decision flows written around your actual sales and service process — not a generic template."
+     ],
+     [
+      "Integration",
+      "Connected directly to your calendar, CRM, WhatsApp Business API, Instagram DMs and phone lines."
+     ],
+     [
+      "Testing & Training",
+      "Real conversations tested end-to-end and refined before a single customer sees it live."
+     ],
+     [
+      "Launch & Monitor",
+      "Live automation with ongoing monitoring, retraining and a plain-language report on what it's saving you."
+     ]
+    ],
+    "paras": [
+     "We map your existing calls, DMs, bookings and follow-ups to find the repetitive touchpoints worth automating first.",
+     "Conversation scripts, voice prompts and decision flows written around your actual sales and service process — not a generic template.",
+     "Connected directly to your calendar, CRM, WhatsApp Business API, Instagram DMs and phone lines.",
+     "Real conversations tested end-to-end and refined before a single customer sees it live.",
+     "Live automation with ongoing monitoring, retraining and a plain-language report on what it's saving you."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "ai-chatbots-voice-bots": {
+  "title": "AI Chatbots & Voice Bots Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels builds AI chatbots and voice bots for websites, WhatsApp and phone lines — answering questions, capturing leads and booking appointments 24/7.",
+  "eyebrow": "AI Automation — AI Chatbots & Voice Bots",
+  "h1": "Bots that sound like your best rep, not a robot.",
+  "sub": "AI chatbots and voice bots deployed across your website, WhatsApp and phone lines — trained on your business, your tone and your FAQs, answering instantly at any hour.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "AI Chatbots & Voice Bots",
+    "h2": "Every conversation answered, day or night.",
+    "p": "Most leads are lost in the minutes between an enquiry and a human reply. By2Pixels builds AI chatbots for your website and WhatsApp, and AI voice bots for your phone lines, trained on your actual products, pricing and process — so every visitor gets an instant, accurate answer instead of a missed call or an unread message.",
+    "cards": [
+     [
+      "Custom-Trained Scripts",
+      "Every bot is scripted on your actual FAQs, pricing, tone of voice and edge cases — not a generic template."
+     ],
+     [
+      "Website Chat Widget",
+      "An embedded chat widget that greets visitors, answers questions and hands off warm leads to your team."
+     ],
+     [
+      "Live Voice Bots",
+      "Natural-sounding AI voice agents that answer inbound calls, take messages and route urgent calls to a human."
+     ],
+     [
+      "Human Hand-off",
+      "Bots recognise when a conversation needs a person and escalate seamlessly, with full context passed along."
+     ],
+     [
+      "Conversation Analytics",
+      "See exactly what customers are asking, where bots succeed, and where scripts need refining."
+     ],
+     [
+      "Continuous Retraining",
+      "Bots are reviewed and retrained on real conversations so accuracy improves every month."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deploy it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Script & Flow Design",
+      "We write the conversation flows and voice prompts around your real sales and support process."
+     ],
+     [
+      "Knowledge Base Setup",
+      "Your products, pricing, policies and FAQs are structured into the bot's training data."
+     ],
+     [
+      "Channel Deployment",
+      "The bot goes live on your website, WhatsApp Business number and/or phone lines."
+     ],
+     [
+      "Live Testing",
+      "Real test conversations before your first customer ever talks to it."
+     ],
+     [
+      "Monitor & Improve",
+      "Ongoing review of transcripts to sharpen accuracy and catch new questions."
+     ]
+    ],
+    "paras": [
+     "We write the conversation flows and voice prompts around your real sales and support process.",
+     "Your products, pricing, policies and FAQs are structured into the bot's training data.",
+     "The bot goes live on your website, WhatsApp Business number and/or phone lines.",
+     "Real test conversations before your first customer ever talks to it.",
+     "Ongoing review of transcripts to sharpen accuracy and catch new questions."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More AI Automation",
+    "h2": "Explore the rest of the automation suite",
+    "p": "",
+    "cards": [
+     [
+      "Lead Qualification",
+      "Every inbound enquiry — form, call, WhatsApp or DM — automatically scored, qualified and routed, so your…"
+     ],
+     [
+      "Automated Booking Systems",
+      "Calendar-synced booking flows on your website and WhatsApp that let customers pick a slot, confirm and…"
+     ],
+     [
+      "Appointment Reminders",
+      "Automatic SMS, WhatsApp and email reminders sent at exactly the right moments before every appointment —…"
+     ],
+     [
+      "Review Generation",
+      "Automated review requests sent at exactly the right moment — right after a great experience — so your Google…"
+     ],
+     [
+      "WhatsApp Automation",
+      "WhatsApp Business API automation that replies instantly, shares your catalog, sends broadcasts and books…"
+     ],
+     [
+      "Instagram Automation",
+      "Automated Instagram replies that turn \"price?\" comments and DM enquiries into captured leads the moment they…"
+     ]
+    ],
+    "links": [
+     "lead-qualification.html",
+     "automated-booking-systems.html",
+     "appointment-reminders.html",
+     "review-generation.html",
+     "whatsapp-automation.html",
+     "instagram-automation.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "analytics-reporting": {
+  "title": "Marketing Analytics & Reporting Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels sets up clear marketing analytics and monthly reporting dashboards in Bangalore — tracking traffic, leads and ROI in plain numbers.",
+  "eyebrow": "Digital Marketing — Analytics & Reporting",
+  "h1": "Know exactly what your marketing is actually doing.",
+  "sub": "Clear monthly dashboards tracking traffic, leads and ROI — no jargon, no vanity metrics, just numbers that tell you what to do next.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Analytics & Reporting",
+    "h2": "Reporting built to answer one question: is this working?",
+    "p": "Most marketing reports are a wall of charts nobody reads. By2Pixels sets up analytics tracking and dashboards built around the handful of numbers that actually matter to your business — traffic, leads, cost per acquisition and revenue — reported in plain language every month.",
+    "cards": [
+     [
+      "Analytics & Tag Setup",
+      "Google Analytics, conversion tracking and tag management configured correctly from day one."
+     ],
+     [
+      "Custom Dashboards",
+      "A single dashboard pulling together every channel, instead of five disconnected logins."
+     ],
+     [
+      "Attribution Modeling",
+      "Clarity on which channels are actually driving results, not just getting the last click."
+     ],
+     [
+      "Monthly Performance Reports",
+      "Plain-language monthly reports your whole team can actually understand."
+     ],
+     [
+      "Conversion Rate Analysis",
+      "Funnel analysis that finds exactly where visitors are dropping off."
+     ],
+     [
+      "Data-Backed Recommendations",
+      "Every report ends with clear next steps, not just numbers."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Analytics & Tracking Audit",
+      "A review of your current tracking setup and gaps."
+     ],
+     [
+      "Dashboard Setup",
+      "A single reporting view built around your key metrics."
+     ],
+     [
+      "Attribution Modeling",
+      "Clarity on which channels deserve credit for results."
+     ],
+     [
+      "Monthly Reporting Cadence",
+      "A consistent, plain-language report delivered every month."
+     ],
+     [
+      "Ongoing Optimization Recommendations",
+      "Clear next steps based on what the data is showing."
+     ]
+    ],
+    "paras": [
+     "A review of your current tracking setup and gaps.",
+     "A single reporting view built around your key metrics.",
+     "Clarity on which channels deserve credit for results.",
+     "A consistent, plain-language report delivered every month.",
+     "Clear next steps based on what the data is showing."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Digital Marketing",
+    "h2": "Explore the rest of the digital marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "SEO Services",
+      "On-page, technical and off-page SEO built to win qualified organic traffic — the kind that keeps showing up…"
+     ],
+     [
+      "Google & Meta Ads",
+      "Performance-driven Google and Meta Ads campaigns built around cost-per-acquisition and return on ad spend —…"
+     ],
+     [
+      "Social Media Marketing",
+      "Content calendars, community management and platform-native creative that keeps your brand active daily — not…"
+     ],
+     [
+      "LinkedIn & B2B Marketing",
+      "High-value lead generation for long sales cycles through LinkedIn Ads, content and account-based outreach —…"
+     ],
+     [
+      "Email & CRM Marketing",
+      "Automated lifecycle emails and CRM flows that turn one-time buyers into repeat customers — without you…"
+     ]
+    ],
+    "links": [
+     "seo-services.html",
+     "google-meta-ads.html",
+     "social-media-marketing.html",
+     "linkedin-b2b-marketing.html",
+     "email-crm-marketing.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "appointment-reminders": {
+  "title": "Automated Appointment Reminder System - By2Pixels Bangalore",
+  "desc": "By2Pixels sets up automated SMS, WhatsApp and email appointment reminders that cut no-shows without anyone on your team lifting a phone.",
+  "eyebrow": "AI Automation — Appointment Reminders",
+  "h1": "No-shows are a solved problem.",
+  "sub": "Automatic SMS, WhatsApp and email reminders sent at exactly the right moments before every appointment — cutting no-shows without anyone on your team lifting a phone.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Appointment Reminders",
+    "h2": "Reminders that run themselves, every single booking.",
+    "p": "By2Pixels sets up automated reminder sequences triggered the moment an appointment is booked — a confirmation, a day-before nudge, and a same-day reminder, sent automatically over SMS, WhatsApp or email. Customers can confirm or reschedule with one tap, and your front desk stops making reminder calls entirely.",
+    "cards": [
+     [
+      "Multi-Stage Reminders",
+      "Confirmation, day-before and same-day reminders sent automatically at the right intervals."
+     ],
+     [
+      "SMS, WhatsApp & Email",
+      "Reminders sent across whichever channel your customers actually respond to."
+     ],
+     [
+      "One-Tap Confirm or Reschedule",
+      "Customers confirm, cancel or reschedule directly from the reminder — no phone call required."
+     ],
+     [
+      "Waitlist Auto-Fill",
+      "Cancelled slots automatically offered to the next person on your waitlist."
+     ],
+     [
+      "No-Show Follow-Up",
+      "Automatic re-engagement messages sent to anyone who misses their slot."
+     ],
+     [
+      "No-Show Reporting",
+      "Clear monthly numbers on show-up rates before and after automation."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deploy it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Map Your Appointment Flow",
+      "We look at your current no-show rate and where reminders are missing today."
+     ],
+     [
+      "Design the Reminder Sequence",
+      "Timing and channel mix built around what your customers actually respond to."
+     ],
+     [
+      "Connect to Your Booking System",
+      "Reminders trigger automatically from your calendar or booking platform."
+     ],
+     [
+      "Test the Full Journey",
+      "Every stage tested end-to-end, including reschedule and cancellation paths."
+     ],
+     [
+      "Launch & Track",
+      "Live reminders with monthly reporting on no-show rate improvement."
+     ]
+    ],
+    "paras": [
+     "We look at your current no-show rate and where reminders are missing today.",
+     "Timing and channel mix built around what your customers actually respond to.",
+     "Reminders trigger automatically from your calendar or booking platform.",
+     "Every stage tested end-to-end, including reschedule and cancellation paths.",
+     "Live reminders with monthly reporting on no-show rate improvement."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More AI Automation",
+    "h2": "Explore the rest of the automation suite",
+    "p": "",
+    "cards": [
+     [
+      "AI Chatbots & Voice Bots",
+      "AI chatbots and voice bots deployed across your website, WhatsApp and phone lines — trained on your business,…"
+     ],
+     [
+      "Lead Qualification",
+      "Every inbound enquiry — form, call, WhatsApp or DM — automatically scored, qualified and routed, so your…"
+     ],
+     [
+      "Automated Booking Systems",
+      "Calendar-synced booking flows on your website and WhatsApp that let customers pick a slot, confirm and…"
+     ],
+     [
+      "Review Generation",
+      "Automated review requests sent at exactly the right moment — right after a great experience — so your Google…"
+     ],
+     [
+      "WhatsApp Automation",
+      "WhatsApp Business API automation that replies instantly, shares your catalog, sends broadcasts and books…"
+     ],
+     [
+      "Instagram Automation",
+      "Automated Instagram replies that turn \"price?\" comments and DM enquiries into captured leads the moment they…"
+     ]
+    ],
+    "links": [
+     "ai-chatbots-voice-bots.html",
+     "lead-qualification.html",
+     "automated-booking-systems.html",
+     "review-generation.html",
+     "whatsapp-automation.html",
+     "instagram-automation.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "automated-booking-systems": {
+  "title": "Automated Booking System Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels builds automated, calendar-synced booking systems that let customers self-schedule appointments on your website and WhatsApp — no phone calls needed.",
+  "eyebrow": "AI Automation — Automated Booking Systems",
+  "h1": "Let customers book themselves — any hour, any day.",
+  "sub": "Calendar-synced booking flows on your website and WhatsApp that let customers pick a slot, confirm and reschedule without a single call to your front desk.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Automated Booking Systems",
+    "h2": "Booking that runs itself, even when you're closed.",
+    "p": "By2Pixels builds self-service booking systems directly synced to your real calendar — so customers see only genuinely open slots, book instantly, and get automatic confirmations. Your team stops playing phone tag and starts seeing a full calendar without lifting a finger.",
+    "cards": [
+     [
+      "Live Calendar Sync",
+      "Slots reflect your real-time availability across staff, rooms or resources — no double-bookings."
+     ],
+     [
+      "Website & WhatsApp Booking",
+      "Customers can book directly from your site or straight inside a WhatsApp conversation."
+     ],
+     [
+      "Instant Confirmations",
+      "Automatic confirmation messages the moment a slot is booked, with all the details attached."
+     ],
+     [
+      "Self-Serve Rescheduling",
+      "Customers can reschedule or cancel themselves through a link, without calling in."
+     ],
+     [
+      "Deposit & Payment Capture",
+      "Optional deposit collection at the point of booking to cut last-minute cancellations."
+     ],
+     [
+      "Booking Analytics",
+      "Track peak demand, no-show rates and booking sources in one dashboard."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deploy it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Map Your Availability",
+      "We connect to your existing calendar, staff schedules and resource constraints."
+     ],
+     [
+      "Design the Booking Flow",
+      "A booking journey built around your real services, durations and buffers."
+     ],
+     [
+      "Deploy on Web & WhatsApp",
+      "Booking goes live wherever your customers already are."
+     ],
+     [
+      "Test Edge Cases",
+      "Overlaps, cancellations and reschedules tested before launch."
+     ],
+     [
+      "Launch & Monitor",
+      "Live booking with ongoing monitoring for sync errors or scheduling conflicts."
+     ]
+    ],
+    "paras": [
+     "We connect to your existing calendar, staff schedules and resource constraints.",
+     "A booking journey built around your real services, durations and buffers.",
+     "Booking goes live wherever your customers already are.",
+     "Overlaps, cancellations and reschedules tested before launch.",
+     "Live booking with ongoing monitoring for sync errors or scheduling conflicts."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More AI Automation",
+    "h2": "Explore the rest of the automation suite",
+    "p": "",
+    "cards": [
+     [
+      "AI Chatbots & Voice Bots",
+      "AI chatbots and voice bots deployed across your website, WhatsApp and phone lines — trained on your business,…"
+     ],
+     [
+      "Lead Qualification",
+      "Every inbound enquiry — form, call, WhatsApp or DM — automatically scored, qualified and routed, so your…"
+     ],
+     [
+      "Appointment Reminders",
+      "Automatic SMS, WhatsApp and email reminders sent at exactly the right moments before every appointment —…"
+     ],
+     [
+      "Review Generation",
+      "Automated review requests sent at exactly the right moment — right after a great experience — so your Google…"
+     ],
+     [
+      "WhatsApp Automation",
+      "WhatsApp Business API automation that replies instantly, shares your catalog, sends broadcasts and books…"
+     ],
+     [
+      "Instagram Automation",
+      "Automated Instagram replies that turn \"price?\" comments and DM enquiries into captured leads the moment they…"
+     ]
+    ],
+    "links": [
+     "ai-chatbots-voice-bots.html",
+     "lead-qualification.html",
+     "appointment-reminders.html",
+     "review-generation.html",
+     "whatsapp-automation.html",
+     "instagram-automation.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "creator-celebrity-sourcing": {
+  "title": "Creator & Celebrity Sourcing Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels sources vetted creators and celebrities across fashion, tech, fitness, beauty and lifestyle niches — from nano creators to celebrity names.",
+  "eyebrow": "Influencer Marketing — Creator & Celebrity Sourcing",
+  "h1": "Access to creators who actually fit your brand.",
+  "sub": "A vetted talent network across fashion, tech, fitness, beauty and lifestyle niches — from nano creators to celebrity names, matched to your brand, not just your budget.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Creator & Celebrity Sourcing",
+    "h2": "The right creator fit matters more than follower count.",
+    "p": "The biggest influencer marketing mistake is chasing follower count over fit. By2Pixels sources from a vetted talent network across every major niche — matching creators to your brand's audience, tone and category, whether that's a nano creator with a hyper-engaged niche audience or a celebrity name for mainstream credibility.",
+    "cards": [
+     [
+      "Vetted Talent Network",
+      "Pre-vetted creators across fashion, tech, fitness, beauty and lifestyle categories."
+     ],
+     [
+      "Audience & Fit Analysis",
+      "Creators matched against your actual target audience, not just their own follower count."
+     ],
+     [
+      "Celebrity & Macro Partnerships",
+      "Access to mainstream talent for endorsement-grade brand campaigns."
+     ],
+     [
+      "Nano & Micro Creator Sourcing",
+      "High-trust, high-engagement creators ideal for authentic, community-level reach."
+     ],
+     [
+      "Authenticity & Fraud Checks",
+      "Engagement and follower authenticity verified before any deal is signed."
+     ],
+     [
+      "Category Exclusivity Options",
+      "Negotiated exclusivity so your competitors aren't on the same creator's feed."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Brief & Audience Definition",
+      "Understanding your brand, campaign goals and target audience."
+     ],
+     [
+      "Creator Shortlisting",
+      "A curated shortlist matched against your audience and category."
+     ],
+     [
+      "Fit & Authenticity Vetting",
+      "Engagement and audience authenticity checked before outreach."
+     ],
+     [
+      "Outreach & Negotiation",
+      "Rates and deliverables negotiated on your behalf."
+     ],
+     [
+      "Handoff to Campaign Management",
+      "A confirmed creator lineup handed to campaign execution."
+     ]
+    ],
+    "paras": [
+     "Understanding your brand, campaign goals and target audience.",
+     "A curated shortlist matched against your audience and category.",
+     "Engagement and audience authenticity checked before outreach.",
+     "Rates and deliverables negotiated on your behalf.",
+     "A confirmed creator lineup handed to campaign execution."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Influencer Marketing",
+    "h2": "Explore the rest of the influencer marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "Campaign Management",
+      "Briefs, timelines, contracts and delivery, coordinated from start to finish — so your influencer campaign…"
+     ],
+     [
+      "UGC & Video Production",
+      "Authentic, creator-shot content and short-form video, licensed for your paid ads, website and social channels…"
+     ],
+     [
+      "Long-Term Talent Network",
+      "Ongoing brand ambassador programs and long-term creator partnerships built for sustained visibility — not a…"
+     ],
+     [
+      "Contracts & Negotiation",
+      "Fair-rate negotiation and usage rights handled cleanly, so there are no surprises later — for you or the…"
+     ],
+     [
+      "Performance Tracking",
+      "Reach, engagement and conversion tracked per creator, with transparent reporting after every campaign — no…"
+     ]
+    ],
+    "links": [
+     "influencer-campaign-management.html",
+     "ugc-video-production.html",
+     "talent-ambassador-programs.html",
+     "influencer-contracts-negotiation.html",
+     "influencer-performance-tracking.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "custom-web-development": {
+  "title": "Custom Web Development Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels builds hand-coded, custom websites and web applications in Bangalore — fast, scalable and free of bloated page builders.",
+  "eyebrow": "Website Development — Custom Development",
+  "h1": "No page builders. No bloat. Just code that works.",
+  "sub": "Hand-built front-ends and scalable back-ends engineered for speed and long-term maintainability — not another slow, plugin-heavy website.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Custom Development",
+    "h2": "Custom development, built to last past launch day.",
+    "p": "Most ‘custom’ websites are actually page builders wearing a custom skin — slow, hard to maintain, and fragile the moment you need something they weren't built for. By2Pixels hand-codes every website and web application, front-end and back-end, on modern, maintainable frameworks — so your site stays fast as it grows and doesn't break every time you need a new feature.",
+    "cards": [
+     [
+      "Modern Front-End Development",
+      "Built on React, Next.js and other modern frameworks for speed and interactivity."
+     ],
+     [
+      "Scalable Back-End Architecture",
+      "Back-ends designed to handle real traffic growth, not just demo-day performance."
+     ],
+     [
+      "API & Third-Party Integrations",
+      "Payment gateways, CRMs, booking tools and any system your business already runs on."
+     ],
+     [
+      "Performance Optimization",
+      "Fast load times engineered in from day one — a core ranking and conversion factor."
+     ],
+     [
+      "Clean, Documented Code",
+      "Code your next developer can actually read, extend and maintain."
+     ],
+     [
+      "Security Best Practices",
+      "Built with security fundamentals in place from the first commit, not bolted on after a breach."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Requirements & Architecture",
+      "Technical planning and system architecture agreed before a line of code is written."
+     ],
+     [
+      "Front-End Build",
+      "Interactive, on-brand front-end built on a modern framework."
+     ],
+     [
+      "Back-End & Integrations",
+      "Scalable back-end development with every required integration wired in."
+     ],
+     [
+      "QA & Performance Testing",
+      "Full testing across devices, browsers and load conditions."
+     ],
+     [
+      "Deployment & Handoff",
+      "Clean deployment with documentation handed off to your team."
+     ]
+    ],
+    "paras": [
+     "Technical planning and system architecture agreed before a line of code is written.",
+     "Interactive, on-brand front-end built on a modern framework.",
+     "Scalable back-end development with every required integration wired in.",
+     "Full testing across devices, browsers and load conditions.",
+     "Clean deployment with documentation handed off to your team."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Website Development",
+    "h2": "Explore the rest of the website development suite",
+    "p": "",
+    "cards": [
+     [
+      "UX/UI Design",
+      "Wireframes, interface design and prototypes built around how your customers actually think, click and buy —…"
+     ],
+     [
+      "E-commerce Development",
+      "Shopify, WooCommerce and custom storefronts engineered for real traffic, real checkouts and real revenue —…"
+     ],
+     [
+      "Web & Mobile Apps",
+      "Product-grade web apps and progressive web apps built on modern, maintainable frameworks — engineered to…"
+     ],
+     [
+      "Landing Pages",
+      "High-conversion landing pages for campaigns, product launches and paid ad traffic — designed around one goal,…"
+     ],
+     [
+      "Hosting & Maintenance",
+      "Domain, hosting, security patches and round-the-clock monitoring — handled after launch, not just before it,…"
+     ]
+    ],
+    "links": [
+     "ux-ui-design.html",
+     "ecommerce-website-development.html",
+     "web-mobile-app-development.html",
+     "landing-page-design.html",
+     "website-hosting-maintenance.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "digital-marketing": {
+  "title": "Digital Marketing Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels is a digital marketing agency in Bangalore offering SEO, Google & Meta Ads and social media — measured in leads and revenue, not vanity metrics.",
+  "eyebrow": "02 — Digital Marketing",
+  "h1": "Marketing that shows up on the P&L.",
+  "sub": "SEO, paid media, social and email — run as one connected growth engine by an established in-house team, reported in plain numbers every month.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "02 — Marketing",
+    "h2": "Digital marketing measured in revenue, not vanity metrics.",
+    "p": "By2Pixels runs SEO, paid advertising, social media and email as one connected growth engine for established businesses and ambitious challengers alike — with reporting that shows exactly what your budget produced, every single month.",
+    "cards": [
+     [
+      "Search Engine Optimization",
+      "On-page, technical and off-page SEO to rank higher and win qualified organic traffic."
+     ],
+     [
+      "Google & Meta Ads",
+      "Performance-driven PPC and paid social campaigns built around cost-per-acquisition and ROAS, not just clicks."
+     ],
+     [
+      "Social Media Marketing",
+      "Content calendars, community management and platform-native creative that keeps your brand active daily."
+     ],
+     [
+      "LinkedIn & B2B Marketing",
+      "High-value lead generation for long sales cycles through LinkedIn Ads, content and account-based outreach."
+     ],
+     [
+      "Email & CRM Marketing",
+      "Automated lifecycle emails and CRM flows that turn one-time buyers into repeat customers."
+     ],
+     [
+      "Analytics & Reporting",
+      "Clear monthly dashboards tracking traffic, leads and ROI — no jargon, just numbers that matter."
+     ]
+    ],
+    "links": [
+     "seo-services.html",
+     "google-meta-ads.html",
+     "social-media-marketing.html",
+     "linkedin-b2b-marketing.html",
+     "email-crm-marketing.html",
+     "analytics-reporting.html"
+    ],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Industries We Serve",
+    "h2": "Sector-specific expertise",
+    "p": "Over a decade of category experience across the sectors that make up most of India's growth economy.",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": [
+     "Over a decade of category experience across the sectors that make up most of India's growth economy."
+    ]
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we grow your numbers",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Discovery & Audit",
+      "A deep-dive into your ad accounts, SEO footprint and competitor landscape to surface where budget is being wasted."
+     ],
+     [
+      "Strategy & Blueprint",
+      "A custom growth roadmap built around your actual customer journey, budget and goals."
+     ],
+     [
+      "Launch & Execute",
+      "Campaigns go live and tracking is active across the channels that matter most for your audience."
+     ],
+     [
+      "Optimize & Scale",
+      "Weekly testing and refinement so results compound month over month."
+     ],
+     [
+      "Report",
+      "Plain-language monthly reports showing what happened and what's next."
+     ]
+    ],
+    "paras": [
+     "A deep-dive into your ad accounts, SEO footprint and competitor landscape to surface where budget is being wasted.",
+     "A custom growth roadmap built around your actual customer journey, budget and goals.",
+     "Campaigns go live and tracking is active across the channels that matter most for your audience.",
+     "Weekly testing and refinement so results compound month over month.",
+     "Plain-language monthly reports showing what happened and what's next."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "ecommerce-website-development": {
+  "title": "E-Commerce Website Development Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels builds Shopify, WooCommerce and custom e-commerce stores in Bangalore engineered to handle real traffic and convert browsers into buyers.",
+  "eyebrow": "Website Development — E-commerce Development",
+  "h1": "Stores built to handle real checkouts.",
+  "sub": "Shopify, WooCommerce and custom storefronts engineered for real traffic, real checkouts and real revenue — not just a pretty product catalog.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "E-commerce Development",
+    "h2": "E-commerce development that treats checkout like the most important page on your site.",
+    "p": "A beautiful product page means nothing if checkout is slow or confusing. By2Pixels builds e-commerce stores on Shopify, WooCommerce and custom stacks, engineered around fast load times, mobile checkout and payment reliability — the details that actually decide whether a cart becomes a sale.",
+    "cards": [
+     [
+      "Shopify & WooCommerce Builds",
+      "Platform-native builds that stay easy for your team to manage after launch."
+     ],
+     [
+      "Custom Storefronts",
+      "Fully custom e-commerce builds for stores that have outgrown template platforms."
+     ],
+     [
+      "Payment Gateway Integration",
+      "Razorpay, Stripe and other gateways integrated cleanly, with fraud checks in place."
+     ],
+     [
+      "Inventory & Order Management",
+      "Systems that sync stock and orders in real time, avoiding overselling."
+     ],
+     [
+      "Mobile-First Checkout",
+      "Checkout flows optimized for the device most of your customers actually buy on."
+     ],
+     [
+      "Speed & SEO Optimization",
+      "Fast product pages that also rank — the two rarely come free together."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Store Strategy & Platform Selection",
+      "Choosing the right platform for your catalog size and growth plans."
+     ],
+     [
+      "Product & Catalog Structure",
+      "Categories and product data structured for easy browsing and SEO."
+     ],
+     [
+      "Design & Build",
+      "Storefront design and build across desktop and mobile."
+     ],
+     [
+      "Payment & Logistics Integration",
+      "Gateways, shipping and tax rules configured and tested."
+     ],
+     [
+      "Testing & Launch",
+      "Full checkout QA before your store goes live."
+     ]
+    ],
+    "paras": [
+     "Choosing the right platform for your catalog size and growth plans.",
+     "Categories and product data structured for easy browsing and SEO.",
+     "Storefront design and build across desktop and mobile.",
+     "Gateways, shipping and tax rules configured and tested.",
+     "Full checkout QA before your store goes live."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Website Development",
+    "h2": "Explore the rest of the website development suite",
+    "p": "",
+    "cards": [
+     [
+      "UX/UI Design",
+      "Wireframes, interface design and prototypes built around how your customers actually think, click and buy —…"
+     ],
+     [
+      "Custom Development",
+      "Hand-built front-ends and scalable back-ends engineered for speed and long-term maintainability — not another…"
+     ],
+     [
+      "Web & Mobile Apps",
+      "Product-grade web apps and progressive web apps built on modern, maintainable frameworks — engineered to…"
+     ],
+     [
+      "Landing Pages",
+      "High-conversion landing pages for campaigns, product launches and paid ad traffic — designed around one goal,…"
+     ],
+     [
+      "Hosting & Maintenance",
+      "Domain, hosting, security patches and round-the-clock monitoring — handled after launch, not just before it,…"
+     ]
+    ],
+    "links": [
+     "ux-ui-design.html",
+     "custom-web-development.html",
+     "web-mobile-app-development.html",
+     "landing-page-design.html",
+     "website-hosting-maintenance.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "email-crm-marketing": {
+  "title": "Email & CRM Marketing Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels builds automated lifecycle email and CRM flows in Bangalore that turn one-time buyers into repeat customers.",
+  "eyebrow": "Digital Marketing — Email & CRM Marketing",
+  "h1": "Your existing customers are your cheapest growth channel.",
+  "sub": "Automated lifecycle emails and CRM flows that turn one-time buyers into repeat customers — without you writing a single email by hand each week.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Email & CRM Marketing",
+    "h2": "Email marketing that runs on autopilot, not a manual monthly newsletter.",
+    "p": "Acquiring a new customer costs far more than keeping one. By2Pixels builds automated email and CRM flows — welcome sequences, abandoned cart recovery, win-back campaigns — that quietly turn one-time buyers into repeat customers in the background.",
+    "cards": [
+     [
+      "Welcome & Onboarding Flows",
+      "First-touch email sequences that set the tone from signup or first purchase."
+     ],
+     [
+      "Abandoned Cart Recovery",
+      "Automated sequences that win back sales that almost happened."
+     ],
+     [
+      "Lifecycle & Retention Campaigns",
+      "Flows built around where each customer actually is in their journey with you."
+     ],
+     [
+      "CRM Setup & Segmentation",
+      "Your customer data organized and segmented so campaigns actually target the right people."
+     ],
+     [
+      "Newsletter & Campaign Design",
+      "On-brand, mobile-friendly email design that doesn't look like a template."
+     ],
+     [
+      "Deliverability & Performance",
+      "Open rates, click rates and revenue per email tracked and improved over time."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "CRM & List Audit",
+      "A review of your existing customer data and email list health."
+     ],
+     [
+      "Flow Strategy & Segmentation",
+      "Flows mapped to key customer moments and segments."
+     ],
+     [
+      "Email Design & Copy",
+      "On-brand templates and copy written for each stage of the journey."
+     ],
+     [
+      "Automation Setup",
+      "Flows built and tested inside your email or CRM platform."
+     ],
+     [
+      "Performance Reporting",
+      "Monthly reporting on opens, clicks and revenue generated."
+     ]
+    ],
+    "paras": [
+     "A review of your existing customer data and email list health.",
+     "Flows mapped to key customer moments and segments.",
+     "On-brand templates and copy written for each stage of the journey.",
+     "Flows built and tested inside your email or CRM platform.",
+     "Monthly reporting on opens, clicks and revenue generated."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Digital Marketing",
+    "h2": "Explore the rest of the digital marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "SEO Services",
+      "On-page, technical and off-page SEO built to win qualified organic traffic — the kind that keeps showing up…"
+     ],
+     [
+      "Google & Meta Ads",
+      "Performance-driven Google and Meta Ads campaigns built around cost-per-acquisition and return on ad spend —…"
+     ],
+     [
+      "Social Media Marketing",
+      "Content calendars, community management and platform-native creative that keeps your brand active daily — not…"
+     ],
+     [
+      "LinkedIn & B2B Marketing",
+      "High-value lead generation for long sales cycles through LinkedIn Ads, content and account-based outreach —…"
+     ],
+     [
+      "Analytics & Reporting",
+      "Clear monthly dashboards tracking traffic, leads and ROI — no jargon, no vanity metrics, just numbers that…"
+     ]
+    ],
+    "links": [
+     "seo-services.html",
+     "google-meta-ads.html",
+     "social-media-marketing.html",
+     "linkedin-b2b-marketing.html",
+     "analytics-reporting.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "google-meta-ads": {
+  "title": "Google & Meta Ads Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels runs performance-driven Google and Meta Ads campaigns in Bangalore built around cost-per-acquisition and ROAS, not just clicks.",
+  "eyebrow": "Digital Marketing — Google & Meta Ads",
+  "h1": "Ad spend that’s judged on ROAS, not clicks.",
+  "sub": "Performance-driven Google and Meta Ads campaigns built around cost-per-acquisition and return on ad spend — not vanity click-through rates.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Google & Meta Ads",
+    "h2": "Paid media managed like a P&L, not a dashboard of clicks.",
+    "p": "Clicks are cheap to buy and easy to fake progress with. By2Pixels manages Google and Meta Ads campaigns against the numbers that actually matter — cost per acquisition, return on ad spend and revenue — with weekly optimization instead of a set-and-forget campaign.",
+    "cards": [
+     [
+      "Google Search & Shopping Ads",
+      "High-intent search campaigns and Shopping feeds built to capture ready-to-buy demand."
+     ],
+     [
+      "Meta & Instagram Ads",
+      "Prospecting and retargeting campaigns across Facebook and Instagram placements."
+     ],
+     [
+      "Campaign Structure & Targeting",
+      "Account structures built for clean data and efficient budget allocation."
+     ],
+     [
+      "Creative & Ad Copy Testing",
+      "Continuous testing of creative and copy to find what actually converts."
+     ],
+     [
+      "Conversion Tracking Setup",
+      "Pixel and conversion tracking configured correctly, so every rupee is measurable."
+     ],
+     [
+      "Weekly Optimization",
+      "Bids, budgets and targeting refined weekly, not reviewed once a quarter."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Account & Pixel Audit",
+      "A review of existing accounts and tracking before any budget moves."
+     ],
+     [
+      "Campaign Strategy",
+      "Channel mix, budget allocation and targeting mapped to your goals."
+     ],
+     [
+      "Launch & Creative Testing",
+      "Campaigns launched with multiple creative and copy variants."
+     ],
+     [
+      "Weekly Optimization",
+      "Bids and targeting refined every week based on real performance data."
+     ],
+     [
+      "Monthly ROAS Reporting",
+      "Clear reporting on spend, CPA and return on ad spend."
+     ]
+    ],
+    "paras": [
+     "A review of existing accounts and tracking before any budget moves.",
+     "Channel mix, budget allocation and targeting mapped to your goals.",
+     "Campaigns launched with multiple creative and copy variants.",
+     "Bids and targeting refined every week based on real performance data.",
+     "Clear reporting on spend, CPA and return on ad spend."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Digital Marketing",
+    "h2": "Explore the rest of the digital marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "SEO Services",
+      "On-page, technical and off-page SEO built to win qualified organic traffic — the kind that keeps showing up…"
+     ],
+     [
+      "Social Media Marketing",
+      "Content calendars, community management and platform-native creative that keeps your brand active daily — not…"
+     ],
+     [
+      "LinkedIn & B2B Marketing",
+      "High-value lead generation for long sales cycles through LinkedIn Ads, content and account-based outreach —…"
+     ],
+     [
+      "Email & CRM Marketing",
+      "Automated lifecycle emails and CRM flows that turn one-time buyers into repeat customers — without you…"
+     ],
+     [
+      "Analytics & Reporting",
+      "Clear monthly dashboards tracking traffic, leads and ROI — no jargon, no vanity metrics, just numbers that…"
+     ]
+    ],
+    "links": [
+     "seo-services.html",
+     "social-media-marketing.html",
+     "linkedin-b2b-marketing.html",
+     "email-crm-marketing.html",
+     "analytics-reporting.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "influencer-campaign-management": {
+  "title": "Influencer Campaign Management Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels manages influencer campaigns end-to-end in Bangalore — briefs, timelines, contracts and delivery, handled from start to finish.",
+  "eyebrow": "Influencer Marketing — Campaign Management",
+  "h1": "Campaigns run end-to-end, so you don’t have to chase creators.",
+  "sub": "Briefs, timelines, contracts and delivery, coordinated from start to finish — so your influencer campaign actually ships on schedule.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Campaign Management",
+    "h2": "Campaign management that removes the chasing and the chaos.",
+    "p": "Running an influencer campaign in-house usually means chasing ten creators for ten different deadlines. By2Pixels manages the entire process — briefing, scheduling, revisions and delivery — so you get a finished campaign, not a spreadsheet full of follow-up emails.",
+    "cards": [
+     [
+      "Creative Briefing",
+      "Clear, creator-friendly briefs that protect your brand voice without killing authenticity."
+     ],
+     [
+      "Timeline & Deliverable Tracking",
+      "Every deadline tracked and chased, so content ships on schedule."
+     ],
+     [
+      "Content Review & Approval",
+      "A structured review process that keeps quality high without endless back-and-forth."
+     ],
+     [
+      "Multi-Creator Coordination",
+      "Campaigns spanning multiple creators managed as one coordinated push, not scattered posts."
+     ],
+     [
+      "Budget & Payment Management",
+      "Creator payments and budget tracking handled cleanly on your behalf."
+     ],
+     [
+      "Post-Campaign Wrap-Up",
+      "Asset collection, usage rights and reporting delivered in one clean package."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Campaign Brief",
+      "Goals, budget and creative direction agreed upfront."
+     ],
+     [
+      "Creator Coordination",
+      "Briefs sent, timelines set and creators confirmed."
+     ],
+     [
+      "Content Review",
+      "Draft content reviewed against the brief before it goes live."
+     ],
+     [
+      "Scheduling & Go-Live",
+      "Posting coordinated across all creators for maximum impact."
+     ],
+     [
+      "Wrap-Up & Reporting",
+      "Assets, usage rights and performance data delivered after launch."
+     ]
+    ],
+    "paras": [
+     "Goals, budget and creative direction agreed upfront.",
+     "Briefs sent, timelines set and creators confirmed.",
+     "Draft content reviewed against the brief before it goes live.",
+     "Posting coordinated across all creators for maximum impact.",
+     "Assets, usage rights and performance data delivered after launch."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Influencer Marketing",
+    "h2": "Explore the rest of the influencer marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "Creator & Celebrity Sourcing",
+      "A vetted talent network across fashion, tech, fitness, beauty and lifestyle niches — from nano creators to…"
+     ],
+     [
+      "UGC & Video Production",
+      "Authentic, creator-shot content and short-form video, licensed for your paid ads, website and social channels…"
+     ],
+     [
+      "Long-Term Talent Network",
+      "Ongoing brand ambassador programs and long-term creator partnerships built for sustained visibility — not a…"
+     ],
+     [
+      "Contracts & Negotiation",
+      "Fair-rate negotiation and usage rights handled cleanly, so there are no surprises later — for you or the…"
+     ],
+     [
+      "Performance Tracking",
+      "Reach, engagement and conversion tracked per creator, with transparent reporting after every campaign — no…"
+     ]
+    ],
+    "links": [
+     "creator-celebrity-sourcing.html",
+     "ugc-video-production.html",
+     "talent-ambassador-programs.html",
+     "influencer-contracts-negotiation.html",
+     "influencer-performance-tracking.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "influencer-contracts-negotiation": {
+  "title": "Influencer Contracts & Negotiation Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels handles fair-rate negotiation and usage rights for influencer deals in Bangalore, so there are no surprises after the campaign ships.",
+  "eyebrow": "Influencer Marketing — Contracts & Negotiation",
+  "h1": "No surprise invoices. No usage rights disputes.",
+  "sub": "Fair-rate negotiation and usage rights handled cleanly, so there are no surprises later — for you or the creator.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Contracts & Negotiation",
+    "h2": "The contract details that decide whether a campaign is actually usable.",
+    "p": "Most influencer disputes come down to two things: rate expectations that weren't aligned upfront, and usage rights that were never clearly defined. By2Pixels handles rate benchmarking, contract negotiation and usage rights on every deal — so the content you paid for is actually yours to use where you need it.",
+    "cards": [
+     [
+      "Rate Benchmarking",
+      "Fair market rates based on real campaign data, not guesswork or inflated asks."
+     ],
+     [
+      "Contract Drafting & Review",
+      "Clear agreements covering deliverables, timelines and exclusivity."
+     ],
+     [
+      "Usage Rights Negotiation",
+      "Whitelisting and paid usage rights secured upfront for ads, not negotiated after the fact."
+     ],
+     [
+      "Exclusivity Clauses",
+      "Category exclusivity negotiated where it matters for your competitive position."
+     ],
+     [
+      "Payment Terms & Milestones",
+      "Payment structured against deliverables, protecting both sides."
+     ],
+     [
+      "Dispute Resolution Support",
+      "A buffer between your brand and any creator disagreement, so you don't have to manage it."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Rate & Scope Benchmarking",
+      "Fair pricing checked against real campaign data."
+     ],
+     [
+      "Contract Drafting",
+      "Agreements drafted covering deliverables, rights and timelines."
+     ],
+     [
+      "Usage Rights Negotiation",
+      "Whitelisting and ad usage rights secured upfront."
+     ],
+     [
+      "Sign-Off",
+      "Terms confirmed and agreed by both brand and creator."
+     ],
+     [
+      "Ongoing Compliance Tracking",
+      "Deliverables and terms tracked through to completion."
+     ]
+    ],
+    "paras": [
+     "Fair pricing checked against real campaign data.",
+     "Agreements drafted covering deliverables, rights and timelines.",
+     "Whitelisting and ad usage rights secured upfront.",
+     "Terms confirmed and agreed by both brand and creator.",
+     "Deliverables and terms tracked through to completion."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Influencer Marketing",
+    "h2": "Explore the rest of the influencer marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "Creator & Celebrity Sourcing",
+      "A vetted talent network across fashion, tech, fitness, beauty and lifestyle niches — from nano creators to…"
+     ],
+     [
+      "Campaign Management",
+      "Briefs, timelines, contracts and delivery, coordinated from start to finish — so your influencer campaign…"
+     ],
+     [
+      "UGC & Video Production",
+      "Authentic, creator-shot content and short-form video, licensed for your paid ads, website and social channels…"
+     ],
+     [
+      "Long-Term Talent Network",
+      "Ongoing brand ambassador programs and long-term creator partnerships built for sustained visibility — not a…"
+     ],
+     [
+      "Performance Tracking",
+      "Reach, engagement and conversion tracked per creator, with transparent reporting after every campaign — no…"
+     ]
+    ],
+    "links": [
+     "creator-celebrity-sourcing.html",
+     "influencer-campaign-management.html",
+     "ugc-video-production.html",
+     "talent-ambassador-programs.html",
+     "influencer-performance-tracking.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "influencer-marketing": {
+  "title": "Influencer Marketing Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels is an influencer marketing agency in Bangalore connecting brands with vetted creators and celebrities for authentic, high-reach campaigns.",
+  "eyebrow": "03 — Influencer Marketing",
+  "h1": "Influence that feels real, not rented.",
+  "sub": "We connect your brand with the right creators — from nano to celebrity — and manage sourcing, content and reporting end-to-end.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "03 — Influence",
+    "h2": "Creator and celebrity partnerships that feel like word-of-mouth.",
+    "p": "By2Pixels connects brands with a vetted network of nano, micro, macro and celebrity influencers across every major niche — managing sourcing, negotiation, content production and reporting so campaigns launch fast and perform.",
+    "cards": [
+     [
+      "Creator & Celebrity Sourcing",
+      "Access to a vetted talent network across fashion, tech, fitness, beauty and lifestyle niches — from nano creators to celebrity names."
+     ],
+     [
+      "Campaign Management",
+      "End-to-end coordination — briefs, timelines, contracts and delivery, handled from start to finish."
+     ],
+     [
+      "UGC & Video Production",
+      "Authentic, creator-shot content and short-form video licensed for your paid ads, website and social channels."
+     ],
+     [
+      "Long-Term Talent Network",
+      "Ongoing brand ambassador programs, not just one-off posts — built for sustained visibility."
+     ],
+     [
+      "Contracts & Negotiation",
+      "Fair-rate negotiation and usage rights handled cleanly, so there are no surprises later."
+     ],
+     [
+      "Performance Tracking",
+      "Reach, engagement and conversion tracked per creator, with transparent reporting after every campaign."
+     ]
+    ],
+    "links": [
+     "creator-celebrity-sourcing.html",
+     "influencer-campaign-management.html",
+     "ugc-video-production.html",
+     "talent-ambassador-programs.html",
+     "influencer-contracts-negotiation.html",
+     "influencer-performance-tracking.html"
+    ],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Influencer Tiers",
+    "h2": "The right voice for the right budget",
+    "p": "",
+    "cards": [
+     [
+      "Nano & Micro Creators",
+      "1K–100K followers. High trust, high engagement, ideal for authentic product storytelling and community-level reach."
+     ],
+     [
+      "Macro Creators",
+      "100K–1M followers. Broader reach with strong niche authority — built for launches and category awareness."
+     ],
+     [
+      "Celebrity Partnerships",
+      "1M+ followers and mainstream talent. Endorsement-grade campaigns for brand credibility at scale."
+     ],
+     [
+      "Long-Term Ambassadors",
+      "Ongoing partnerships across all tiers, built for recurring visibility rather than a single campaign burst."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Niches We Work In",
+    "h2": "Creators across every category",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How a campaign comes together",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Discover Creators",
+      "We shortlist creators matched to your brand, audience and budget from our talent network."
+     ],
+     [
+      "Match & Negotiate",
+      "Rates, deliverables and usage rights agreed upfront — no ambiguity, no scope creep."
+     ],
+     [
+      "Produce Content",
+      "Creators produce authentic content aligned with your brand guidelines and campaign goals."
+     ],
+     [
+      "Launch",
+      "Coordinated posting schedules across platforms for maximum combined reach."
+     ],
+     [
+      "Measure",
+      "Full performance report — reach, engagement and conversions per creator and per post."
+     ]
+    ],
+    "paras": [
+     "We shortlist creators matched to your brand, audience and budget from our talent network.",
+     "Rates, deliverables and usage rights agreed upfront — no ambiguity, no scope creep.",
+     "Creators produce authentic content aligned with your brand guidelines and campaign goals.",
+     "Coordinated posting schedules across platforms for maximum combined reach.",
+     "Full performance report — reach, engagement and conversions per creator and per post."
+    ]
+   }
+  ]
+ },
+ "influencer-performance-tracking": {
+  "title": "Influencer Performance Tracking Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels tracks reach, engagement and conversion per creator in Bangalore, with transparent reporting after every influencer campaign.",
+  "eyebrow": "Influencer Marketing — Performance Tracking",
+  "h1": "Know exactly which creator actually drove results.",
+  "sub": "Reach, engagement and conversion tracked per creator, with transparent reporting after every campaign — no more guessing which post worked.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Performance Tracking",
+    "h2": "Influencer reporting that goes past follower count and vanity likes.",
+    "p": "Follower count and likes don't pay your bills — conversions do. By2Pixels tracks performance per creator across reach, engagement, traffic and conversions, using UTM tracking, affiliate links and platform data, so you know exactly which partnerships are actually worth renewing.",
+    "cards": [
+     [
+      "Per-Creator Performance Tracking",
+      "Reach, engagement and clicks tracked individually per creator, not lumped together."
+     ],
+     [
+      "UTM & Affiliate Link Setup",
+      "Clean tracking links set up so traffic and conversions are attributed correctly."
+     ],
+     [
+      "Conversion & Sales Attribution",
+      "Sales and sign-ups tied back to the specific campaign and creator that drove them."
+     ],
+     [
+      "Engagement Quality Analysis",
+      "Real engagement separated from bot activity and inflated numbers."
+     ],
+     [
+      "Campaign Benchmarking",
+      "Performance compared against past campaigns and category benchmarks."
+     ],
+     [
+      "Post-Campaign Reports",
+      "Clear, shareable reports after every campaign — not just raw platform screenshots."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Tracking Setup",
+      "UTM links and affiliate tracking configured before launch."
+     ],
+     [
+      "Campaign Monitoring",
+      "Performance monitored in real time as content goes live."
+     ],
+     [
+      "Data Collection",
+      "Reach, engagement and conversion data collected per creator."
+     ],
+     [
+      "Performance Analysis",
+      "Results benchmarked against past campaigns and goals."
+     ],
+     [
+      "Post-Campaign Report Delivery",
+      "A clear report showing exactly what worked and what didn't."
+     ]
+    ],
+    "paras": [
+     "UTM links and affiliate tracking configured before launch.",
+     "Performance monitored in real time as content goes live.",
+     "Reach, engagement and conversion data collected per creator.",
+     "Results benchmarked against past campaigns and goals.",
+     "A clear report showing exactly what worked and what didn't."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Influencer Marketing",
+    "h2": "Explore the rest of the influencer marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "Creator & Celebrity Sourcing",
+      "A vetted talent network across fashion, tech, fitness, beauty and lifestyle niches — from nano creators to…"
+     ],
+     [
+      "Campaign Management",
+      "Briefs, timelines, contracts and delivery, coordinated from start to finish — so your influencer campaign…"
+     ],
+     [
+      "UGC & Video Production",
+      "Authentic, creator-shot content and short-form video, licensed for your paid ads, website and social channels…"
+     ],
+     [
+      "Long-Term Talent Network",
+      "Ongoing brand ambassador programs and long-term creator partnerships built for sustained visibility — not a…"
+     ],
+     [
+      "Contracts & Negotiation",
+      "Fair-rate negotiation and usage rights handled cleanly, so there are no surprises later — for you or the…"
+     ]
+    ],
+    "links": [
+     "creator-celebrity-sourcing.html",
+     "influencer-campaign-management.html",
+     "ugc-video-production.html",
+     "talent-ambassador-programs.html",
+     "influencer-contracts-negotiation.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "instagram-automation": {
+  "title": "Instagram DM Automation Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels automates Instagram DMs and comments — turning ",
+  "eyebrow": "AI Automation — Instagram Automation",
+  "h1": "Every comment and DM, answered instantly.",
+  "sub": "Automated Instagram replies that turn \"price?\" comments and DM enquiries into captured leads the moment they happen — no one glued to the app.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deploy it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Audit Your Comments & DMs",
+      "We review what your audience actually asks in comments and DMs today."
+     ],
+     [
+      "Design Trigger Keywords",
+      "Comment and DM keywords mapped to the right automated response."
+     ],
+     [
+      "Build the Lead Flow",
+      "A DM conversation flow that qualifies and captures contact details naturally."
+     ],
+     [
+      "Connect to Your CRM",
+      "Captured leads pushed straight into your existing sales pipeline."
+     ],
+     [
+      "Launch & Monitor",
+      "Live automation with monthly reporting on leads generated per post."
+     ]
+    ],
+    "paras": [
+     "We review what your audience actually asks in comments and DMs today.",
+     "Comment and DM keywords mapped to the right automated response.",
+     "A DM conversation flow that qualifies and captures contact details naturally.",
+     "Captured leads pushed straight into your existing sales pipeline.",
+     "Live automation with monthly reporting on leads generated per post."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More AI Automation",
+    "h2": "Explore the rest of the automation suite",
+    "p": "",
+    "cards": [
+     [
+      "AI Chatbots & Voice Bots",
+      "AI chatbots and voice bots deployed across your website, WhatsApp and phone lines — trained on your business,…"
+     ],
+     [
+      "Lead Qualification",
+      "Every inbound enquiry — form, call, WhatsApp or DM — automatically scored, qualified and routed, so your…"
+     ],
+     [
+      "Automated Booking Systems",
+      "Calendar-synced booking flows on your website and WhatsApp that let customers pick a slot, confirm and…"
+     ],
+     [
+      "Appointment Reminders",
+      "Automatic SMS, WhatsApp and email reminders sent at exactly the right moments before every appointment —…"
+     ],
+     [
+      "Review Generation",
+      "Automated review requests sent at exactly the right moment — right after a great experience — so your Google…"
+     ],
+     [
+      "WhatsApp Automation",
+      "WhatsApp Business API automation that replies instantly, shares your catalog, sends broadcasts and books…"
+     ]
+    ],
+    "links": [
+     "ai-chatbots-voice-bots.html",
+     "lead-qualification.html",
+     "automated-booking-systems.html",
+     "appointment-reminders.html",
+     "review-generation.html",
+     "whatsapp-automation.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "landing-page-design": {
+  "title": "Landing Page Design Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels designs high-conversion landing pages in Bangalore for campaigns, product launches and paid ad traffic — built to turn clicks into leads.",
+  "eyebrow": "Website Development — Landing Pages",
+  "h1": "Every click deserves a page built to convert it.",
+  "sub": "High-conversion landing pages for campaigns, product launches and paid ad traffic — designed around one goal, not ten distractions.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Landing Pages",
+    "h2": "Landing pages built for one job: converting the click you already paid for.",
+    "p": "Sending paid traffic to your homepage is one of the most common ways to waste ad spend. By2Pixels designs standalone landing pages built around a single offer and a single call to action — fast-loading, mobile-first and structured to match exactly what your ad promised.",
+    "cards": [
+     [
+      "Conversion-First Structure",
+      "Every section built around a single goal — sign-up, purchase or enquiry, not a dozen competing links."
+     ],
+     [
+      "A/B Test-Ready Builds",
+      "Pages structured to test headlines, offers and CTAs without a rebuild."
+     ],
+     [
+      "Fast Load Times",
+      "Lightweight builds that don't lose visitors before the page even finishes loading."
+     ],
+     [
+      "Mobile-First Design",
+      "Built for the device most paid traffic actually arrives on."
+     ],
+     [
+      "Form & CRM Integration",
+      "Lead capture forms wired directly into your CRM or ad platform."
+     ],
+     [
+      "Analytics & Pixel Setup",
+      "Conversion tracking and ad pixels configured correctly from day one."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Offer & Audience Definition",
+      "Clarifying exactly who the page is for and what it's asking them to do."
+     ],
+     [
+      "Copy & Structure",
+      "Messaging and layout built around one clear conversion path."
+     ],
+     [
+      "Design & Build",
+      "Fast, mobile-first build matched to your campaign creative."
+     ],
+     [
+      "Tracking Setup",
+      "Conversion tracking and pixels configured before launch."
+     ],
+     [
+      "Launch & Optimize",
+      "Live testing and refinement based on real conversion data."
+     ]
+    ],
+    "paras": [
+     "Clarifying exactly who the page is for and what it's asking them to do.",
+     "Messaging and layout built around one clear conversion path.",
+     "Fast, mobile-first build matched to your campaign creative.",
+     "Conversion tracking and pixels configured before launch.",
+     "Live testing and refinement based on real conversion data."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Website Development",
+    "h2": "Explore the rest of the website development suite",
+    "p": "",
+    "cards": [
+     [
+      "UX/UI Design",
+      "Wireframes, interface design and prototypes built around how your customers actually think, click and buy —…"
+     ],
+     [
+      "Custom Development",
+      "Hand-built front-ends and scalable back-ends engineered for speed and long-term maintainability — not another…"
+     ],
+     [
+      "E-commerce Development",
+      "Shopify, WooCommerce and custom storefronts engineered for real traffic, real checkouts and real revenue —…"
+     ],
+     [
+      "Web & Mobile Apps",
+      "Product-grade web apps and progressive web apps built on modern, maintainable frameworks — engineered to…"
+     ],
+     [
+      "Hosting & Maintenance",
+      "Domain, hosting, security patches and round-the-clock monitoring — handled after launch, not just before it,…"
+     ]
+    ],
+    "links": [
+     "ux-ui-design.html",
+     "custom-web-development.html",
+     "ecommerce-website-development.html",
+     "web-mobile-app-development.html",
+     "website-hosting-maintenance.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "lead-qualification": {
+  "title": "AI Lead Qualification Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels automates lead qualification — every enquiry scored, sorted and routed instantly, so your sales team only spends time on leads ready to buy.",
+  "eyebrow": "AI Automation — Lead Qualification",
+  "h1": "Stop chasing leads that were never going to buy.",
+  "sub": "Every inbound enquiry — form, call, WhatsApp or DM — automatically scored, qualified and routed, so your sales team spends time only on the leads worth calling.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Lead Qualification",
+    "h2": "Qualification that happens before your team even sees the lead.",
+    "p": "By2Pixels builds automated qualification flows that ask the right questions the moment a lead comes in — budget, timeline, intent — and score each one automatically. Hot leads get routed straight to sales with full context; cold leads get nurtured automatically until they're ready.",
+    "cards": [
+     [
+      "Instant Lead Scoring",
+      "Every new lead is scored against your criteria the moment it arrives — no manual triage."
+     ],
+     [
+      "Automated Qualifying Questions",
+      "Chat and voice flows ask budget, timeline and intent questions automatically before a rep gets involved."
+     ],
+     [
+      "Smart Routing",
+      "Hot leads route instantly to the right salesperson with full context; cold leads go to nurture sequences."
+     ],
+     [
+      "CRM Sync",
+      "Every qualified lead and its score is pushed straight into your CRM — no double data entry."
+     ],
+     [
+      "Follow-Up Reminders",
+      "Sales reps get automatic nudges on qualified leads that haven't been contacted yet."
+     ],
+     [
+      "Pipeline Reporting",
+      "A clear monthly view of lead volume, qualification rate and conversion by source."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deploy it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Define Qualification Criteria",
+      "We work with your sales team to define what makes a lead hot, warm or cold."
+     ],
+     [
+      "Build the Qualification Flow",
+      "Automated questions across chat, voice and forms designed to surface those criteria fast."
+     ],
+     [
+      "Connect Your CRM",
+      "Direct integration so every score and answer lands where your sales team already works."
+     ],
+     [
+      "Set Routing Rules",
+      "Hot leads go to the right rep instantly; everyone else enters a nurture sequence."
+     ],
+     [
+      "Review & Refine",
+      "Monthly review of qualification accuracy against actual closed deals."
+     ]
+    ],
+    "paras": [
+     "We work with your sales team to define what makes a lead hot, warm or cold.",
+     "Automated questions across chat, voice and forms designed to surface those criteria fast.",
+     "Direct integration so every score and answer lands where your sales team already works.",
+     "Hot leads go to the right rep instantly; everyone else enters a nurture sequence.",
+     "Monthly review of qualification accuracy against actual closed deals."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More AI Automation",
+    "h2": "Explore the rest of the automation suite",
+    "p": "",
+    "cards": [
+     [
+      "AI Chatbots & Voice Bots",
+      "AI chatbots and voice bots deployed across your website, WhatsApp and phone lines — trained on your business,…"
+     ],
+     [
+      "Automated Booking Systems",
+      "Calendar-synced booking flows on your website and WhatsApp that let customers pick a slot, confirm and…"
+     ],
+     [
+      "Appointment Reminders",
+      "Automatic SMS, WhatsApp and email reminders sent at exactly the right moments before every appointment —…"
+     ],
+     [
+      "Review Generation",
+      "Automated review requests sent at exactly the right moment — right after a great experience — so your Google…"
+     ],
+     [
+      "WhatsApp Automation",
+      "WhatsApp Business API automation that replies instantly, shares your catalog, sends broadcasts and books…"
+     ],
+     [
+      "Instagram Automation",
+      "Automated Instagram replies that turn \"price?\" comments and DM enquiries into captured leads the moment they…"
+     ]
+    ],
+    "links": [
+     "ai-chatbots-voice-bots.html",
+     "automated-booking-systems.html",
+     "appointment-reminders.html",
+     "review-generation.html",
+     "whatsapp-automation.html",
+     "instagram-automation.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "linkedin-b2b-marketing": {
+  "title": "LinkedIn & B2B Marketing Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels runs LinkedIn Ads, content and account-based outreach in Bangalore for B2B brands with long sales cycles and high-value deals.",
+  "eyebrow": "Digital Marketing — LinkedIn & B2B Marketing",
+  "h1": "B2B leads that are actually worth a sales call.",
+  "sub": "High-value lead generation for long sales cycles through LinkedIn Ads, content and account-based outreach — built for B2B, not repurposed B2C tactics.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "LinkedIn & B2B Marketing",
+    "h2": "B2B marketing built around how B2B actually buys.",
+    "p": "B2B buyers don't convert on a single ad click — they research, compare and involve multiple stakeholders before they ever talk to sales. By2Pixels builds LinkedIn campaigns, thought-leadership content and account-based outreach designed around that longer, more considered buying process.",
+    "cards": [
+     [
+      "LinkedIn Ads Management",
+      "Sponsored content and InMail campaigns targeted at the exact roles that make buying decisions."
+     ],
+     [
+      "Account-Based Marketing",
+      "Targeted campaigns built around your named list of high-value target accounts."
+     ],
+     [
+      "Thought Leadership Content",
+      "Content and founder-led posts that build category authority, not just impressions."
+     ],
+     [
+      "LinkedIn Profile Optimization",
+      "Company and founder profiles optimized to convert visitors into conversations."
+     ],
+     [
+      "Lead Magnet & Gated Content",
+      "Whitepapers, case studies and gated resources built to capture qualified leads."
+     ],
+     [
+      "Sales & CRM Alignment",
+      "Leads routed and scored in coordination with how your sales team actually works."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "ICP & Account Research",
+      "Defining your ideal customer profile and target account list."
+     ],
+     [
+      "Content & Campaign Strategy",
+      "Messaging and content built for a considered, multi-stakeholder buying process."
+     ],
+     [
+      "LinkedIn Ads & Content Launch",
+      "Campaigns and thought-leadership content go live together."
+     ],
+     [
+      "Outreach & Nurture",
+      "Account-based outreach coordinated with inbound campaign activity."
+     ],
+     [
+      "Pipeline Reporting",
+      "Clear reporting on leads, meetings booked and pipeline generated."
+     ]
+    ],
+    "paras": [
+     "Defining your ideal customer profile and target account list.",
+     "Messaging and content built for a considered, multi-stakeholder buying process.",
+     "Campaigns and thought-leadership content go live together.",
+     "Account-based outreach coordinated with inbound campaign activity.",
+     "Clear reporting on leads, meetings booked and pipeline generated."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Digital Marketing",
+    "h2": "Explore the rest of the digital marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "SEO Services",
+      "On-page, technical and off-page SEO built to win qualified organic traffic — the kind that keeps showing up…"
+     ],
+     [
+      "Google & Meta Ads",
+      "Performance-driven Google and Meta Ads campaigns built around cost-per-acquisition and return on ad spend —…"
+     ],
+     [
+      "Social Media Marketing",
+      "Content calendars, community management and platform-native creative that keeps your brand active daily — not…"
+     ],
+     [
+      "Email & CRM Marketing",
+      "Automated lifecycle emails and CRM flows that turn one-time buyers into repeat customers — without you…"
+     ],
+     [
+      "Analytics & Reporting",
+      "Clear monthly dashboards tracking traffic, leads and ROI — no jargon, no vanity metrics, just numbers that…"
+     ]
+    ],
+    "links": [
+     "seo-services.html",
+     "google-meta-ads.html",
+     "social-media-marketing.html",
+     "email-crm-marketing.html",
+     "analytics-reporting.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "privacy-policy": {
+  "title": "Privacy Policy - By2Pixels",
+  "desc": "How By2Pixels collects, uses and protects the information you share through www.by2pixels.com.",
+  "eyebrow": "Legal",
+  "h1": "Privacy Policy",
+  "sub": "How we collect, use and protect the information you share with us.",
+  "sections": [
+   {
+    "cls": "section-tight",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [
+     [
+      "1. Introduction",
+      "By2Pixels (\"we,\" \"us,\" \"our\") respects your privacy. This Privacy Policy explains what information we collect through www.by2pixels.com, how we use it, and the choices you have. By using this website or submitting a form, you agree to the practices described here."
+     ],
+     [
+      "2. Information We Collect",
+      "When you submit a contact or enquiry form on this site, we collect the information you provide, which may include:"
+     ],
+     [
+      "3. How We Use Your Information",
+      "We use the information you submit to:"
+     ],
+     [
+      "4. Third-Party Services",
+      "This website uses the following third-party services to operate:"
+     ],
+     [
+      "5. Cookies",
+      "This website does not currently set its own tracking or advertising cookies. Third-party embeds (such as Google Maps) may set cookies required for their own functionality, governed by their respective privacy policies."
+     ],
+     [
+      "6. Data Retention",
+      "We retain enquiry information for as long as necessary to respond to your request and, where a business relationship follows, for the duration of that engagement and as required for our business records."
+     ],
+     [
+      "7. Your Rights",
+      "You can ask us to access, correct, or delete the personal information you've shared with us at any time by contacting us using the details below."
+     ],
+     [
+      "8. Data Security",
+      "We take reasonable technical and organizational measures to protect the information you share with us. However, no method of transmission over the internet is completely secure, and we cannot guarantee absolute security."
+     ],
+     [
+      "9. Children's Privacy",
+      "This website is intended for business use and is not directed at individuals under 18. We do not knowingly collect information from children."
+     ],
+     [
+      "10. Changes to This Policy",
+      "We may update this Privacy Policy from time to time. The \"Last updated\" date at the top of this page reflects the most recent revision."
+     ],
+     [
+      "11. Contact Us",
+      "If you have questions about this Privacy Policy or how your information is handled, contact us at contact@by2pixels.com or +91 97313 56699."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "review-generation": {
+  "title": "AI Review Generation Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels automates review generation — happy customers are automatically prompted for a Google review right after their best moment with you.",
+  "eyebrow": "AI Automation — Review Generation",
+  "h1": "Turn happy customers into 5-star reviews.",
+  "sub": "Automated review requests sent at exactly the right moment — right after a great experience — so your Google rating grows without anyone having to ask in person.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Review Generation",
+    "h2": "Reviews collected on autopilot, not on luck.",
+    "p": "Most happy customers never leave a review simply because nobody asked at the right moment. By2Pixels automates that ask — triggered right after a completed appointment, delivery or purchase — routing happy customers straight to your Google review link, and quietly flagging unhappy ones to your team before they post publicly.",
+    "cards": [
+     [
+      "Automatic Review Requests",
+      "Triggered right after a completed job, appointment or order — while the experience is still fresh."
+     ],
+     [
+      "Sentiment Pre-Screening",
+      "A quick automated check routes happy customers to Google and flags unhappy ones privately first."
+     ],
+     [
+      "SMS & WhatsApp Delivery",
+      "Review requests sent where customers actually reply, with a direct one-tap link."
+     ],
+     [
+      "Smart Follow-Up",
+      "A gentle automatic nudge if the first request goes unanswered."
+     ],
+     [
+      "Multi-Platform Requests",
+      "Google, Facebook or industry-specific review platforms — whichever moves the needle for you."
+     ],
+     [
+      "Review Dashboard",
+      "Track requests sent, reviews earned and rating trend in one place."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deploy it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Identify the Trigger Moment",
+      "We find the exact point in your customer journey where satisfaction peaks."
+     ],
+     [
+      "Build the Ask",
+      "A short, automated message with a direct link to leave a review."
+     ],
+     [
+      "Add Sentiment Screening",
+      "Unhappy customers get routed to your support team, not a public review."
+     ],
+     [
+      "Connect Your Channels",
+      "SMS and WhatsApp delivery wired into your booking or order system."
+     ],
+     [
+      "Launch & Track",
+      "Live automation with monthly reporting on review volume and rating trend."
+     ]
+    ],
+    "paras": [
+     "We find the exact point in your customer journey where satisfaction peaks.",
+     "A short, automated message with a direct link to leave a review.",
+     "Unhappy customers get routed to your support team, not a public review.",
+     "SMS and WhatsApp delivery wired into your booking or order system.",
+     "Live automation with monthly reporting on review volume and rating trend."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More AI Automation",
+    "h2": "Explore the rest of the automation suite",
+    "p": "",
+    "cards": [
+     [
+      "AI Chatbots & Voice Bots",
+      "AI chatbots and voice bots deployed across your website, WhatsApp and phone lines — trained on your business,…"
+     ],
+     [
+      "Lead Qualification",
+      "Every inbound enquiry — form, call, WhatsApp or DM — automatically scored, qualified and routed, so your…"
+     ],
+     [
+      "Automated Booking Systems",
+      "Calendar-synced booking flows on your website and WhatsApp that let customers pick a slot, confirm and…"
+     ],
+     [
+      "Appointment Reminders",
+      "Automatic SMS, WhatsApp and email reminders sent at exactly the right moments before every appointment —…"
+     ],
+     [
+      "WhatsApp Automation",
+      "WhatsApp Business API automation that replies instantly, shares your catalog, sends broadcasts and books…"
+     ],
+     [
+      "Instagram Automation",
+      "Automated Instagram replies that turn \"price?\" comments and DM enquiries into captured leads the moment they…"
+     ]
+    ],
+    "links": [
+     "ai-chatbots-voice-bots.html",
+     "lead-qualification.html",
+     "automated-booking-systems.html",
+     "appointment-reminders.html",
+     "whatsapp-automation.html",
+     "instagram-automation.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "seo-services": {
+  "title": "SEO Services Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels provides on-page, technical and off-page SEO services in Bangalore to help businesses rank higher and win qualified organic traffic.",
+  "eyebrow": "Digital Marketing — SEO Services",
+  "h1": "Rank higher. Pay less for traffic.",
+  "sub": "On-page, technical and off-page SEO built to win qualified organic traffic — the kind that keeps showing up long after a paid campaign ends.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "SEO Services",
+    "h2": "SEO that compounds instead of resetting every month.",
+    "p": "Paid ads stop the moment you stop paying. SEO is the one channel that keeps working after the campaign ends. By2Pixels runs technical SEO audits, on-page optimization, content strategy and off-page authority building — all measured against one number: qualified organic traffic that turns into enquiries.",
+    "cards": [
+     [
+      "Technical SEO Audits",
+      "Site speed, crawlability and indexing issues found and fixed before they cap your rankings."
+     ],
+     [
+      "On-Page Optimization",
+      "Titles, meta descriptions, headings and content structured around real search intent."
+     ],
+     [
+      "Keyword Research & Strategy",
+      "High-intent keywords your actual customers search, not just high-volume vanity terms."
+     ],
+     [
+      "Local SEO & Google Business Profile",
+      "Local pack visibility for businesses that depend on nearby customers finding them."
+     ],
+     [
+      "Content & Link Building",
+      "Authority-building content and outreach that earns links, not buys risky ones."
+     ],
+     [
+      "Rank & Traffic Reporting",
+      "Clear monthly reporting on rankings, traffic and the leads they're producing."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Technical Audit",
+      "A full crawl of your site to find and fix what's capping your rankings."
+     ],
+     [
+      "Keyword & Competitor Research",
+      "High-intent keywords identified against what your competitors already rank for."
+     ],
+     [
+      "On-Page Optimization",
+      "Titles, content and structure optimized page by page."
+     ],
+     [
+      "Content & Authority Building",
+      "Content and outreach built to earn rankings and links."
+     ],
+     [
+      "Track & Report",
+      "Monthly reporting on rankings, traffic and the leads they produce."
+     ]
+    ],
+    "paras": [
+     "A full crawl of your site to find and fix what's capping your rankings.",
+     "High-intent keywords identified against what your competitors already rank for.",
+     "Titles, content and structure optimized page by page.",
+     "Content and outreach built to earn rankings and links.",
+     "Monthly reporting on rankings, traffic and the leads they produce."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Digital Marketing",
+    "h2": "Explore the rest of the digital marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "Google & Meta Ads",
+      "Performance-driven Google and Meta Ads campaigns built around cost-per-acquisition and return on ad spend —…"
+     ],
+     [
+      "Social Media Marketing",
+      "Content calendars, community management and platform-native creative that keeps your brand active daily — not…"
+     ],
+     [
+      "LinkedIn & B2B Marketing",
+      "High-value lead generation for long sales cycles through LinkedIn Ads, content and account-based outreach —…"
+     ],
+     [
+      "Email & CRM Marketing",
+      "Automated lifecycle emails and CRM flows that turn one-time buyers into repeat customers — without you…"
+     ],
+     [
+      "Analytics & Reporting",
+      "Clear monthly dashboards tracking traffic, leads and ROI — no jargon, no vanity metrics, just numbers that…"
+     ]
+    ],
+    "links": [
+     "google-meta-ads.html",
+     "social-media-marketing.html",
+     "linkedin-b2b-marketing.html",
+     "email-crm-marketing.html",
+     "analytics-reporting.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "social-media-marketing": {
+  "title": "Social Media Marketing Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels runs social media marketing for brands in Bangalore — content calendars, community management and platform-native creative that keeps you active daily.",
+  "eyebrow": "Digital Marketing — Social Media Marketing",
+  "h1": "A social presence that stays active, not abandoned.",
+  "sub": "Content calendars, community management and platform-native creative that keeps your brand active daily — not a page that goes quiet after month one.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Social Media Marketing",
+    "h2": "Social media managed like a channel, not an afterthought.",
+    "p": "Most brand social pages die from neglect, not bad content. By2Pixels manages your social presence end-to-end — planning, creating, posting and responding — so your brand stays visible and active without eating up your own time.",
+    "cards": [
+     [
+      "Content Calendar & Planning",
+      "A planned monthly calendar, not scrambled last-minute posting."
+     ],
+     [
+      "Platform-Native Creative",
+      "Content designed for how each platform actually performs, not one asset reused everywhere."
+     ],
+     [
+      "Community Management",
+      "Comments and DMs responded to promptly, keeping engagement — and trust — alive."
+     ],
+     [
+      "Reels & Short-Form Video",
+      "Short-form video content built for the format driving most organic reach right now."
+     ],
+     [
+      "Influencer & UGC Coordination",
+      "Creator content coordinated alongside your organic and paid social strategy."
+     ],
+     [
+      "Performance Reporting",
+      "Reach, engagement and follower growth reported monthly in plain numbers."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Brand & Audience Audit",
+      "Understanding your brand voice and who you're actually trying to reach."
+     ],
+     [
+      "Content Strategy & Calendar",
+      "A monthly plan built around themes, formats and key dates."
+     ],
+     [
+      "Content Production",
+      "Creative produced in-house or coordinated with creators."
+     ],
+     [
+      "Publishing & Community Management",
+      "Scheduled posting and active engagement with your audience."
+     ],
+     [
+      "Monthly Reporting",
+      "Clear numbers on reach, engagement and growth."
+     ]
+    ],
+    "paras": [
+     "Understanding your brand voice and who you're actually trying to reach.",
+     "A monthly plan built around themes, formats and key dates.",
+     "Creative produced in-house or coordinated with creators.",
+     "Scheduled posting and active engagement with your audience.",
+     "Clear numbers on reach, engagement and growth."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Digital Marketing",
+    "h2": "Explore the rest of the digital marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "SEO Services",
+      "On-page, technical and off-page SEO built to win qualified organic traffic — the kind that keeps showing up…"
+     ],
+     [
+      "Google & Meta Ads",
+      "Performance-driven Google and Meta Ads campaigns built around cost-per-acquisition and return on ad spend —…"
+     ],
+     [
+      "LinkedIn & B2B Marketing",
+      "High-value lead generation for long sales cycles through LinkedIn Ads, content and account-based outreach —…"
+     ],
+     [
+      "Email & CRM Marketing",
+      "Automated lifecycle emails and CRM flows that turn one-time buyers into repeat customers — without you…"
+     ],
+     [
+      "Analytics & Reporting",
+      "Clear monthly dashboards tracking traffic, leads and ROI — no jargon, no vanity metrics, just numbers that…"
+     ]
+    ],
+    "links": [
+     "seo-services.html",
+     "google-meta-ads.html",
+     "linkedin-b2b-marketing.html",
+     "email-crm-marketing.html",
+     "analytics-reporting.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "talent-ambassador-programs": {
+  "title": "Brand Ambassador & Talent Programs Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels builds long-term brand ambassador programs in Bangalore — ongoing creator partnerships built for sustained visibility, not one-off posts.",
+  "eyebrow": "Influencer Marketing — Talent & Ambassador Programs",
+  "h1": "One post fades. A partnership compounds.",
+  "sub": "Ongoing brand ambassador programs and long-term creator partnerships built for sustained visibility — not a single post that's forgotten in 24 hours.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Talent & Ambassador Programs",
+    "h2": "Why one-off posts underperform against long-term partnerships.",
+    "p": "A single sponsored post reads as an ad. A creator posting about your brand consistently over months reads as a genuine endorsement. By2Pixels builds and manages long-term ambassador programs — structured retainers, content cadences and relationship management — designed for compounding trust, not a one-time spike.",
+    "cards": [
+     [
+      "Ambassador Program Design",
+      "Retainer structures and content cadences built around your budget and goals."
+     ],
+     [
+      "Long-Term Creator Contracts",
+      "Multi-month or multi-year agreements negotiated cleanly, with clear deliverables."
+     ],
+     [
+      "Ongoing Relationship Management",
+      "A single point of contact managing the relationship, not a new negotiation every month."
+     ],
+     [
+      "Content Cadence Planning",
+      "A steady drumbeat of content planned across the length of the partnership."
+     ],
+     [
+      "Performance Tracking Over Time",
+      "Reach and engagement tracked across the partnership, not just per post."
+     ],
+     [
+      "Renewal & Scaling Strategy",
+      "Clear recommendations on which partnerships to renew, scale or retire."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Program Strategy",
+      "Defining the right retainer structure and cadence for your goals."
+     ],
+     [
+      "Ambassador Selection",
+      "Creators selected for long-term fit, not just short-term reach."
+     ],
+     [
+      "Contract & Retainer Setup",
+      "Agreements structured with clear deliverables and terms."
+     ],
+     [
+      "Ongoing Content Management",
+      "Content planned and delivered on a consistent schedule."
+     ],
+     [
+      "Quarterly Performance Review",
+      "Regular check-ins on performance and renewal decisions."
+     ]
+    ],
+    "paras": [
+     "Defining the right retainer structure and cadence for your goals.",
+     "Creators selected for long-term fit, not just short-term reach.",
+     "Agreements structured with clear deliverables and terms.",
+     "Content planned and delivered on a consistent schedule.",
+     "Regular check-ins on performance and renewal decisions."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Influencer Marketing",
+    "h2": "Explore the rest of the influencer marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "Creator & Celebrity Sourcing",
+      "A vetted talent network across fashion, tech, fitness, beauty and lifestyle niches — from nano creators to…"
+     ],
+     [
+      "Campaign Management",
+      "Briefs, timelines, contracts and delivery, coordinated from start to finish — so your influencer campaign…"
+     ],
+     [
+      "UGC & Video Production",
+      "Authentic, creator-shot content and short-form video, licensed for your paid ads, website and social channels…"
+     ],
+     [
+      "Contracts & Negotiation",
+      "Fair-rate negotiation and usage rights handled cleanly, so there are no surprises later — for you or the…"
+     ],
+     [
+      "Performance Tracking",
+      "Reach, engagement and conversion tracked per creator, with transparent reporting after every campaign — no…"
+     ]
+    ],
+    "links": [
+     "creator-celebrity-sourcing.html",
+     "influencer-campaign-management.html",
+     "ugc-video-production.html",
+     "influencer-contracts-negotiation.html",
+     "influencer-performance-tracking.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "terms": {
+  "title": "Terms of Service - By2Pixels",
+  "desc": "The terms that govern your use of www.by2pixels.com and engagements with By2Pixels Pvt. Ltd.",
+  "eyebrow": "Legal",
+  "h1": "Terms of Service",
+  "sub": "The terms that govern your use of this website and our services.",
+  "sections": [
+   {
+    "cls": "section-tight",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [
+     [
+      "1. Acceptance of Terms",
+      "By accessing or using www.by2pixels.com, or engaging By2Pixels Pvt. Ltd. (\"By2Pixels,\" \"we,\" \"us\") for services, you agree to be bound by these Terms of Service. If you do not agree, please do not use this website or our services."
+     ],
+     [
+      "2. Services Provided",
+      "By2Pixels provides website development, digital marketing, influencer marketing, and AI automation services to businesses. The specific scope, deliverables, timeline, and fees for any engagement are agreed separately in a proposal, quote, or service agreement between By2Pixels and the client, and those documents govern the specific engagement alongside these general Terms."
+     ],
+     [
+      "3. Use of This Website",
+      "You agree to use this website only for lawful purposes and not to attempt to disrupt, hack, or misuse it, including its contact forms, in any way."
+     ],
+     [
+      "4. Intellectual Property",
+      "All content on this website — including text, design, graphics, and code — is the property of By2Pixels unless otherwise noted, and may not be copied or reused without our written permission. Work delivered to clients under a signed agreement is governed by the intellectual property terms in that specific agreement."
+     ],
+     [
+      "5. Client Engagements & Payments",
+      "Project timelines, payment terms, and deliverables for any paid engagement are set out in the applicable proposal or service agreement. General website content, including case studies and stated statistics, is illustrative of our work and experience and does not itself constitute a service contract."
+     ],
+     [
+      "6. Third-Party Links & Services",
+      "This site may link to or embed third-party services (such as Google Maps, WhatsApp, or client websites referenced in our portfolio). We are not responsible for the content, availability, or practices of those third-party sites."
+     ],
+     [
+      "7. Limitation of Liability",
+      "By2Pixels is not liable for any indirect, incidental, or consequential damages arising from your use of this website. Our liability in connection with any paid engagement is limited as set out in the relevant service agreement."
+     ],
+     [
+      "8. Indemnification",
+      "You agree to indemnify and hold By2Pixels harmless from any claims, damages, or expenses arising from your misuse of this website or violation of these Terms."
+     ],
+     [
+      "9. Governing Law",
+      "These Terms are governed by the laws of India, and any disputes will be subject to the exclusive jurisdiction of the courts of Bengaluru, Karnataka."
+     ],
+     [
+      "10. Changes to These Terms",
+      "We may revise these Terms from time to time. The \"Last updated\" date at the top of this page reflects the most recent revision. Continued use of this website after changes constitutes acceptance of the revised Terms."
+     ],
+     [
+      "11. Contact Us",
+      "Questions about these Terms can be sent to contact@by2pixels.com or +91 97313 56699."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "ugc-video-production": {
+  "title": "UGC & Video Production Agency in Bangalore - By2Pixels",
+  "desc": "By2Pixels produces authentic, creator-shot UGC and short-form video in Bangalore, licensed for your paid ads, website and social channels.",
+  "eyebrow": "Influencer Marketing — UGC & Video Production",
+  "h1": "Content that looks like a customer made it — because they did.",
+  "sub": "Authentic, creator-shot content and short-form video, licensed for your paid ads, website and social channels — the format outperforming polished studio ads.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "UGC & Video Production",
+    "h2": "UGC that performs because it doesn't look like an ad.",
+    "p": "Polished studio ads increasingly underperform against raw, authentic creator content — because audiences trust it more. By2Pixels produces UGC and short-form video with vetted creators, fully licensed for use across your paid ads, website and social channels, giving you a steady library of high-performing, on-brand content.",
+    "cards": [
+     [
+      "UGC Content Production",
+      "Authentic, creator-shot content built to feel native, not staged."
+     ],
+     [
+      "Short-Form Video for Reels & Ads",
+      "Vertical, hook-first video built for how people actually watch today."
+     ],
+     [
+      "Usage Rights & Licensing",
+      "Full usage rights secured upfront, so content is cleared for paid ad use."
+     ],
+     [
+      "Product Seeding Coordination",
+      "Product sent to the right creators to generate organic-feeling content at scale."
+     ],
+     [
+      "Ad-Ready Variations",
+      "Multiple cuts and hooks produced per shoot, ready for A/B testing in ad accounts."
+     ],
+     [
+      "Content Library Management",
+      "All produced assets organized and delivered in a ready-to-use library."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Creative Brief",
+      "Hooks, angles and formats planned around your ad and content goals."
+     ],
+     [
+      "Creator Matching",
+      "The right creators matched to the product and message."
+     ],
+     [
+      "Production",
+      "Content shot in an authentic, native style."
+     ],
+     [
+      "Editing & Variations",
+      "Multiple cuts produced for testing across channels."
+     ],
+     [
+      "Licensing & Delivery",
+      "Usage rights confirmed and assets delivered ready to use."
+     ]
+    ],
+    "paras": [
+     "Hooks, angles and formats planned around your ad and content goals.",
+     "The right creators matched to the product and message.",
+     "Content shot in an authentic, native style.",
+     "Multiple cuts produced for testing across channels.",
+     "Usage rights confirmed and assets delivered ready to use."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Influencer Marketing",
+    "h2": "Explore the rest of the influencer marketing suite",
+    "p": "",
+    "cards": [
+     [
+      "Creator & Celebrity Sourcing",
+      "A vetted talent network across fashion, tech, fitness, beauty and lifestyle niches — from nano creators to…"
+     ],
+     [
+      "Campaign Management",
+      "Briefs, timelines, contracts and delivery, coordinated from start to finish — so your influencer campaign…"
+     ],
+     [
+      "Long-Term Talent Network",
+      "Ongoing brand ambassador programs and long-term creator partnerships built for sustained visibility — not a…"
+     ],
+     [
+      "Contracts & Negotiation",
+      "Fair-rate negotiation and usage rights handled cleanly, so there are no surprises later — for you or the…"
+     ],
+     [
+      "Performance Tracking",
+      "Reach, engagement and conversion tracked per creator, with transparent reporting after every campaign — no…"
+     ]
+    ],
+    "links": [
+     "creator-celebrity-sourcing.html",
+     "influencer-campaign-management.html",
+     "talent-ambassador-programs.html",
+     "influencer-contracts-negotiation.html",
+     "influencer-performance-tracking.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "ux-ui-design": {
+  "title": "UX/UI Design Services in Bangalore - By2Pixels",
+  "desc": "By2Pixels designs user-centered UX/UI for websites and apps in Bangalore — wireframes, interface design and prototypes built around how your customers actually behave.",
+  "eyebrow": "Website Development — UX/UI Design",
+  "h1": "Design that gets out of the way.",
+  "sub": "Wireframes, interface design and prototypes built around how your customers actually think, click and buy — not templated defaults dressed up as design.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "UX/UI Design",
+    "h2": "UX/UI design that removes friction, not adds decoration.",
+    "p": "Good design isn't about looking clever — it's about getting a visitor from landing to converting with as little friction as possible. By2Pixels' UX/UI design process starts with how your customers actually behave: what they're looking for, what makes them hesitate, and what makes them click. Every wireframe and interface decision is made to serve that journey.",
+    "cards": [
+     [
+      "User Research & Wireframing",
+      "Low-fidelity wireframes mapped to your actual customer journey before a single pixel is styled."
+     ],
+     [
+      "Interface Design",
+      "Clean, on-brand interface design across every screen and state — desktop, tablet and mobile."
+     ],
+     [
+      "Design Systems",
+      "Reusable components and style guides so your site stays consistent as it grows."
+     ],
+     [
+      "Usability Testing",
+      "Real user feedback on prototypes before development starts, catching friction points early."
+     ],
+     [
+      "Accessibility-First Design",
+      "Interfaces designed to be usable by everyone, not just your average visitor."
+     ],
+     [
+      "Developer Handoff",
+      "Pixel-accurate specs and assets handed off clean, so nothing gets lost in translation to code."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Discovery & Research",
+      "We study your business, audience and competitors before any design work starts."
+     ],
+     [
+      "Wireframing",
+      "Low-fidelity layouts mapped to your customer journey and key conversion points."
+     ],
+     [
+      "Visual Design",
+      "On-brand interface design applied across every screen and device."
+     ],
+     [
+      "Prototyping & Testing",
+      "Clickable prototypes tested with real users before development begins."
+     ],
+     [
+      "Developer Handoff",
+      "Clean specs and assets delivered so nothing is lost moving into code."
+     ]
+    ],
+    "paras": [
+     "We study your business, audience and competitors before any design work starts.",
+     "Low-fidelity layouts mapped to your customer journey and key conversion points.",
+     "On-brand interface design applied across every screen and device.",
+     "Clickable prototypes tested with real users before development begins.",
+     "Clean specs and assets delivered so nothing is lost moving into code."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Website Development",
+    "h2": "Explore the rest of the website development suite",
+    "p": "",
+    "cards": [
+     [
+      "Custom Development",
+      "Hand-built front-ends and scalable back-ends engineered for speed and long-term maintainability — not another…"
+     ],
+     [
+      "E-commerce Development",
+      "Shopify, WooCommerce and custom storefronts engineered for real traffic, real checkouts and real revenue —…"
+     ],
+     [
+      "Web & Mobile Apps",
+      "Product-grade web apps and progressive web apps built on modern, maintainable frameworks — engineered to…"
+     ],
+     [
+      "Landing Pages",
+      "High-conversion landing pages for campaigns, product launches and paid ad traffic — designed around one goal,…"
+     ],
+     [
+      "Hosting & Maintenance",
+      "Domain, hosting, security patches and round-the-clock monitoring — handled after launch, not just before it,…"
+     ]
+    ],
+    "links": [
+     "custom-web-development.html",
+     "ecommerce-website-development.html",
+     "web-mobile-app-development.html",
+     "landing-page-design.html",
+     "website-hosting-maintenance.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "web-mobile-app-development": {
+  "title": "Web & Mobile App Development Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels builds product-grade web apps and progressive web apps in Bangalore on modern, maintainable frameworks — from MVP to full-scale product.",
+  "eyebrow": "Website Development — Web & Mobile Apps",
+  "h1": "From idea to working product.",
+  "sub": "Product-grade web apps and progressive web apps built on modern, maintainable frameworks — engineered to scale past your first hundred users.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Product Discovery",
+      "Understanding the problem, users and success metrics before any build starts."
+     ],
+     [
+      "Technical Architecture",
+      "System design chosen to support your actual scale requirements."
+     ],
+     [
+      "UI & Build",
+      "Interface and core functionality built in focused, testable increments."
+     ],
+     [
+      "Testing & QA",
+      "Real-world testing across devices and usage scenarios."
+     ],
+     [
+      "Launch & Iterate",
+      "Live release followed by fast iteration based on real user data."
+     ]
+    ],
+    "paras": [
+     "Understanding the problem, users and success metrics before any build starts.",
+     "System design chosen to support your actual scale requirements.",
+     "Interface and core functionality built in focused, testable increments.",
+     "Real-world testing across devices and usage scenarios.",
+     "Live release followed by fast iteration based on real user data."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Website Development",
+    "h2": "Explore the rest of the website development suite",
+    "p": "",
+    "cards": [
+     [
+      "UX/UI Design",
+      "Wireframes, interface design and prototypes built around how your customers actually think, click and buy —…"
+     ],
+     [
+      "Custom Development",
+      "Hand-built front-ends and scalable back-ends engineered for speed and long-term maintainability — not another…"
+     ],
+     [
+      "E-commerce Development",
+      "Shopify, WooCommerce and custom storefronts engineered for real traffic, real checkouts and real revenue —…"
+     ],
+     [
+      "Landing Pages",
+      "High-conversion landing pages for campaigns, product launches and paid ad traffic — designed around one goal,…"
+     ],
+     [
+      "Hosting & Maintenance",
+      "Domain, hosting, security patches and round-the-clock monitoring — handled after launch, not just before it,…"
+     ]
+    ],
+    "links": [
+     "ux-ui-design.html",
+     "custom-web-development.html",
+     "ecommerce-website-development.html",
+     "landing-page-design.html",
+     "website-hosting-maintenance.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "website-development": {
+  "title": "Website Development Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels is a website development company in Bangalore — custom, responsive websites and e-commerce stores engineered to convert visitors into customers.",
+  "eyebrow": "01 — Website Design & Development",
+  "h1": "Websites that look sharp and sell harder.",
+  "sub": "Custom-built, fully responsive websites and web applications engineered for speed, clarity and conversion — designed and developed end-to-end by an in-house team.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "01 — Web",
+    "h2": "Websites built to convert, not just impress.",
+    "p": "By2Pixels designs and develops custom websites, e-commerce stores and web applications — engineered for speed, clarity and conversion, from the first wireframe to the final line of code. Every build is a fully responsive website, tested across desktop, tablet and mobile before it ever goes live.",
+    "cards": [
+     [
+      "UX / UI Design",
+      "Wireframes and interface design built around how your customers actually think and click, not templated defaults."
+     ],
+     [
+      "Custom Development",
+      "Hand-built front-ends and scalable back-ends — no bloated page builders slowing your site down."
+     ],
+     [
+      "E-commerce Development",
+      "Shopify, WooCommerce and custom storefronts built to handle real traffic and real checkouts at scale."
+     ],
+     [
+      "Web & Mobile Apps",
+      "Product-grade web apps and progressive web apps built on modern, maintainable frameworks."
+     ],
+     [
+      "Landing Pages",
+      "High-conversion landing pages for campaigns, product launches and paid ad traffic."
+     ],
+     [
+      "Hosting & Maintenance",
+      "Domain, hosting, security patches and round-the-clock monitoring — handled after launch, not just before it."
+     ]
+    ],
+    "links": [
+     "ux-ui-design.html",
+     "custom-web-development.html",
+     "ecommerce-website-development.html",
+     "web-mobile-app-development.html",
+     "landing-page-design.html",
+     "website-hosting-maintenance.html"
+    ],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "From brief to launch",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Goal Identification",
+      "We understand your business, your audience and what the website needs to achieve before any design begins."
+     ],
+     [
+      "Research & Planning",
+      "Project analysis, competitor research and a clear timeline agreed upfront."
+     ],
+     [
+      "Design",
+      "Wireframes, design concepts and mockups refined with your feedback until the direction feels right."
+     ],
+     [
+      "Development",
+      "Clean, responsive coding and content integration built for speed, SEO and long-term maintainability."
+     ],
+     [
+      "Testing & Revision",
+      "Full QA across devices and browsers, with bug fixing before anything goes live."
+     ],
+     [
+      "Launch",
+      "A smooth go-live with zero downtime, DNS and hosting handled end-to-end."
+     ],
+     [
+      "Support & Maintenance",
+      "Ongoing updates and a direct line to our team long after the site is live."
+     ]
+    ],
+    "paras": [
+     "We understand your business, your audience and what the website needs to achieve before any design begins.",
+     "Project analysis, competitor research and a clear timeline agreed upfront.",
+     "Wireframes, design concepts and mockups refined with your feedback until the direction feels right.",
+     "Clean, responsive coding and content integration built for speed, SEO and long-term maintainability.",
+     "Full QA across devices and browsers, with bug fixing before anything goes live.",
+     "A smooth go-live with zero downtime, DNS and hosting handled end-to-end.",
+     "Ongoing updates and a direct line to our team long after the site is live."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "website-hosting-maintenance": {
+  "title": "Website Hosting & Maintenance Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels manages hosting, security patches and round-the-clock monitoring for websites in Bangalore — handled after launch, not just before it.",
+  "eyebrow": "Website Development — Hosting & Maintenance",
+  "h1": "Launch day isn’t the finish line.",
+  "sub": "Domain, hosting, security patches and round-the-clock monitoring — handled after launch, not just before it, so your site stays fast, secure and online.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Hosting & Maintenance",
+    "h2": "Maintenance that catches problems before your customers do.",
+    "p": "Most website problems don't happen on launch day — they happen six months later, when a plugin breaks, a certificate expires, or traffic spikes and nobody's watching. By2Pixels handles ongoing hosting, security patching and uptime monitoring so issues get caught and fixed before they cost you customers.",
+    "cards": [
+     [
+      "Managed Hosting",
+      "Fast, reliable hosting configured and managed for you — no server admin required on your end."
+     ],
+     [
+      "Security Patching & Updates",
+      "Regular updates and vulnerability patching to keep your site off attackers' radar."
+     ],
+     [
+      "Uptime Monitoring",
+      "24/7 monitoring with alerts the moment something goes down."
+     ],
+     [
+      "Automated Backups",
+      "Regular backups so a bad update or attack is a five-minute fix, not a disaster."
+     ],
+     [
+      "SSL & Domain Management",
+      "Certificates and domain renewals handled before they lapse, not after."
+     ],
+     [
+      "Performance Monitoring",
+      "Ongoing checks to catch slow-downs before they affect rankings or conversions."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deliver it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "Environment Audit",
+      "A full review of your current hosting, security and backup setup."
+     ],
+     [
+      "Hosting Setup or Migration",
+      "Moved to (or configured on) fast, reliable managed hosting."
+     ],
+     [
+      "Monitoring & Backup Configuration",
+      "Uptime monitoring and automated backups switched on."
+     ],
+     [
+      "Ongoing Patching",
+      "Regular updates applied on a set schedule, not reactively."
+     ],
+     [
+      "Monthly Health Report",
+      "A plain-language report on uptime, security and performance."
+     ]
+    ],
+    "paras": [
+     "A full review of your current hosting, security and backup setup.",
+     "Moved to (or configured on) fast, reliable managed hosting.",
+     "Uptime monitoring and automated backups switched on.",
+     "Regular updates applied on a set schedule, not reactively.",
+     "A plain-language report on uptime, security and performance."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More Website Development",
+    "h2": "Explore the rest of the website development suite",
+    "p": "",
+    "cards": [
+     [
+      "UX/UI Design",
+      "Wireframes, interface design and prototypes built around how your customers actually think, click and buy —…"
+     ],
+     [
+      "Custom Development",
+      "Hand-built front-ends and scalable back-ends engineered for speed and long-term maintainability — not another…"
+     ],
+     [
+      "E-commerce Development",
+      "Shopify, WooCommerce and custom storefronts engineered for real traffic, real checkouts and real revenue —…"
+     ],
+     [
+      "Web & Mobile Apps",
+      "Product-grade web apps and progressive web apps built on modern, maintainable frameworks — engineered to…"
+     ],
+     [
+      "Landing Pages",
+      "High-conversion landing pages for campaigns, product launches and paid ad traffic — designed around one goal,…"
+     ]
+    ],
+    "links": [
+     "ux-ui-design.html",
+     "custom-web-development.html",
+     "ecommerce-website-development.html",
+     "web-mobile-app-development.html",
+     "landing-page-design.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "whatsapp-automation": {
+  "title": "WhatsApp Automation Company in Bangalore - By2Pixels",
+  "desc": "By2Pixels automates WhatsApp Business — instant replies, catalogs, broadcasts and booking, so your busiest customer channel runs itself.",
+  "eyebrow": "AI Automation — WhatsApp Automation",
+  "h1": "Your busiest channel, fully automated.",
+  "sub": "WhatsApp Business API automation that replies instantly, shares your catalog, sends broadcasts and books appointments — inside the app your customers already message you on.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "WhatsApp Automation",
+    "h2": "WhatsApp is already your top channel. Now it runs itself.",
+    "p": "For most Indian businesses, WhatsApp is where customers actually reach out first — and where replies are slowest. By2Pixels sets up WhatsApp Business API automation that answers instantly, shares your product catalog, books appointments and sends broadcasts to your customer list, all inside the conversation customers already trust.",
+    "cards": [
+     [
+      "Instant Auto-Replies",
+      "Common questions answered the second a message lands — pricing, hours, location, availability."
+     ],
+     [
+      "Catalog & Product Sharing",
+      "Your product or service catalog shared directly inside the chat, with pricing and images."
+     ],
+     [
+      "Booking Inside WhatsApp",
+      "Customers check availability and book appointments without ever leaving the chat."
+     ],
+     [
+      "Broadcast Campaigns",
+      "Offers, updates and reminders sent to your saved customer list in one send."
+     ],
+     [
+      "Verified Green Tick Setup",
+      "We handle WhatsApp Business API onboarding and verification for your business."
+     ],
+     [
+      "Message Analytics",
+      "Open rates, response times and conversion tracked across every automated flow."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Our Process",
+    "h2": "How we deploy it",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [
+     [
+      "WhatsApp Business API Setup",
+      "We handle the API application, number migration and business verification."
+     ],
+     [
+      "Design Auto-Reply Flows",
+      "Scripted responses for your most common questions and requests."
+     ],
+     [
+      "Build Catalog & Booking",
+      "Your products and booking flow set up directly inside WhatsApp."
+     ],
+     [
+      "Set Up Broadcast Lists",
+      "Segmented customer lists ready for compliant, opt-in broadcast campaigns."
+     ],
+     [
+      "Launch & Optimize",
+      "Live automation with monthly review of response times and conversion."
+     ]
+    ],
+    "paras": [
+     "We handle the API application, number migration and business verification.",
+     "Scripted responses for your most common questions and requests.",
+     "Your products and booking flow set up directly inside WhatsApp.",
+     "Segmented customer lists ready for compliant, opt-in broadcast campaigns.",
+     "Live automation with monthly review of response times and conversion."
+    ]
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "More AI Automation",
+    "h2": "Explore the rest of the automation suite",
+    "p": "",
+    "cards": [
+     [
+      "AI Chatbots & Voice Bots",
+      "AI chatbots and voice bots deployed across your website, WhatsApp and phone lines — trained on your business,…"
+     ],
+     [
+      "Lead Qualification",
+      "Every inbound enquiry — form, call, WhatsApp or DM — automatically scored, qualified and routed, so your…"
+     ],
+     [
+      "Automated Booking Systems",
+      "Calendar-synced booking flows on your website and WhatsApp that let customers pick a slot, confirm and…"
+     ],
+     [
+      "Appointment Reminders",
+      "Automatic SMS, WhatsApp and email reminders sent at exactly the right moments before every appointment —…"
+     ],
+     [
+      "Review Generation",
+      "Automated review requests sent at exactly the right moment — right after a great experience — so your Google…"
+     ],
+     [
+      "Instagram Automation",
+      "Automated Instagram replies that turn \"price?\" comments and DM enquiries into captured leads the moment they…"
+     ]
+    ],
+    "links": [
+     "ai-chatbots-voice-bots.html",
+     "lead-qualification.html",
+     "automated-booking-systems.html",
+     "appointment-reminders.html",
+     "review-generation.html",
+     "instagram-automation.html"
+    ],
+    "steps": [],
+    "paras": []
+   }
+  ]
+ },
+ "why-choose-us": {
+  "title": "Why Choose By2Pixels - Trusted Digital Agency in Bangalore",
+  "desc": "See why growing brands choose By2Pixels — a Bangalore digital company offering data-driven strategy, transparent reporting and a dedicated project manager since 2025.",
+  "eyebrow": "Why By2Pixels",
+  "h1": "Six reasons established brands stay with us.",
+  "sub": "By2Pixels is a digital company founded in 2025 — the team that answers the phone, hits deadlines, and shows you exactly where your money went.",
+  "sections": [
+   {
+    "cls": "",
+    "eyebrow": "Our Difference",
+    "h2": "Six reasons established brands stay with us.",
+    "p": "By2Pixels was founded in 2025 on a simple idea: brands don't need more noise — they need a partner who answers the phone, hits deadlines, and shows exactly where the money went.",
+    "cards": [
+     [
+      "Data-Driven Strategy",
+      "Every decision — design, ad spend, creator pick — is backed by data, not gut feeling."
+     ],
+     [
+      "Dedicated Project Manager",
+      "One point of contact who knows your account inside out — no passing between departments."
+     ],
+     [
+      "Transparent Reporting",
+      "Plain-language weekly and monthly reports — you'll always know exactly what's happening."
+     ],
+     [
+      "Web, Marketing & Influencer, In-House",
+      "Your website, campaigns and creator partnerships are planned by one connected team, not three vendors."
+     ],
+     [
+      "Fast, Reliable Delivery",
+      "Streamlined processes and senior specialists mean most projects launch in weeks, not quarters."
+     ],
+     [
+      "ROI-Focused Campaigns",
+      "We measure success the way you do — leads, sales and revenue, not just impressions."
+     ]
+    ],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "stats-band",
+    "eyebrow": "",
+    "h2": "",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": []
+   },
+   {
+    "cls": "",
+    "eyebrow": "Client Words",
+    "h2": "What working with us feels like",
+    "p": "",
+    "cards": [],
+    "links": [],
+    "steps": [],
+    "paras": [
+     "By2Pixels rebuilt our website and ran our ad campaigns in the same sprint. Within two months our lead volume nearly doubled.",
+     "Their influencer network delivered creators who actually fit our brand. Engagement outperformed every paid campaign we'd run before.",
+     "Transparent reporting, fast turnarounds, and a team that actually picks up the phone. Exactly what we needed."
+    ]
+   }
+  ]
+ }
+}

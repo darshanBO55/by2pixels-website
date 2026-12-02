@@ -1,0 +1,44 @@
+<a class="fab fab--wa" href="https://wa.me/919731356699?text=Hi%20By2Pixels%2C%20I%27d%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><img src="assets/icons/whatsapp.svg" alt="" width="52" height="52"><span class="fab__tip">Chat on WhatsApp</span></a>
+
+<!-- FAQ chat assistant -->
+<button class="fab fab--bot" type="button" aria-label="Open the By2Pixels assistant" aria-expanded="false" aria-controls="bot">{{i:bot}}<span class="fab__badge">1</span></button>
+<section class="bot" id="bot" aria-label="By2Pixels assistant" hidden>
+  <header class="bot__top">
+    <span class="bot__av"><img src="assets/img/favicon-192.png" alt="" width="40" height="40"></span>
+    <div><b>Pixel, the By2Pixels assistant</b><small><i></i>Online · replies instantly</small></div>
+    <button class="bot__x" type="button" aria-label="Close the assistant">{{i:plus}}</button>
+  </header>
+  <div class="bot__log" role="log" aria-live="polite"></div>
+  <div class="bot__chips"></div>
+  <form class="bot__in" autocomplete="off">
+    <label class="sr-only" for="bot-q">Type your question</label>
+    <input id="bot-q" placeholder="Ask about websites, ads, bots…" maxlength="200">
+    <button type="submit" aria-label="Send">{{i:arrow-right}}</button>
+  </form>
+</section>
+
+<!-- contact popup: opens once when the visitor reaches the end and scrolls back up -->
+<dialog class="pop" id="pop" aria-labelledby="pop-h">
+  <div class="pop__art" aria-hidden="true">
+    <p class="mono">Free growth call</p>
+    <img src="assets/img/logo-ninja-light.png" alt="" width="411" height="176" loading="lazy">
+    <ul><li>{{i:check}}Website and ads audit</li><li>{{i:check}}Where you are losing leads</li><li>{{i:check}}A clear plan, no obligation</li></ul>
+    {{drops}}
+  </div>
+  <form class="pop__form" id="pop-form" action="https://formspree.io/f/xbgrkzyv" method="post" novalidate>
+    <button class="pop__x" type="button" aria-label="Close">{{i:plus}}</button>
+    <span class="pill pill--coral"><span class="dot"></span>Leaving already?</span>
+    <h2 id="pop-h">Your next customer is <span class="g">one click away.</span></h2>
+    <p>Leave your number. We will call you with a free plan to turn your visitors into enquiries.</p>
+    <input type="hidden" name="service_interest" value="Popup: free growth call">
+    <input type="hidden" name="_subject" value="New lead from the By2Pixels popup">
+    <input class="hp" type="text" name="_gotcha" aria-label="Leave this field empty" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="f"><label for="p-name">Full name <i>*</i></label><input id="p-name" name="name" autocomplete="name" required autofocus><span class="err">Please enter your name.</span></div>
+    <div class="f"><label for="p-phone">Phone / WhatsApp <i>*</i></label><input id="p-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err">Please enter a phone number.</span></div>
+    <div class="f"><label for="p-email">Email <i>*</i></label><input id="p-email" name="email" type="email" autocomplete="email" required><span class="err">Please enter a valid email.</span></div>
+    <button class="btn btn--glow" type="submit">Get my free plan {{i:arrow-right}}</button>
+    <p class="form__status" role="status" aria-live="polite"></p>
+    <button class="pop__no" type="button">No thanks, I will keep browsing</button>
+  </form>
+</dialog>
+<button class="fab fab--top" type="button" aria-label="Back to top">{{i:arrow-up}}</button>

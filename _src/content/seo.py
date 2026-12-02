@@ -1,0 +1,224 @@
+# SEO copy for every inner page. Body copy (cards, process steps, intro) comes from old.json,
+# the original site's own text. Facts only: no prices, no invented results or timelines.
+# kw: the search phrase the page targets. h1: keyword heading. tag: the short punchy line.
+
+HUBS = {
+  'website-development': ['custom-web-development', 'ecommerce-website-development', 'landing-page-design', 'ux-ui-design', 'web-mobile-app-development', 'website-hosting-maintenance'],
+  'digital-marketing': ['seo-services', 'google-meta-ads', 'social-media-marketing', 'linkedin-b2b-marketing', 'email-crm-marketing', 'analytics-reporting'],
+  'influencer-marketing': ['creator-celebrity-sourcing', 'influencer-campaign-management', 'ugc-video-production', 'talent-ambassador-programs', 'influencer-contracts-negotiation', 'influencer-performance-tracking'],
+  'ai-automation': ['ai-chatbots-voice-bots', 'whatsapp-automation', 'instagram-automation', 'lead-qualification', 'automated-booking-systems', 'appointment-reminders', 'review-generation'],
+}
+HUB_NAMES = {'website-development': 'Website Development', 'digital-marketing': 'Digital Marketing', 'influencer-marketing': 'Influencer Marketing', 'ai-automation': 'AI Automation'}
+HUB_ICON = {'website-development': 'monitor', 'digital-marketing': 'trending-up', 'influencer-marketing': 'megaphone', 'ai-automation': 'bot'}
+
+P = {}
+def page(slug, **k): P[slug] = k
+
+# ---------- hubs ----------
+page('website-development', name='Website Development', kw='website development company in Bengaluru',
+  title='Website Development Company in Bengaluru | By2Pixels',
+  desc='Custom websites, e-commerce stores, landing pages and web apps from a Bengaluru website development company. Fast, mobile-first, built to rank and convert.',
+  h1=['Website development', 'company in Bengaluru'], tag='Websites that look sharp and sell harder.',
+  faqs=[('What kind of websites do you build?', 'Business websites, e-commerce stores, landing pages for ads, and web and mobile apps. Every site is custom designed, mobile-first and set up for Google from the start.'),
+        ('Will my website be SEO friendly?', 'Yes. We build with clean code, fast loading, proper headings, meta tags, structured data and a sitemap, so search engines can read and rank every page.'),
+        ('Do you redesign existing websites?', 'Yes. We can rebuild an existing site on a faster, more modern setup while keeping the pages and content that already rank.'),
+        ('Do you provide hosting and maintenance?', 'Yes. We offer hosting, security updates, backups and monthly maintenance after launch.')])
+page('digital-marketing', name='Digital Marketing', kw='digital marketing agency in Bengaluru',
+  title='Digital Marketing Agency in Bengaluru | By2Pixels',
+  desc='SEO, Google and Meta ads, social media, LinkedIn B2B, email marketing and analytics from a Bengaluru digital marketing agency focused on leads and revenue.',
+  h1=['Digital marketing', 'agency in Bengaluru'], tag='Marketing that shows up on the P&L.',
+  faqs=[('Which digital marketing services do you offer?', 'SEO, Google and Meta ads, social media marketing, LinkedIn B2B marketing, email and CRM marketing, and analytics and reporting.'),
+        ('How do you measure results?', 'Against leads, sales and cost per acquisition, not just impressions. Conversion tracking is set up before campaigns go live, and you get plain-language monthly reports.'),
+        ('Do you work with small businesses?', 'Yes. We work with local businesses and growing brands, and we plan channels around your budget and your customers.'),
+        ('Can you run ads and SEO together?', 'Yes. Ads bring enquiries quickly while SEO builds traffic that keeps coming, and we plan both around the same goals.')])
+page('influencer-marketing', name='Influencer Marketing', kw='influencer marketing agency in Bengaluru',
+  title='Influencer Marketing Agency in Bengaluru | By2Pixels',
+  desc='Creator and celebrity sourcing, campaign management, UGC video, contracts and performance tracking from a Bengaluru influencer marketing agency.',
+  h1=['Influencer marketing', 'agency in Bengaluru'], tag='Influence that feels real, not rented.',
+  faqs=[('How do you choose influencers for my brand?', 'We shortlist creators by audience fit, engagement and content style, not follower count alone, then match them to your budget and goals.'),
+        ('Do you work with micro influencers?', 'Yes. We work across nano, micro, macro and celebrity tiers, and many brands get the best trust and engagement from micro creators.'),
+        ('Who handles contracts and payments to creators?', 'We negotiate rates, deliverables and usage rights and put them in writing before any content is made.'),
+        ('How do you track influencer campaign results?', 'We track reach, engagement and conversions per creator and per post, using tracking links and codes, and report after every campaign.')])
+page('ai-automation', name='AI Automation', kw='AI automation agency in Bengaluru',
+  title='AI Automation & WhatsApp Chatbots in Bengaluru | By2Pixels',
+  desc='AI chatbots, voice bots, WhatsApp and Instagram automation, lead qualification, booking, reminders and review generation for businesses in Bengaluru and India.',
+  h1=['AI automation', 'for growing businesses'], tag='Automation that never clocks out.',
+  faqs=[('What can AI automation do for my business?', 'Answer common questions, capture and qualify leads, book appointments, send reminders and ask happy customers for reviews, on WhatsApp, Instagram, your website and phone.'),
+        ('Will the bot replace my team?', 'No. It handles the repetitive questions and hands conversations to your team when a person is needed.'),
+        ('Which tools can it connect to?', 'Your calendar, CRM, WhatsApp Business, Instagram DMs and website forms, depending on the tools you already use.'),
+        ('Which businesses is it best for?', 'Businesses that answer the same questions all day: clinics, salons, real estate, restaurants, fitness studios, coaching, home services and e-commerce.')])
+
+# ---------- website development ----------
+page('custom-web-development', kw='custom website development in Bengaluru', title='Custom Website Development in Bengaluru | By2Pixels',
+  desc='Custom-coded business websites in Bengaluru: no page builders, no bloat. Fast, secure, SEO-ready sites built around your business and your customers.',
+  h1=['Custom website', 'development'],
+  faqs=[('What is the difference between a custom website and a template?', 'A custom website is designed and coded around your business, so it loads faster, carries no unused code and can do exactly what you need. A template is shared with many other sites.'),
+        ('Can I update the website myself?', 'Yes. We can set up an easy way for your team to edit text, images and pages without touching code.'),
+        ('Is a custom website good for SEO?', 'Yes. Clean code, fast loading and proper page structure help search engines crawl and rank your site.')])
+page('ecommerce-website-development', kw='e-commerce website development in Bengaluru', title='E-commerce Website Development in Bengaluru | By2Pixels',
+  desc='E-commerce website development in Bengaluru: online stores with payments, product filters, inventory and fast checkout, built to sell on mobile.',
+  h1=['E-commerce website', 'development'],
+  faqs=[('Which payment gateways can you add?', 'We integrate the payment gateways your business uses, including popular Indian options for UPI, cards and net banking.'),
+        ('Can customers shop easily on mobile?', 'Yes. Every store is designed mobile-first, with fast product pages, filters and a short checkout.'),
+        ('Can you move my existing store to a new platform?', 'Yes. We can migrate products, customers and orders and set up redirects so you keep your search rankings.')])
+page('landing-page-design', kw='landing page design services', title='Landing Page Design for Ads & Leads | By2Pixels Bengaluru',
+  desc='High-converting landing page design for Google and Meta ads. One page, one goal: more enquiries from the traffic you already pay for.',
+  h1=['Landing page', 'design that converts'],
+  faqs=[('Why do I need a landing page for my ads?', 'A landing page matches the ad the visitor clicked and has one clear action, so more of your paid clicks turn into enquiries than on a general home page.'),
+        ('Do you A/B test landing pages?', 'Yes. We can test headlines, offers and forms to find the version that brings the most leads.'),
+        ('Will the landing page track conversions?', 'Yes. We connect form submissions and calls to Google Ads, Meta and Google Analytics so you can see which ads bring leads.')])
+page('ux-ui-design', kw='UX UI design agency in Bengaluru', title='UX/UI Design Agency in Bengaluru | By2Pixels',
+  desc='UX and UI design in Bengaluru for websites and apps: research, wireframes, interface design and prototypes that make products easy to use.',
+  h1=['UX / UI design', 'for websites and apps'],
+  faqs=[('What is the difference between UX and UI design?', 'UX design shapes how a product works and how easily people reach their goal. UI design is how every screen looks: layout, type, colour and components.'),
+        ('Do you design apps as well as websites?', 'Yes. We design websites, web apps, dashboards and mobile app screens.'),
+        ('Will I see the design before development starts?', 'Yes. You review wireframes and clickable prototypes before anything is built.')])
+page('web-mobile-app-development', kw='web and mobile app development in Bengaluru', title='Web & Mobile App Development in Bengaluru | By2Pixels',
+  desc='Web app, progressive web app and MVP development in Bengaluru: dashboards, admin panels and API integrations built to scale past your first users.',
+  h1=['Web & mobile app', 'development'],
+  faqs=[('What is a progressive web app?', 'A web app that installs from the browser and works like a mobile app, without going through an app store.'),
+        ('Can you build an MVP to test my idea?', 'Yes. We build lean first versions with the core features you need to validate the idea with real users.'),
+        ('Do you support the app after launch?', 'Yes. We keep developing features and fixing issues as real user feedback comes in.')])
+page('website-hosting-maintenance', kw='website maintenance services in Bengaluru', title='Website Hosting & Maintenance in Bengaluru | By2Pixels',
+  desc='Managed website hosting and maintenance in Bengaluru: security updates, backups, uptime monitoring and speed fixes so your site stays fast and safe.',
+  h1=['Website hosting', '& maintenance'],
+  faqs=[('What is included in website maintenance?', 'Security and software updates, backups, uptime monitoring, speed checks and small content changes.'),
+        ('Can you maintain a website you did not build?', 'Yes. We review the site first, then take over updates, backups and monitoring.'),
+        ('What happens if my website goes down?', 'Monitoring alerts us, and we work to restore the site from backups and fix the cause.')])
+
+# ---------- digital marketing ----------
+page('seo-services', kw='SEO services in Bengaluru', title='SEO Services in Bengaluru | SEO Company | By2Pixels',
+  desc='SEO services in Bengaluru: technical audits, on-page SEO, keyword research, local SEO and Google Business Profile, content and link building.',
+  h1=['SEO services', 'in Bengaluru'],
+  faqs=[('How long does SEO take to show results?', 'SEO builds over months, not days. Technical fixes can help quickly, while rankings for competitive keywords grow steadily as content and authority build.'),
+        ('Do you do local SEO for Google Maps?', 'Yes. We optimise your Google Business Profile, reviews, local pages and citations so you show up in the map pack for nearby searches.'),
+        ('Do you guarantee first-page rankings?', 'No honest agency can guarantee rankings, because Google decides them. We guarantee the work: fixes, content and links done properly, and reported every month.'),
+        ('What is included in an SEO audit?', 'Site speed, crawling and indexing, page titles and meta tags, content gaps, backlinks and how you compare with the competitors who rank above you.')])
+page('google-meta-ads', kw='Google Ads and Meta Ads agency in Bengaluru', title='Google Ads & Meta Ads Agency in Bengaluru | By2Pixels',
+  desc='Google Ads and Meta (Facebook and Instagram) ads management in Bengaluru, judged on cost per lead and return on ad spend, with full conversion tracking.',
+  h1=['Google & Meta ads', 'management'],
+  faqs=[('Which is better, Google Ads or Meta Ads?', 'Google Ads reaches people already searching for what you sell. Meta Ads creates demand among people who match your audience. Most businesses do best with both, planned around the budget.'),
+        ('How much should I spend on ads?', 'It depends on your market, your goals and what a customer is worth to you. We recommend a starting budget on the free call and adjust it as results come in.'),
+        ('Do you set up conversion tracking?', 'Yes. Calls, forms and purchases are tracked before campaigns go live, so every rupee is judged on leads and sales.')])
+page('social-media-marketing', kw='social media marketing agency in Bengaluru', title='Social Media Marketing Agency in Bengaluru | By2Pixels',
+  desc='Social media marketing in Bengaluru: content calendars, reels and posts, community management and reporting for Instagram, Facebook and LinkedIn.',
+  h1=['Social media', 'marketing'],
+  faqs=[('Which social media platforms do you manage?', 'Mainly Instagram, Facebook and LinkedIn, chosen by where your customers spend their time.'),
+        ('Do you create the content too?', 'Yes. We plan the calendar and produce posts, reels and stories in your brand style.'),
+        ('Do you reply to comments and messages?', 'Yes. Community management can be included, and replies can be automated with our Instagram automation.')])
+page('linkedin-b2b-marketing', kw='LinkedIn B2B marketing agency', title='LinkedIn & B2B Marketing Agency in Bengaluru | By2Pixels',
+  desc='LinkedIn ads, founder content and account-based outreach that bring B2B leads worth a sales call, for long sales cycles and high-value deals.',
+  h1=['LinkedIn & B2B', 'marketing'],
+  faqs=[('Is LinkedIn good for B2B lead generation?', 'Yes. LinkedIn lets you target by job title, industry and company size, which suits B2B products and services with high deal values.'),
+        ('Do you manage founder or company LinkedIn profiles?', 'Yes. We plan and write content for founder and company pages to build trust with decision-makers.'),
+        ('Can you run LinkedIn ads?', 'Yes. We set up and manage LinkedIn ad campaigns, including lead-gen forms and conversion tracking.')])
+page('email-crm-marketing', kw='email marketing and CRM automation', title='Email Marketing & CRM Automation in Bengaluru | By2Pixels',
+  desc='Email marketing and CRM automation: welcome flows, abandoned-cart emails, newsletters and lifecycle campaigns that turn one-time buyers into repeat customers.',
+  h1=['Email & CRM', 'marketing'],
+  faqs=[('What email automations should every business have?', 'A welcome series, abandoned cart or enquiry follow-ups, post-purchase emails and win-back emails for customers who have gone quiet.'),
+        ('Which CRM and email tools do you work with?', 'We work with the tools you already use, or recommend one that fits your size and budget.'),
+        ('Will my emails land in spam?', 'We set up domain authentication and clean list practices that help emails reach the inbox.')])
+page('analytics-reporting', kw='marketing analytics and reporting services', title='Marketing Analytics & Reporting Dashboards | By2Pixels',
+  desc='Google Analytics 4, conversion tracking and clear monthly dashboards that show traffic, leads, cost per lead and ROI across every marketing channel.',
+  h1=['Marketing analytics', '& reporting'],
+  faqs=[('Do you set up Google Analytics 4?', 'Yes. We set up GA4, Google Tag Manager and conversion events for calls, forms and purchases.'),
+        ('What will my monthly report show?', 'Traffic, leads, cost per lead, sales where they can be tracked, and what we plan to change next, in plain language.'),
+        ('Can you combine data from different channels?', 'Yes. We bring website, ads and social data into one dashboard so you can compare channels side by side.')])
+
+# ---------- influencer marketing ----------
+page('creator-celebrity-sourcing', kw='influencer and celebrity sourcing', title='Influencer & Celebrity Sourcing in India | By2Pixels',
+  desc='Find creators and celebrities who fit your brand: audience-checked influencer sourcing across Instagram and YouTube, from micro creators to celebrities.',
+  h1=['Creator & celebrity', 'sourcing'],
+  faqs=[('How do you check that an influencer is genuine?', 'We review audience quality, engagement patterns, past brand work and content style before we shortlist anyone.'),
+        ('Can you get celebrities for brand campaigns?', 'Yes. We approach celebrity and mainstream talent for endorsement campaigns that need wider reach and credibility.'),
+        ('Do you find regional creators?', 'Yes. We shortlist creators by city, language and niche when your customers are local.')])
+page('influencer-campaign-management', kw='influencer campaign management', title='Influencer Campaign Management Agency | By2Pixels Bengaluru',
+  desc='End-to-end influencer campaign management: briefs, creator coordination, content approvals, posting schedules and reporting, all handled for you.',
+  h1=['Influencer campaign', 'management'],
+  faqs=[('What does campaign management include?', 'Creator briefs, timelines, content reviews, posting schedules, follow-ups and the final performance report.'),
+        ('Can I approve content before it goes live?', 'Yes. Every piece of content is reviewed against your brief and approved by you before posting.'),
+        ('Can you run campaigns with many creators at once?', 'Yes. We coordinate multiple creators so posts go out on a planned schedule for maximum combined reach.')])
+page('ugc-video-production', kw='UGC video production', title='UGC Video Production for Ads & Reels | By2Pixels Bengaluru',
+  desc='User-generated content (UGC) videos for ads, reels and shorts: real-person content scripted around what your buyers ask, made to perform on social.',
+  h1=['UGC video', 'production'],
+  faqs=[('What is UGC content?', 'User-generated content is video made in the style of a real customer: unpolished, honest and native to social feeds, which often makes it perform better in ads.'),
+        ('Can I use UGC videos in my ads?', 'Yes. Usage rights for ads are agreed with the creator before production.'),
+        ('Which formats do you make?', 'Vertical videos for Instagram reels, YouTube shorts and ads, plus cut-downs and hooks for testing.')])
+page('talent-ambassador-programs', kw='brand ambassador programs', title='Brand Ambassador & Long-Term Influencer Programs | By2Pixels',
+  desc='Long-term brand ambassador programs with creators: recurring content and lasting partnerships that build trust instead of one-off posts that fade.',
+  h1=['Brand ambassador', 'programs'],
+  faqs=[('Why choose a long-term ambassador over one-off posts?', 'Repeated mentions from the same trusted creator build familiarity and trust, which a single post rarely does.'),
+        ('How long does an ambassador program run?', 'It is agreed with you and the creator, usually across several months of planned content.'),
+        ('Can ambassadors attend events or launches?', 'Yes. Appearances and launches can be included in the agreement.')])
+page('influencer-contracts-negotiation', kw='influencer contracts and negotiation', title='Influencer Contracts & Rate Negotiation | By2Pixels',
+  desc='Influencer contracts and fee negotiation handled for you: fair rates, clear deliverables, usage rights and exclusivity, with no surprise invoices later.',
+  h1=['Influencer contracts', '& negotiation'],
+  faqs=[('What should an influencer contract include?', 'Deliverables, deadlines, fees, approval steps, usage rights, exclusivity and what happens if a post is late or removed.'),
+        ('What are content usage rights?', 'They decide where and for how long you can reuse a creator’s content, for example in ads or on your website.'),
+        ('Do you negotiate influencer fees?', 'Yes. We benchmark rates and negotiate fair fees and deliverables before anything is signed.')])
+page('influencer-performance-tracking', kw='influencer marketing performance tracking', title='Influencer Performance Tracking & ROI | By2Pixels',
+  desc='Track influencer marketing ROI per creator and per post: reach, engagement, clicks, codes and conversions in one clear report after every campaign.',
+  h1=['Influencer performance', 'tracking'],
+  faqs=[('How do you measure influencer ROI?', 'With unique links, discount codes and platform insights, we connect each creator’s posts to clicks, sign-ups and sales.'),
+        ('What does the campaign report include?', 'Reach, engagement, clicks and conversions per creator and per post, plus what to keep and change next time.'),
+        ('Can you track campaigns run by my own team?', 'Yes. We can set up the tracking and reporting even if you manage the creators yourself.')])
+
+# ---------- AI automation ----------
+page('ai-chatbots-voice-bots', kw='AI chatbot development in Bengaluru', title='AI Chatbot & Voice Bot Development in Bengaluru | By2Pixels',
+  desc='AI chatbots and voice bots for websites, WhatsApp and phone lines that answer questions, qualify leads and book appointments 24/7 in your brand voice.',
+  h1=['AI chatbots', '& voice bots'],
+  faqs=[('Where can an AI chatbot be used?', 'On your website, WhatsApp, Instagram and phone lines, wherever customers ask you questions.'),
+        ('Will the chatbot sound like my business?', 'Yes. Scripts and answers are written around your services, prices and tone, and tested before launch.'),
+        ('Can the bot hand over to a person?', 'Yes. When a question needs a human, the conversation is passed to your team with the details already collected.')])
+page('whatsapp-automation', kw='WhatsApp automation for business', title='WhatsApp Business Automation & Chatbot | By2Pixels',
+  desc='WhatsApp Business API automation: instant replies, catalogues, broadcasts, lead capture, bookings and reminders on the app your customers check first.',
+  h1=['WhatsApp automation', 'for business'],
+  faqs=[('Do I need the WhatsApp Business API?', 'For automation at scale, yes. We help set up the WhatsApp Business API on your number and connect it to the bot.'),
+        ('Can WhatsApp send automatic replies and reminders?', 'Yes. The bot replies instantly, shares catalogues, books appointments and sends reminders and updates.'),
+        ('Can I send broadcast messages?', 'Yes, to customers who have opted in, following WhatsApp’s messaging rules.')])
+page('instagram-automation', kw='Instagram DM automation', title='Instagram DM & Comment Automation | By2Pixels Bengaluru',
+  desc='Instagram automation that replies to comments and DMs instantly, sends prices and links, captures leads and hands hot conversations to your team.',
+  h1=['Instagram DM', 'automation'],
+  faqs=[('How does comment-to-DM automation work?', 'When someone comments a keyword like “price” on a post or reel, they automatically get a DM with the details or a booking link.'),
+        ('Is Instagram automation allowed?', 'Yes, when it uses Instagram’s official messaging tools, which is how we set it up.'),
+        ('Can the leads go into my CRM?', 'Yes. Names and contact details collected in the DM can be sent to your CRM or a spreadsheet.')])
+page('lead-qualification', kw='automated lead qualification', title='Automated Lead Qualification with AI | By2Pixels',
+  desc='AI lead qualification that asks the right questions, scores every enquiry and sends only sales-ready leads to your team, with the details already collected.',
+  h1=['Automated lead', 'qualification'],
+  faqs=[('What is lead qualification?', 'Finding out whether an enquiry is a good fit, for example budget, location, need and timing, before your team spends time on a call.'),
+        ('Where does qualification happen?', 'In the chat on your website, WhatsApp or Instagram, or right after a form is submitted.'),
+        ('What happens to leads that are not ready?', 'They can be sent helpful information and follow-ups automatically until they are ready to talk.')])
+page('automated-booking-systems', kw='online appointment booking system', title='Automated Appointment Booking System | By2Pixels',
+  desc='Online booking systems that let customers book, reschedule and pay any time, synced to your calendar and connected to WhatsApp and your website.',
+  h1=['Automated booking', 'systems'],
+  faqs=[('Can customers book on WhatsApp?', 'Yes. Customers can pick a time in WhatsApp, on your website or through a booking link.'),
+        ('Will bookings sync with my calendar?', 'Yes. Bookings go straight into your calendar so slots are never double-booked.'),
+        ('Can customers reschedule or cancel themselves?', 'Yes, within the rules you set.')])
+page('appointment-reminders', kw='automated appointment reminders', title='Automated Appointment Reminders on WhatsApp & SMS | By2Pixels',
+  desc='Automated appointment reminders on WhatsApp, SMS and email that cut no-shows, with confirm and reschedule options built into every message.',
+  h1=['Automated appointment', 'reminders'],
+  faqs=[('How do appointment reminders reduce no-shows?', 'Customers are reminded at the right times and can confirm or reschedule in one tap, so empty slots can be refilled.'),
+        ('Which channels can reminders use?', 'WhatsApp, SMS and email.'),
+        ('When are reminders sent?', 'On a schedule you choose, for example a day before and a few hours before the appointment.')])
+page('review-generation', kw='Google review generation', title='Google Review Generation for Local Businesses | By2Pixels',
+  desc='Automated Google review requests after every visit or purchase, so happy customers leave 5-star reviews and your business climbs in Google Maps.',
+  h1=['Google review', 'generation'],
+  faqs=[('How do you get more Google reviews?', 'We send a short, friendly review request by WhatsApp, SMS or email right after a good visit or purchase, with a one-tap link to your Google review page.'),
+        ('Is it allowed to ask customers for reviews?', 'Yes. Google allows asking for reviews. It does not allow buying reviews or offering rewards for them, and we never do.'),
+        ('Do more reviews help local SEO?', 'Yes. The number, quality and freshness of reviews are among the signals for ranking in Google Maps.')])
+
+# ---------- company & legal ----------
+page('about-us', kind='about', name='About Us', kw='about By2Pixels', title='About By2Pixels | Digital Agency in Bengaluru',
+  desc='By2Pixels is a Bengaluru digital agency, founded in 2025, building websites, marketing and influencer campaigns and AI automation for growing brands.',
+  h1=['About', 'By2Pixels'], tag='We build digital experiences that help businesses grow.',
+  faqs=[('When was By2Pixels founded?', 'By2Pixels was founded in 2025 in Bengaluru.'),
+        ('Where is your office?', '3rd Floor, Maruthi Complex, BEML Layout 3rd Stage, Rajarajeshwari Nagar, Bengaluru 560098.'),
+        ('Who do you work with?', 'Local businesses and growing brands in 4 countries: India, UK, USA and Australia.')])
+page('why-choose-us', kind='why', name='Why Choose Us', kw='why choose By2Pixels', title='Why Choose By2Pixels | Bengaluru Digital Agency',
+  desc='Why brands choose By2Pixels: one team for web, marketing, influencers and AI, data-led decisions, a dedicated manager and plain-language reporting.',
+  h1=['Why choose', 'By2Pixels'], tag='The team that answers the phone, hits deadlines and shows where the money went.',
+  faqs=[('Will I have one point of contact?', 'Yes. You get a dedicated project manager who knows your account.'),
+        ('How often will I get reports?', 'You get plain-language monthly reports, with updates in between while work is in progress.'),
+        ('Can you handle web, marketing and automation together?', 'Yes. One team plans and runs all four, so your website, campaigns and automation work together.')])
+page('privacy-policy', kind='legal', name='Privacy Policy', title='Privacy Policy | By2Pixels', desc='How By2Pixels collects, uses and protects the information you share through www.by2pixels.com.', h1=['Privacy', 'policy'])
+page('terms', kind='legal', name='Terms of Service', title='Terms of Service | By2Pixels', desc='The terms that apply when you use www.by2pixels.com and By2Pixels services.', h1=['Terms of', 'service'])
