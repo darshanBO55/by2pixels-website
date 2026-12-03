@@ -559,6 +559,25 @@ def sitemap():
     x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{U}{u}</loc><lastmod>{today}</lastmod><priority>{p}</priority></url>\n' for u, p in urls) + '</urlset>\n'
     (root/'sitemap.xml').write_text(x)
 
+def llms_txt():
+    # plain-text summary for AI assistants (llmstxt.org); facts only, generated from the same data as the pages
+    L = ['# By2Pixels', '',
+         '> By2Pixels is a digital agency in Bengaluru, India, offering website development, digital marketing, influencer marketing and AI automation (WhatsApp, Instagram and website chatbots). It works with 50+ clients across India, the UK, the USA and Australia.', '',
+         '- Office: 3rd Floor, Maruthi Complex, 1139, BEML Layout 3rd Stage, Rajarajeshwari Nagar, Bengaluru, Karnataka 560098, India',
+         '- Phone and WhatsApp: +91 97313 56699',
+         '- Email: contact@by2pixels.com',
+         '- Instagram: https://www.instagram.com/by2pixels/',
+         '- Clients include Relgrow, MBQS (UK), Sri Sai Gold Palace, Samson Solar Energy, Detailing Daddy, Clove Dental, Taneira, The Tribe, IAS BABA and MAAC.', '']
+    for h, subs in HUBS.items():
+        L += [f'## {HUB_NAMES[h]}', '', f'- [{HUB_NAMES[h]}]({U}{h}): {P[h]["desc"]}']
+        L += [f'- [{name_of(s)}]({U}{s}): {P[s]["desc"]}' for s in subs]
+        L.append('')
+    L += ['## Company', '', f'- [Home]({U}): services overview, work, process and FAQs',
+          f'- [About By2Pixels]({U}about-us): {P["about-us"]["desc"]}',
+          f'- [Why choose By2Pixels]({U}why-choose-us): {P["why-choose-us"]["desc"]}', '',
+          '## Optional', '', f'- [Privacy policy]({U}privacy-policy)', f'- [Terms]({U}terms)', '']
+    (root/'llms.txt').write_text('\n'.join(L))
+
 if __name__ == '__main__':
     build_home()
     for h in HUBS: build_hub(h)
@@ -568,4 +587,5 @@ if __name__ == '__main__':
     for s in ['privacy-policy', 'terms']: build_legal(s)
     build_404()
     sitemap()
+    llms_txt()
     print('built', 1 + len(HUBS) + sum(map(len, HUBS.values())) + 4, 'pages')
