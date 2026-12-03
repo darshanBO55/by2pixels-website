@@ -505,7 +505,7 @@ def build_company(slug):
 
 def build_legal(slug):
     d = P[slug]; crumbs = [('Home', '/'), (d['name'], slug + '.html')]
-    raw = open(root.parent/f'{slug}.html').read()
+    raw = open(root/'_src/content/legal'/f'{slug}.html').read()
     m = re.search(r'<section class="section-tight">(.*?)</section>', raw, re.S)
     body = m.group(1)
     body = re.sub(r'<svg.*?</svg>', '', body, flags=re.S)
