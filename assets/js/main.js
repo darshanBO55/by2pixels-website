@@ -92,6 +92,16 @@
     qa.classList.toggle('open', open); b.setAttribute('aria-expanded', open);
   }));
 
+  /* analytics key events: leads, calls, WhatsApp and email taps (no personal details are sent) */
+  const track = (name, params) => { try { window.gtag && gtag('event', name, params || {}); } catch {} };
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+    const h = a.getAttribute('href'), where = a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : a.closest('#contact') ? 'contact' : a.closest('.bot') ? 'chatbot' : 'page';
+    if (h.startsWith('tel:')) track('click_call', { link_location: where });
+    else if (h.includes('wa.me/')) track('click_whatsapp', { link_location: where });
+    else if (h.startsWith('mailto:')) track('click_email', { link_location: where });
+  });
+
   /* forms: check on submit, post to Formspree, success only after a real answer */
   const wire = (form, onDone) => form && form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -113,6 +123,7 @@
       form.reset(); status.className = 'form__status ok';
       status.textContent = 'Thank you. Your request is in and we will call you back soon.';
       try { sessionStorage.setItem('b2p-lead', '1'); } catch {}
+      track('generate_lead', { form_id: form.id || 'form' });
       onDone && onDone();
     } catch {
       status.className = 'form__status no';

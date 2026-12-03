@@ -335,7 +335,7 @@ def tail(service=None):
     c = PARTS['contact']
     if service:
         c = c.replace(f'<option>{service}</option>', f'<option selected>{service}</option>')
-    return c + '\n' + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="assets/js/main.js" defer></script>\n</body>\n</html>\n'
+    return c + '\n' + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="assets/js/main.js?v=20261203" defer></script>\n</body>\n</html>\n'
 
 def service_schema(slug, d, family):
     return {'@type': 'Service', '@id': U + slug + '.html#service', 'name': d.get('name') or name_of(slug), 'serviceType': d['kw'], 'description': d['desc'],
@@ -520,7 +520,7 @@ def build_legal(slug):
   <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">{E(d['name'])}</span></nav>
   <h1 class="page-h1"><span>{E(d['h1'][0])}</span> <span class="g">{E(d['h1'][1])}</span></h1></div></div></section>
 <section class="sec light legal"><div class="wrap"><article class="prose">{body}</article></div></section>
-''' + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="assets/js/main.js" defer></script>\n</body>\n</html>\n'
+''' + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="assets/js/main.js?v=20261203" defer></script>\n</body>\n</html>\n'
     write(slug, h)
 
 def write(slug, h):
@@ -546,7 +546,7 @@ def build_404():
   <h1 class="page-h1"><span>{d['h1'][0]}</span> <span class="g">{d['h1'][1]}</span></h1>
   <p class="sub">The page you opened has moved or no longer exists. These are the most visited pages:</p></div></div></section>
 <section class="sec dark dark--3"><div class="wrap"><div class="head head--c"><h2 class="h2">Our <span class="g">services</span></h2></div>{svc_cards(list(HUBS))}<p class="more"><a class="btn" href="/">Back to the home page {{{{i:arrow-right}}}}</a></p></div></section>
-""" + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="/assets/js/main.js" defer></script>\n</body>\n</html>\n'
+""" + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="/assets/js/main.js?v=20261203" defer></script>\n</body>\n</html>\n'
     # the 404 is served at any depth, so its own links must start at the root
     out = clean_urls(expand(h))
     out = re.sub(r'(src|href|srcset)="assets/', r'\1="/assets/', out)
