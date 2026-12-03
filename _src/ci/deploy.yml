@@ -1,0 +1,43 @@
+# To turn on auto-deploy: move this file to .github/workflows/deploy.yml (needs a GitHub login with the "workflow" scope)
+# Rebuilds the site from _src and publishes it to Cloudflare (by2pixels.com) on every push to main.
+# Needs one repository secret: CLOUDFLARE_API_TOKEN (a token that can deploy the by2pixels-website Worker).
+# Until that secret exists, the workflow only checks that the site builds and skips the deploy.
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build pages
+        run: |
+          pip install -r requirements.txt
+          python3 _src/build.py
+
+      - name: Skip deploy (no token yet)
+        if: env.CF_TOKEN == ''
+        run: echo "::notice::Add the CLOUDFLARE_API_TOKEN repository secret to turn on automatic deploys."
+
+      - name: Deploy
+        if: env.CF_TOKEN != ''
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: d1d6aab0bb6aeb86e0c94586fdb07afa
+          command: deploy
