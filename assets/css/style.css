@@ -381,8 +381,8 @@ a.fitem:hover{color:#fff}
 @keyframes ping-dot{0%{box-shadow:0 0 0 0 rgb(0 200 150 / .6)}100%{box-shadow:0 0 0 10px rgb(0 200 150 / 0)}}
 @keyframes marquee{to{transform:translateX(-50%)}}
 @keyframes strike{to{transform:scaleX(1)}}
-@keyframes blip{0%,100%{transform:scale(.92)}10%{transform:scale(1.08)}20%{transform:scale(1)}}
-@keyframes ring{0%{opacity:.9;transform:scale(.8)}30%{opacity:0;transform:scale(1.6)}100%{opacity:0}}
+@keyframes blip{0%{opacity:0;transform:scale(.6)}4%{opacity:1;transform:scale(1.12)}10%{opacity:1;transform:scale(1)}45%{opacity:0;transform:scale(.92)}100%{opacity:0;transform:scale(.92)}}
+@keyframes ring{0%{opacity:0;transform:scale(.8)}3%{opacity:.9;transform:scale(.9)}30%{opacity:0;transform:scale(1.6)}100%{opacity:0}}
 @keyframes blink{50%{opacity:0}}
 @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes msg{to{opacity:1;transform:none}}
@@ -636,3 +636,7 @@ html,body{overflow-x:clip}
 .trustline__n b{font:700 20px/1 var(--display);color:var(--ink);margin-right:4px}
 .trustline__c{font-size:10px;color:var(--grey);letter-spacing:.04em}
 .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+
+/* radar icons: hidden until the sweep line reaches them, then fade (static when motion is reduced) */
+.blip{opacity:0}
+@media (prefers-reduced-motion:reduce){.blip{opacity:1;animation:none}.blip::after{display:none}}

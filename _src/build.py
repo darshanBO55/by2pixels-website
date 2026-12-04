@@ -181,7 +181,10 @@ def build_home():
     src = (root/'index.src.html').read_text()
     def blip(m):
         name, x, y = m.group(1), m.group(2), m.group(3)
-        delay = {'google-icon': 0.0, 'meta': 0.9, 'instagram': 2.1, 'whatsapp': 3.2, 'linkedin': 1.5}.get(name, 0)
+        # pop when the sweep line reaches the icon: the line starts at 12 o'clock and turns clockwise once every 4 s
+        import math
+        ang = math.degrees(math.atan2(int(x) - 50, 50 - int(y))) % 360
+        delay = round(ang / 360 * 4 - 4, 2)
         return f'<span class="blip" style="--x:{x}%;--y:{y}%;--dl:{delay}s"><img src="assets/icons/{name}.svg" alt="" width="20" height="20"></span>'
     ticker = ''.join(f'<div class="tick"><b>{a}</b><span class="mono">{b}</span></div>' for a, b in [('50+', 'brands served'), ('4', 'core services'), ('25+', 'specialist services'), ('4', 'countries with clients'), ('24/7', 'automated replies'), ('1', 'team for web, ads, creators and AI')])
     clients = ''.join(f'<span>{c}</span>' for c in ['Relgrow', 'Taneira', 'Clove Dental', 'OVUM', 'Sri Sai Gold Palace', 'Yashvi', 'The Tribe', 'One Tap', 'IAS BABA', 'MAAC', 'MBQS', 'Voomet', 'Detailing Daddy', 'Samson Solar'])
@@ -246,7 +249,7 @@ def head(slug, d, crumbs, extra_graph):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261204r">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body class="inner">
