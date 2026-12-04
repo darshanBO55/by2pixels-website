@@ -181,7 +181,7 @@ def build_home():
     src = (root/'index.src.html').read_text()
     def blip(m):
         name, x, y = m.group(1), m.group(2), m.group(3)
-        delay = {'google-icon': 0.0, 'meta': 0.9, 'instagram': 2.1, 'whatsapp': 3.2}.get(name, 0)
+        delay = {'google-icon': 0.0, 'meta': 0.9, 'instagram': 2.1, 'whatsapp': 3.2, 'linkedin': 1.5}.get(name, 0)
         return f'<span class="blip" style="--x:{x}%;--y:{y}%;--dl:{delay}s"><img src="assets/icons/{name}.svg" alt="" width="20" height="20"></span>'
     ticker = ''.join(f'<div class="tick"><b>{a}</b><span class="mono">{b}</span></div>' for a, b in [('50+', 'brands served'), ('4', 'core services'), ('25+', 'specialist services'), ('4', 'countries with clients'), ('24/7', 'automated replies'), ('1', 'team for web, ads, creators and AI')])
     clients = ''.join(f'<span>{c}</span>' for c in ['Relgrow', 'Taneira', 'Clove Dental', 'OVUM', 'Sri Sai Gold Palace', 'Yashvi', 'The Tribe', 'One Tap', 'IAS BABA', 'MAAC', 'MBQS', 'Voomet', 'Detailing Daddy', 'Samson Solar'])
