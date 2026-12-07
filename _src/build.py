@@ -338,7 +338,7 @@ def tail(service=None):
     c = PARTS['contact']
     if service:
         c = c.replace(f'<option>{service}</option>', f'<option selected>{service}</option>')
-    return c + '\n' + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="assets/js/main.js?v=20261203" defer></script>\n</body>\n</html>\n'
+    return c + '\n' + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="assets/js/main.js?v=20261207" defer></script>\n</body>\n</html>\n'
 
 def service_schema(slug, d, family):
     return {'@type': 'Service', '@id': U + slug + '.html#service', 'name': d.get('name') or name_of(slug), 'serviceType': d['kw'], 'description': d['desc'],
@@ -346,7 +346,7 @@ def service_schema(slug, d, family):
             **({'isRelatedTo': {'@id': U + family + '.html#service'}} if family and family != slug else {})}
 
 BUSINESS = {'@type': ['ProfessionalService', 'LocalBusiness'], '@id': U + '#business', 'name': 'By2Pixels', 'url': U, 'telephone': '+91-9731356699', 'email': 'contact@by2pixels.com', 'image': U + 'assets/img/share.jpg',
-  'address': {'@type': 'PostalAddress', 'streetAddress': '3rd Floor, Maruthi Complex, 1139, BEML Layout 3rd Stage, Rajarajeshwari Nagar', 'addressLocality': 'Bengaluru', 'addressRegion': 'Karnataka', 'postalCode': '560098', 'addressCountry': 'IN'}}
+  'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru', 'addressRegion': 'Karnataka', 'addressCountry': 'IN'}}
 
 def build_service(slug):
     d = P[slug]; o = OLD[slug]; family = hub_of(slug)
@@ -523,7 +523,7 @@ def build_legal(slug):
   <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">{E(d['name'])}</span></nav>
   <h1 class="page-h1"><span>{E(d['h1'][0])}</span> <span class="g">{E(d['h1'][1])}</span></h1></div></div></section>
 <section class="sec light legal"><div class="wrap"><article class="prose">{body}</article></div></section>
-''' + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="assets/js/main.js?v=20261203" defer></script>\n</body>\n</html>\n'
+''' + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="assets/js/main.js?v=20261207" defer></script>\n</body>\n</html>\n'
     write(slug, h)
 
 def write(slug, h):
@@ -549,7 +549,7 @@ def build_404():
   <h1 class="page-h1"><span>{d['h1'][0]}</span> <span class="g">{d['h1'][1]}</span></h1>
   <p class="sub">The page you opened has moved or no longer exists. These are the most visited pages:</p></div></div></section>
 <section class="sec dark dark--3"><div class="wrap"><div class="head head--c"><h2 class="h2">Our <span class="g">services</span></h2></div>{svc_cards(list(HUBS))}<p class="more"><a class="btn" href="/">Back to the home page {{{{i:arrow-right}}}}</a></p></div></section>
-""" + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="/assets/js/main.js?v=20261203" defer></script>\n</body>\n</html>\n'
+""" + '{{part:final}}\n</main>\n{{part:floats}}\n<script src="/assets/js/main.js?v=20261207" defer></script>\n</body>\n</html>\n'
     # the 404 is served at any depth, so its own links must start at the root
     out = clean_urls(expand(h))
     out = re.sub(r'(src|href|srcset)="assets/', r'\1="/assets/', out)
@@ -566,7 +566,7 @@ def llms_txt():
     # plain-text summary for AI assistants (llmstxt.org); facts only, generated from the same data as the pages
     L = ['# By2Pixels', '',
          '> By2Pixels is a digital agency in Bengaluru, India, offering website development, digital marketing, influencer marketing and AI automation (WhatsApp, Instagram and website chatbots). It works with 50+ clients across India, the UK, the USA and Australia.', '',
-         '- Office: 3rd Floor, Maruthi Complex, 1139, BEML Layout 3rd Stage, Rajarajeshwari Nagar, Bengaluru, Karnataka 560098, India',
+         '- Based in: Bengaluru (Bangalore), Karnataka, India',
          '- Phone and WhatsApp: +91 97313 56699',
          '- Email: contact@by2pixels.com',
          '- Instagram: https://www.instagram.com/by2pixels/',

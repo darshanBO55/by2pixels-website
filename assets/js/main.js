@@ -170,7 +170,7 @@
       { q: 'How much does a website cost?', k: /cost|price|pricing|charge|budget|fee|rate|quote|how much|expensive|cheap/i,
         a: 'Every project is priced on its scope, so we do not guess a number here. Book a free call and we will send you a clear quote.<br>' + call + wa('Hi By2Pixels, I would like a quote.') },
       { q: 'Do you work outside Bengaluru?', k: /outside|bengaluru|bangalore|india|\buk\b|country|location|where|office|address/i,
-        a: 'Yes. Our office is at Maruthi Complex, BEML Layout 3rd Stage, Rajarajeshwari Nagar, Bengaluru, and we work with clients in 4 countries: India, UK, USA and Australia.' },
+        a: 'Yes. We are based in Bengaluru, and we work with clients in 4 countries: India, UK, USA and Australia.' },
       { q: 'Can I hire you for just one service?', k: /one service|just one|only one|single/i,
         a: 'Yes. Many clients start with a website or one ad campaign and add marketing, influencers or automation later.' },
       { q: 'Do you maintain the website after launch?', k: /maint|after launch|hosting|support|update|secur/i,
