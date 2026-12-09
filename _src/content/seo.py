@@ -53,12 +53,26 @@ page('ai-automation', name='AI Automation', kw='AI automation agency in Bengalur
         ('Which businesses is it best for?', 'Businesses that answer the same questions all day: clinics, salons, real estate, restaurants, fitness studios, coaching, home services and e-commerce.')])
 
 # ---------- website development ----------
-page('custom-web-development', kw='custom website development in Bengaluru', title='Custom Website Development in Bangalore | By2Pixels',
-  desc='Custom-coded business websites in Bengaluru: no page builders, no bloat. Fast, secure, SEO-ready sites built around your business and your customers.',
-  h1=['Custom website', 'development'],
-  faqs=[('What is the difference between a custom website and a template?', 'A custom website is designed and coded around your business, so it loads faster, carries no unused code and can do exactly what you need. A template is shared with many other sites.'),
+page('custom-web-development', kw='custom website development company in Bangalore', title='Custom Website Development Company in Bangalore | By2Pixels',
+  desc='Custom website development in Bangalore (Bengaluru). We design and code fast, SEO-ready websites and web apps in React and Next.js, built around your business.',
+  h1=['Custom website development', 'in Bangalore'],
+  tag='Websites designed and coded for your business, from the first sketch to launch.',
+  more=dict(pill='Is it right for you?', h2='When a custom website makes sense',
+    lead="A custom build isn't always the answer. If you need a simple site in a hurry, a well-built template can be enough, and we'll say so on the first call. Custom development pays off when one of these sounds like you.",
+    cards=[('Features a template can\'t handle', 'Customer logins, quote calculators, booking flows, member areas or a product catalogue linked to your stock.'),
+           ('Most visitors are on mobile', 'People find you on Google or through ads on their phones, and a slow page loses them before it loads.'),
+           ('You want to rank in Bangalore', 'Competitive searches need full control over page structure, speed and content, which page builders make hard.'),
+           ('Your current site holds you back', 'It is slow, hard to edit or breaks after every plugin update.'),
+           ('You plan to keep growing it', 'New pages, services and tools get added over the years, so the code has to be easy to build on.'),
+           ('You serve more than one city or country', 'Separate pages for each location or market, each written to rank where your customers search.')],
+    note='We have built websites for The Tribe, a fitness brand, and MBQS, a UK quantity surveying firm, and work with businesses across Bangalore and in India, the UK, the USA and Australia.'),
+  faqs=[('What is the difference between a custom website and a template?', 'A custom website is designed and coded around your business, so it loads faster, carries no unused code and can do exactly what you need. A template is shared with many other sites, and changing how it works is often hard or impossible.'),
+        ('How much does a custom website cost in Bangalore?', 'It depends on the number of pages, the features and the tools it connects to. After a free call we send a written quote for your project, so you know the cost before any work starts.'),
+        ('How long does it take to build a custom website?', 'A small business site takes far less time than a web app with logins and payments. We agree a timeline with you along with the quote, before we start.'),
+        ('Which technologies do you use?', 'Mostly React and Next.js for the front-end, with a back-end and database chosen to fit the project. We explain the choice in plain terms before we start.'),
         ('Can I update the website myself?', 'Yes. We can set up an easy way for your team to edit text, images and pages without touching code.'),
-        ('Is a custom website good for SEO?', 'Yes. Clean code, fast loading and proper page structure help search engines crawl and rank your site.')])
+        ('Is a custom website good for SEO?', 'Yes. Fast loading, clean code, proper headings, schema markup and a sitemap help Google crawl and rank your pages, and we set all of these up before launch.'),
+        ('Do you work with businesses outside Bangalore?', 'Yes. We are based in Bengaluru and work with clients across India and in the UK, the USA and Australia, over calls and WhatsApp.')])
 page('ecommerce-website-development', kw='e-commerce website development in Bengaluru', title='Ecommerce Website Development Company in Bangalore | By2Pixels',
   desc='Ecommerce website development company in Bangalore (Bengaluru): online stores with payments, product filters, inventory and fast checkout, built to sell on mobile.',
   h1=['E-commerce website', 'development'],

@@ -626,12 +626,12 @@ html,body{overflow-x:clip}
 }
 
 /* ===== audit additions: click to call, trust line, spam trap ===== */
-.hdr__call{display:inline-flex;align-items:center;gap:8px;margin-left:auto;font:700 13px/1 var(--display);color:var(--ink);white-space:nowrap;transition:color .2s}
-.hdr__call .i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgb(0 200 150 / .1);color:var(--green);font-size:16px}
-.hdr__call:hover{color:var(--green)}
-.hdr .menu + .hdr__call{margin-left:0}
-@media (max-width:1180px){.hdr__call span{display:none}}
-@media (max-width:860px){.hdr__call{margin-left:auto}.hdr__call .i{width:44px;height:44px}.burger{margin-left:8px!important}}
+.btn--call{margin-left:auto;margin-right:10px;width:44px;padding:0;color:var(--green);background:rgb(0 200 150 / .14);clip-path:none;border-radius:50%}
+.btn--call .i{font-size:17px}
+.btn--call:hover{color:#fff;background:var(--green)}
+.btn--call:hover .i{transform:none}
+.hdr .menu + .btn--call{margin-left:0}
+@media (max-width:860px){.hdr .btn--call{display:inline-flex;margin-right:0}.burger{margin-left:8px!important}}
 .trustline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line-2);color:var(--slate-2);font-size:14px}
 .trustline__n b{font:700 20px/1 var(--display);color:var(--ink);margin-right:4px}
 .trustline__c{font-size:10px;color:var(--grey);letter-spacing:.04em}
@@ -640,3 +640,4 @@ html,body{overflow-x:clip}
 /* radar icons: hidden until the sweep line reaches them, then fade (static when motion is reduced) */
 .blip{opacity:0}
 @media (prefers-reduced-motion:reduce){.blip{opacity:1;animation:none}.blip::after{display:none}}
+.fit-note{margin:36px auto 0;text-align:center}

@@ -857,37 +857,37 @@
   "desc": "By2Pixels builds hand-coded, custom websites and web applications in Bangalore — fast, scalable and free of bloated page builders.",
   "eyebrow": "Website Development — Custom Development",
   "h1": "No page builders. No bloat. Just code that works.",
-  "sub": "Hand-built front-ends and scalable back-ends engineered for speed and long-term maintainability — not another slow, plugin-heavy website.",
+  "sub": "We plan, design and code each site from scratch in React and Next.js, so it loads fast on phones, is set up for Google from day one and does exactly what your business needs.",
   "sections": [
    {
     "cls": "",
     "eyebrow": "Custom Development",
-    "h2": "Custom development, built to last past launch day.",
-    "p": "Most ‘custom’ websites are actually page builders wearing a custom skin — slow, hard to maintain, and fragile the moment you need something they weren't built for. By2Pixels hand-codes every website and web application, front-end and back-end, on modern, maintainable frameworks — so your site stays fast as it grows and doesn't break every time you need a new feature.",
+    "h2": "Why choose a custom website, and what you get",
+    "p": "A template or page-builder site is quick to start, but you spend the next few years working around it. It loads every feature it ships with, it looks like thousands of other sites, and the moment you need something it wasn't designed for, you're stuck. We start from a blank page. We plan the site around your customers and what you want them to do, whether that's calling you, booking a visit or buying online, and then write the code for exactly that.",
     "cards": [
      [
-      "Modern Front-End Development",
-      "Built on React, Next.js and other modern frameworks for speed and interactivity."
+      "Design and front-end",
+      "Pages designed around your brand and built in React or Next.js, so they load quickly and work well on every phone."
      ],
      [
-      "Scalable Back-End Architecture",
-      "Back-ends designed to handle real traffic growth, not just demo-day performance."
+      "Back-end and databases",
+      "Logins, dashboards, enquiry forms, quote calculators and the data behind them, built to keep working as your traffic grows."
      ],
      [
-      "API & Third-Party Integrations",
-      "Payment gateways, CRMs, booking tools and any system your business already runs on."
+      "Integrations",
+      "Payment gateways like Razorpay, your CRM, WhatsApp, booking tools and Google Analytics, connected to the site."
      ],
      [
-      "Performance Optimization",
-      "Fast load times engineered in from day one — a core ranking and conversion factor."
+      "Speed and Core Web Vitals",
+      "We test every page for load time and Core Web Vitals, which Google uses when it ranks pages."
      ],
      [
-      "Clean, Documented Code",
-      "Code your next developer can actually read, extend and maintain."
+      "SEO built in",
+      "Page titles, meta descriptions, clean headings, schema markup and a sitemap are in place before launch."
      ],
      [
-      "Security Best Practices",
-      "Built with security fundamentals in place from the first commit, not bolted on after a breach."
+      "Clean, documented code",
+      "Readable code and written notes, so your own team or a future developer can pick it up and add to it."
      ]
     ],
     "links": [],
@@ -903,32 +903,32 @@
     "links": [],
     "steps": [
      [
-      "Requirements & Architecture",
-      "Technical planning and system architecture agreed before a line of code is written."
+      "Discovery call",
+      "We learn how your business works, who your customers are and what the site has to do. Then we send a written plan and quote."
      ],
      [
-      "Front-End Build",
-      "Interactive, on-brand front-end built on a modern framework."
+      "Design",
+      "You see the layout and look of the main pages first and give feedback before we write any code."
      ],
      [
-      "Back-End & Integrations",
-      "Scalable back-end development with every required integration wired in."
+      "Build",
+      "We code the front-end and back-end and connect your payment, CRM or booking tools."
      ],
      [
-      "QA & Performance Testing",
-      "Full testing across devices, browsers and load conditions."
+      "Testing",
+      "We check every page on phones, tablets and desktop browsers, and test speed, forms and integrations."
      ],
      [
-      "Deployment & Handoff",
-      "Clean deployment with documentation handed off to your team."
+      "Launch and handover",
+      "We put the site live, set up Google Search Console and hand over your logins and documentation."
      ]
     ],
     "paras": [
-     "Technical planning and system architecture agreed before a line of code is written.",
-     "Interactive, on-brand front-end built on a modern framework.",
-     "Scalable back-end development with every required integration wired in.",
-     "Full testing across devices, browsers and load conditions.",
-     "Clean deployment with documentation handed off to your team."
+     "We learn how your business works, who your customers are and what the site has to do. Then we send a written plan and quote.",
+     "You see the layout and look of the main pages first and give feedback before we write any code.",
+     "We code the front-end and back-end and connect your payment, CRM or booking tools.",
+     "We check every page on phones, tablets and desktop browsers, and test speed, forms and integrations.",
+     "We put the site live, set up Google Search Console and hand over your logins and documentation."
     ]
    },
    {

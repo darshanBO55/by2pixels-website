@@ -26,6 +26,35 @@ def undash(v):
     if isinstance(v, dict): return {k: undash(x) for k, x in v.items()}
     return v
 OLD = {k: {**undash(v), 'eyebrow': v.get('eyebrow', '')} for k, v in OLD.items()}
+
+# rewritten copy (_src/content/pagecopy.py) wins over old.json and seo.py
+from pagecopy import C as COPY
+def _sec(o, n, **k):
+    return {'cls': '', 'eyebrow': k.get('eyebrow', ''), 'h2': k.get('h2', ''), 'p': k.get('p', ''), 'cards': [list(c) for c in k.get('cards', [])], 'links': [], 'steps': [], 'paras': []}
+for slug, c in COPY.items():
+    o = OLD[slug]; d = P[slug]
+    for key in ('h1', 'tag', 'kw', 'desc', 'title', 'faqs'):
+        if key in c: d[key] = c[key]
+    if 'sub' in c: o['sub'] = c['sub']
+    secs = [s for s in o['sections'] if s['cls'] != 'stats-band']
+    if slug == 'about-us':
+        s = o['sections']
+        s[0]['eyebrow'], s[0]['h2'] = c['story'][0]; s[0]['p'] = c['story'][1]; s[2]['p'] = c['story'][2]
+        s[3]['eyebrow'], s[3]['h2'] = c['values'][0]; s[3]['p'] = c['values'][1]; s[3]['cards'] = [list(x) for x in c['values'][2]]
+        continue
+    if slug == 'why-choose-us':
+        o['sections'][0]['p'] = c['reasons_lead']; o['sections'][0]['cards'] = [list(x) for x in c['cards']]
+        continue
+    intro = secs[0] if slug in HUBS else next((s for s in secs if s['cards'] and not s['links']), None)
+    if intro is None:
+        intro = _sec(o, 0, eyebrow=o['eyebrow'].split('\u2014')[-1].strip()); o['sections'].insert(0, intro)
+    if 'h2' in c: intro['h2'] = c['h2']
+    if 'p' in c: intro['p'] = c['p']
+    if 'cards' in c: intro['cards'] = [list(x) for x in c['cards']]
+    if 'tiers' in c:
+        t = next(s for s in secs if s['cards'] and s is not intro); t['cards'] = [list(x) for x in c['tiers']]
+    if 'steps' in c:
+        proc = next(s for s in o['sections'] if s['steps']); proc['steps'] = [list(x) for x in c['steps']]; proc['paras'] = [b for a, b in c['steps']]
 KIT = pathlib.Path.home()/'.claude/skills/design-taste-frontend/assets/icons/demo'
 U = 'https://www.by2pixels.com/'
 E = html.escape
@@ -249,7 +278,7 @@ def head(slug, d, crumbs, extra_graph):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261204r">
+<link rel="stylesheet" href="assets/css/style.css?v=20261209b">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body class="inner">
@@ -357,7 +386,7 @@ def build_service(slug):
     crumbs = [('Home', '/'), (HUB_NAMES[family], family + '.html'), (name_of(slug), slug + '.html')]
     url = U + slug + '.html'
     sibs = [s for s in HUBS[family] if s != slug]
-    nav = [('overview', 'Overview'), ('process', 'Process'), ('related', 'Related'), ('faq', 'FAQ'), ('contact', 'Contact')]
+    nav = [('overview', 'Overview'), ('process', 'Process')] + ([('fit', 'Is it for you?')] if d.get('more') else []) + [('related', 'Related'), ('faq', 'FAQ'), ('contact', 'Contact')]
     h = head(slug, d, crumbs, [BUSINESS, service_schema(slug, d, family), faq_schema(d['faqs'], url)]) + subnav(nav) + '\n<main id="main">\n'
     h += hero(slug, d, crumbs, family, cards, HUB_NAMES[family])
     h += f'''
@@ -373,6 +402,16 @@ def build_service(slug):
   <div class="wrap">
     {sec_head('Our process', f'How we deliver <span class="g">{E(name_of(slug))}</span>', center=True)}
     {steps(proc['steps'])}
+  </div>
+</section>'''
+    m = d.get('more')
+    if m:
+        h += f'''
+<section class="sec off" id="fit">
+  <div class="wrap">
+    {sec_head(m['pill'], accent(m['h2']), m['lead'], center=True)}
+    {cards_grid(m['cards'])}
+    {f'<p class="lead fit-note" data-r>{E(m["note"])}</p>' if m.get('note') else ''}
   </div>
 </section>'''
     h += f'''
@@ -407,9 +446,9 @@ def build_hub(slug):
 </section>'''
     # who it is for
     fit = {
-      'website-development': ('Who it is for', 'Websites for <span class="g">every kind of business</span>', 'Local businesses, growing brands and B2B firms that need a site which brings enquiries, not just compliments.',
+      'website-development': ('Who it is for', 'Websites for <span class="g">every kind of business</span>', 'Local businesses, growing brands and B2B firms that want a website to bring in enquiries.',
                               ['Clinics & healthcare', 'Real estate', 'Retail & e-commerce', 'Fitness studios', 'Education', 'Construction & B2B', 'Restaurants & cafes', 'Professional services']),
-      'digital-marketing': ('Industries', 'Marketing for <span class="g">real businesses</span>', 'Sectors where we plan channels around how customers actually decide.',
+      'digital-marketing': ('Industries', 'Marketing for <span class="g">your industry</span>', 'Sectors where we know how customers search, compare and decide.',
                             ['Real estate', 'Healthcare', 'Travel & hospitality', 'B2B & SaaS', 'Food & D2C', 'EdTech', 'E-commerce', 'Retail']),
       'influencer-marketing': ('Creator niches', 'Creators across <span class="g">every category</span>', 'From nano creators with loyal communities to celebrity partnerships.',
                                ['Fashion', 'Tech', 'Fitness', 'Beauty', 'Lifestyle', 'Food', 'Travel', 'Gaming', 'Finance', 'Parenting', 'Home & decor', 'B2B / SaaS']),
@@ -500,7 +539,7 @@ def build_company(slug):
 {numbers}
 <section class="sec light" id="process">
   <div class="wrap">
-    {sec_head('How we work', 'Your growth <span class="g">engine.</span>', center=True)}
+    {sec_head('How we work', 'How we <span class="g">work with you</span>', center=True)}
     {steps([('Discovery', 'A free call and an audit of your website, ads, socials and how enquiries reach you.'), ('Strategy', 'A clear plan: which channels, what budget and what result to expect each month.'), ('Build & launch', 'We design, build and launch the site, campaigns, creators and bots.'), ('Grow & report', 'We optimise every week and report in plain language every month.')])}
   </div>
 </section>
@@ -581,6 +620,11 @@ def llms_txt():
           '## Optional', '', f'- [Privacy policy]({U}privacy-policy)', f'- [Terms]({U}terms)', '']
     (root/'llms.txt').write_text('\n'.join(L))
 
+def redirects():
+    # permanent 301s from the old .html addresses to the clean URLs (the host's own .html handling only sends a temporary 307)
+    pages = list(HUBS) + [s for subs in HUBS.values() for s in subs] + ['about-us', 'why-choose-us', 'privacy-policy', 'terms']
+    (root/'_redirects').write_text('/index.html / 301\n' + ''.join(f'/{p}.html /{p} 301\n' for p in pages))
+
 if __name__ == '__main__':
     build_home()
     for h in HUBS: build_hub(h)
@@ -591,4 +635,5 @@ if __name__ == '__main__':
     build_404()
     sitemap()
     llms_txt()
+    redirects()
     print('built', 1 + len(HUBS) + sum(map(len, HUBS.values())) + 4, 'pages')

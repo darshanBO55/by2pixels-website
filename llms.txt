@@ -11,7 +11,7 @@
 ## Website Development
 
 - [Website Development](https://www.by2pixels.com/website-development): Website development company in Bangalore (Bengaluru): custom websites, e-commerce stores, landing pages and web apps. Fast, mobile-first, built to rank and convert.
-- [Custom Development](https://www.by2pixels.com/custom-web-development): Custom-coded business websites in Bengaluru: no page builders, no bloat. Fast, secure, SEO-ready sites built around your business and your customers.
+- [Custom Development](https://www.by2pixels.com/custom-web-development): Custom website development in Bangalore (Bengaluru). We design and code fast, SEO-ready websites and web apps in React and Next.js, built around your business.
 - [E-commerce Development](https://www.by2pixels.com/ecommerce-website-development): Ecommerce website development company in Bangalore (Bengaluru): online stores with payments, product filters, inventory and fast checkout, built to sell on mobile.
 - [Landing Pages](https://www.by2pixels.com/landing-page-design): High-converting landing page design for Google and Meta ads. One page, one goal: more enquiries from the traffic you already pay for.
 - [UX/UI Design](https://www.by2pixels.com/ux-ui-design): UX and UI design in Bengaluru for websites and apps: research, wireframes, interface design and prototypes that make products easy to use.
