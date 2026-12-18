@@ -233,11 +233,21 @@ def build_home():
 # ---------- inner pages ----------
 SERVICE_OPT = {'website-development': 'Website development', 'digital-marketing': 'Digital marketing', 'influencer-marketing': 'Influencer marketing', 'ai-automation': 'AI automation'}
 
+# one Organization entity for every page: who runs the business, when it started, what it knows (helps AI answer engines tie mentions to us)
+ORG = {'@type': 'Organization', '@id': U + '#org', 'name': 'By2Pixels', 'alternateName': 'By2 Pixels', 'url': U, 'logo': U + 'assets/img/logo-ninja.png',
+       'description': 'Digital agency in Bengaluru (Bangalore), India: website development, digital marketing, influencer marketing and AI automation for growing businesses.',
+       'slogan': 'One team. Every lead won.', 'foundingDate': '2025', 'foundingLocation': {'@type': 'Place', 'name': 'Bengaluru, Karnataka, India'},
+       'founder': {'@type': 'Person', '@id': U + '#founder', 'name': 'Dharshan R', 'jobTitle': 'Managing Director', 'worksFor': {'@id': U + '#org'}, 'sameAs': ['https://www.linkedin.com/in/dharshanweb/']},
+       'email': 'contact@by2pixels.com', 'telephone': '+91-9731356699',
+       'areaServed': ['India', 'United Kingdom', 'United States', 'Australia'],
+       'knowsAbout': ['Website development', 'E-commerce website development', 'Search engine optimisation (SEO)', 'Google Ads', 'Meta ads', 'Social media marketing', 'LinkedIn B2B marketing', 'Influencer marketing', 'UGC video', 'WhatsApp automation', 'Instagram DM automation', 'AI chatbots', 'Lead qualification', 'Appointment booking automation'],
+       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/in/dharshanweb/']}
+
 def head(slug, d, crumbs, extra_graph):
     url = U + slug + '.html'
     graph = [{'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': d['title'], 'description': d['desc'], 'isPartOf': {'@id': U + '#website'}, 'about': {'@id': U + '#business'}, 'inLanguage': 'en-IN', 'breadcrumb': {'@id': url + '#breadcrumb'}},
              {'@type': 'BreadcrumbList', '@id': url + '#breadcrumb', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': U + (h if h != '/' else '')} for i, (n, h) in enumerate(crumbs)]},
-             {'@type': 'Organization', '@id': U + '#org', 'name': 'By2Pixels', 'url': U, 'logo': U + 'assets/img/logo-ninja.png'}] + extra_graph
+             ORG] + extra_graph
     ld = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False)
     t, ds = E(d['title']), E(d['desc'])
     return f'''<!doctype html>
@@ -606,6 +616,7 @@ def llms_txt():
     L = ['# By2Pixels', '',
          '> By2Pixels is a digital agency in Bengaluru, India, offering website development, digital marketing, influencer marketing and AI automation (WhatsApp, Instagram and website chatbots). It works with 50+ clients across India, the UK, the USA and Australia.', '',
          '- Based in: Bengaluru (Bangalore), Karnataka, India',
+         '- Founded: 2025 by Dharshan R (Managing Director)',
          '- Phone and WhatsApp: +91 97313 56699',
          '- Email: contact@by2pixels.com',
          '- Instagram: https://www.instagram.com/by2pixels/',
