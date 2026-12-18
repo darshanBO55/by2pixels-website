@@ -29,6 +29,11 @@ OLD = {k: {**undash(v), 'eyebrow': v.get('eyebrow', '')} for k, v in OLD.items()
 
 # rewritten copy (_src/content/pagecopy.py) wins over old.json and seo.py
 from pagecopy import C as COPY
+for _slug in COPY:
+    if _slug not in OLD:  # new pages (Dec 2026) have no old.json body: start from an empty intro + process section
+        OLD[_slug] = {'title': '', 'desc': '', 'eyebrow': P[_slug]['name'], 'h1': '', 'sub': '', 'sections': [
+            {'cls': '', 'eyebrow': P[_slug]['name'], 'h2': '', 'p': '', 'cards': [], 'links': [], 'steps': [], 'paras': []},
+            {'cls': '', 'eyebrow': 'Our Process', 'h2': 'How we deliver it', 'p': '', 'cards': [], 'links': [], 'steps': [['', '']], 'paras': []}]}
 def _sec(o, n, **k):
     return {'cls': '', 'eyebrow': k.get('eyebrow', ''), 'h2': k.get('h2', ''), 'p': k.get('p', ''), 'cards': [list(c) for c in k.get('cards', [])], 'links': [], 'steps': [], 'paras': []}
 for slug, c in COPY.items():
@@ -147,6 +152,7 @@ CHATS = {
 }
 CHATS['ai-chatbots-voice-bots'] = ('Website assistant', [('me', 'Do you offer weekend appointments?'), ('bot', 'Yes, we are open Saturday and Sunday from 10 am. Shall I book one for you?'), ('me', 'Sunday morning'), ('bot', 'Sunday 10:30 am is free. Booked, and the details are on WhatsApp.')])
 CHATS['ai-automation'] = CHATS['automated-booking-systems']
+CHATS['ai-voice-agents'] = ('AI call · Incoming', [('bot', 'Hello, thanks for calling. I am the clinic’s automated assistant. How can I help?'), ('me', 'I want an appointment this Saturday'), ('bot', 'Saturday 11:30 am is free. Shall I book it?'), ('me', 'Yes please'), ('bot', 'Booked. The details are on your WhatsApp now.')])
 WEBPAIRS = [('the-tribe-website', 'taneira-ecommerce'), ('relgrow-lead-generation', 'mb-quantity-surveying-digital-marketing'), ('taneira-ecommerce', 'sri-sai-gold-palace-influencer-marketing'),
             ('mb-quantity-surveying-digital-marketing', 'the-tribe-website'), ('detailing-daddy-influencer-marketing', 'relgrow-lead-generation'), ('sri-sai-gold-palace-influencer-marketing', 'taneira-ecommerce'), ('relgrow-lead-generation', 'the-tribe-website')]
 
@@ -351,7 +357,8 @@ SLUG_ICON = {'custom-web-development': 'code', 'ecommerce-website-development': 
   'linkedin-b2b-marketing': 'handshake', 'email-crm-marketing': 'mail', 'analytics-reporting': 'chart-column', 'creator-celebrity-sourcing': 'star', 'influencer-campaign-management': 'users',
   'ugc-video-production': 'clapperboard', 'talent-ambassador-programs': 'heart-handshake', 'influencer-contracts-negotiation': 'file-text', 'influencer-performance-tracking': 'trending-up',
   'ai-chatbots-voice-bots': 'bot', 'whatsapp-automation': 'message-circle', 'instagram-automation': 'heart', 'lead-qualification': 'filter', 'automated-booking-systems': 'calendar-check',
-  'appointment-reminders': 'bell', 'review-generation': 'star'}
+  'appointment-reminders': 'bell', 'review-generation': 'star', 'aeo-geo-services': 'sparkles', 'local-seo-google-business-profile': 'map-pin',
+  'ai-voice-agents': 'headphones', 'crm-development': 'database'}
 def svc_cards(slugs):
     o = ''
     used = set()
@@ -390,13 +397,14 @@ def service_schema(slug, d, family):
 PRICES = [  # key, name, INR, per, link, one-line description
   ('website', 'Website development', 9999, '', 'website-development', 'Business websites that are mobile-first, fast and ready for Google, built to bring enquiries.'),
   ('seo', 'SEO', 6999, 'month', 'seo-services', 'Technical fixes, on-page SEO, local SEO and Google Business Profile work, every month.'),
-  ('aeo', 'AEO & GEO (AI search)', 6999, 'month', 'seo-services', 'Get your business named in ChatGPT, Gemini, Perplexity and Google AI answers.'),
+  ('aeo', 'AEO & GEO (AI search)', 6999, 'month', 'aeo-geo-services', 'Get your business named in ChatGPT, Gemini, Perplexity and Google AI answers.'),
   ('ai', 'AI automation', 7999, '', 'ai-automation', 'WhatsApp, Instagram and website bots that reply, qualify leads and book appointments.'),
   ('app', 'Mobile app development', 19999, '', 'web-mobile-app-development', 'Mobile and web apps, from a first version to dashboards and integrations.'),
-  ('crm', 'CRM development', 9999, '', '', 'A CRM set up around your sales process: every lead in one place, with follow-ups and reports.'),
+  ('crm', 'CRM development', 9999, '', 'crm-development', 'A CRM set up around your sales process: every lead in one place, with follow-ups and reports.'),
+  ('voice', 'AI voice agents', 0, '', 'ai-voice-agents', 'AI calling agents that answer calls, call back enquiries and book appointments. Priced per project.'),
   ('ecom', 'E-commerce website', 0, '', 'ecommerce-website-development', 'Online stores with payments, product filters and fast mobile checkout. Priced per project.')]  # 0 = contact for price
 PRICE_OF = {k: (n, a, per) for k, n, a, per, _, _ in PRICES}
-PAGE_PRICE = {'ecommerce-website-development': 'ecom', 'website-development': 'website', 'custom-web-development': 'website', 'seo-services': 'seo', 'ai-automation': 'ai', 'web-mobile-app-development': 'app'}
+PAGE_PRICE = {'ai-voice-agents': 'voice', 'ecommerce-website-development': 'ecom', 'website-development': 'website', 'custom-web-development': 'website', 'seo-services': 'seo', 'aeo-geo-services': 'aeo', 'local-seo-google-business-profile': 'seo', 'crm-development': 'crm', 'ai-automation': 'ai', 'web-mobile-app-development': 'app'}
 def inr(a): return '₹' + f'{a:,}'
 def price_offer(key):
     n, a, per = PRICE_OF[key]
@@ -408,7 +416,7 @@ def price_note(slug):
     n, a, per = PRICE_OF[key]
     if not a:
         return '<p class="price-note" data-r style="--d:.26s">Pricing: <b>contact us for a quote</b> <a href="#contact">Get a price</a></p>'
-    extra = ' · AEO &amp; GEO from <b>' + inr(PRICE_OF['aeo'][1]) + '</b>/month' if key == 'seo' else ''
+    extra = ' · AEO &amp; GEO from <b>' + inr(PRICE_OF['aeo'][1]) + '</b>/month' if slug == 'seo-services' else ''
     return f'<p class="price-note" data-r style="--d:.26s">Starting from <b>{inr(a)}</b>{"/" + per if per else ""}{extra} + taxes <a href="pricing.html">See all prices</a></p>'
 
 BUSINESS = {'@type': ['ProfessionalService', 'LocalBusiness'], '@id': U + '#business', 'name': 'By2Pixels', 'url': U, 'telephone': '+91-9731356699', 'email': 'contact@by2pixels.com', 'image': U + 'assets/img/share.jpg',
@@ -589,7 +597,7 @@ def build_pricing():
     crumbs = [('Home', '/'), ('Pricing', slug + '.html')]
     url = U + slug + '.html'
     answer = ('At By2Pixels in Bengaluru, a business website starts from ' + inr(9999) + ', SEO from ' + inr(6999) + ' per month, AEO and GEO (AI search optimisation) from ' + inr(6999) +
-              ' per month, AI automation from ' + inr(7999) + ', a mobile app from ' + inr(19999) + ' and a CRM from ' + inr(9999) + ', all plus taxes. E-commerce websites are priced per project. You get a written quote after a free call.')
+              ' per month, AI automation from ' + inr(7999) + ', a mobile app from ' + inr(19999) + ' and a CRM from ' + inr(9999) + ', all plus taxes. E-commerce websites and AI voice agents are priced per project. You get a written quote after a free call.')
     catalog = {'@type': 'OfferCatalog', '@id': url + '#prices', 'name': 'By2Pixels starting prices', 'itemListElement': [price_offer(k) for k, n, a, *_ in PRICES if a]}
     h = head(slug, d, crumbs, [BUSINESS, catalog, faq_schema(d['faqs'], url)]) + subnav([('prices', 'Prices'), ('factors', 'What changes the price'), ('faq', 'FAQ'), ('contact', 'Contact')]) + '\n<main id="main">\n'
     h += hero(slug, d, crumbs, None, [], 'Pricing')

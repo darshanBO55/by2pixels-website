@@ -3,10 +3,10 @@
 # kw: the search phrase the page targets. h1: keyword heading. tag: the short punchy line.
 
 HUBS = {
-  'website-development': ['custom-web-development', 'ecommerce-website-development', 'landing-page-design', 'ux-ui-design', 'web-mobile-app-development', 'website-hosting-maintenance'],
-  'digital-marketing': ['seo-services', 'google-meta-ads', 'social-media-marketing', 'linkedin-b2b-marketing', 'email-crm-marketing', 'analytics-reporting'],
+  'website-development': ['custom-web-development', 'ecommerce-website-development', 'landing-page-design', 'ux-ui-design', 'web-mobile-app-development', 'crm-development', 'website-hosting-maintenance'],
+  'digital-marketing': ['seo-services', 'aeo-geo-services', 'local-seo-google-business-profile', 'google-meta-ads', 'social-media-marketing', 'linkedin-b2b-marketing', 'email-crm-marketing', 'analytics-reporting'],
   'influencer-marketing': ['creator-celebrity-sourcing', 'influencer-campaign-management', 'ugc-video-production', 'talent-ambassador-programs', 'influencer-contracts-negotiation', 'influencer-performance-tracking'],
-  'ai-automation': ['ai-chatbots-voice-bots', 'whatsapp-automation', 'instagram-automation', 'lead-qualification', 'automated-booking-systems', 'appointment-reminders', 'review-generation'],
+  'ai-automation': ['ai-chatbots-voice-bots', 'ai-voice-agents', 'whatsapp-automation', 'instagram-automation', 'lead-qualification', 'automated-booking-systems', 'appointment-reminders', 'review-generation'],
 }
 HUB_NAMES = {'website-development': 'Website Development', 'digital-marketing': 'Digital Marketing', 'influencer-marketing': 'Influencer Marketing', 'ai-automation': 'AI Automation'}
 HUB_ICON = {'website-development': 'monitor', 'digital-marketing': 'trending-up', 'influencer-marketing': 'megaphone', 'ai-automation': 'bot'}
@@ -224,6 +224,20 @@ page('review-generation', kw='Google review generation', title='Google Review Ge
   faqs=[('How do you get more Google reviews?', 'We send a short, friendly review request by WhatsApp, SMS or email right after a good visit or purchase, with a one-tap link to your Google review page.'),
         ('Is it allowed to ask customers for reviews?', 'Yes. Google allows asking for reviews. It does not allow buying reviews or offering rewards for them, and we never do.'),
         ('Do more reviews help local SEO?', 'Yes. The number, quality and freshness of reviews are among the signals for ranking in Google Maps.')])
+
+# ---------- new service pages (Dec 18 2026) ----------
+page('aeo-geo-services', name='AEO & GEO Services', kw='AEO and GEO services in Bangalore', title='AEO & GEO Services in Bangalore | AI Search Optimisation | By2Pixels',
+  desc='AEO and GEO services in Bangalore (Bengaluru): get your business named in ChatGPT, Gemini, Perplexity and Google AI Overviews. From ₹6,999/month plus taxes.',
+  h1=['AEO & GEO services', 'in Bangalore'], faqs=[])
+page('local-seo-google-business-profile', name='Local SEO & Google Business Profile', kw='local SEO services in Bangalore', title='Local SEO & Google Business Profile Services in Bangalore | By2Pixels',
+  desc='Local SEO and Google Business Profile management in Bangalore (Bengaluru): show up in Google Maps with an optimised profile, genuine reviews and citations.',
+  h1=['Local SEO services', 'in Bangalore'], faqs=[])
+page('ai-voice-agents', name='AI Voice Agents', kw='AI voice agent in Bangalore', title='AI Voice Agent & AI Calling Agent in Bangalore | By2Pixels',
+  desc='AI voice agents in Bangalore (Bengaluru) that answer calls, call back enquiries, qualify leads and book appointments, for clinics, real estate and more.',
+  h1=['AI voice agents', 'in Bangalore'], faqs=[])
+page('crm-development', name='CRM Development', kw='CRM development company in Bangalore', title='CRM Development Company in Bangalore | Custom CRM | By2Pixels',
+  desc='CRM development in Bangalore (Bengaluru): leads from your website, ads, WhatsApp and calls in one place, with a pipeline, reminders and reports. From ₹9,999 plus taxes.',
+  h1=['CRM development', 'in Bangalore'], faqs=[])
 
 # ---------- company & legal ----------
 page('about-us', kind='about', name='About Us', kw='about By2Pixels', title='About By2Pixels | Digital Marketing Agency in Bangalore',

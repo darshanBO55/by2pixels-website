@@ -773,3 +773,107 @@ C['why-choose-us'] = dict(
         ('How often will I get reports?', 'You get plain-language monthly reports, with updates in between while work is in progress.'),
         ('Can you handle web, marketing and automation together?', 'Yes. One team plans and runs all four, so your website, campaigns and automation work together.'),
         ('Do you sign long contracts?', 'We agree the scope and length with you up front. Many clients start with one project and add more once they see results.')])
+
+# ---------------- new service pages (Dec 18 2026) ----------------
+C['aeo-geo-services'] = dict(
+  tag='Get your business named when customers ask ChatGPT, Gemini and Google AI.',
+  sub='Answer engine optimisation (AEO) and generative engine optimisation (GEO) make your business easy for AI assistants to read, trust and recommend: answer-first pages, structured data, consistent listings and mentions on the sites AI tools quote.',
+  h2='Show up where buyers now ask',
+  p=('More people now ask ChatGPT, Gemini, Perplexity or Google AI Overviews which business to choose, and get one short answer with a few names in it. '
+     'Those answers are built from pages the AI tools can read easily and from what trusted sites say about a business. '
+     'We run the same setup on our own website: answer-first pages, schema markup, an llms.txt file and open access for AI crawlers. '
+     'For you, we fix your site, strengthen your listings, reviews and mentions on the sites AI assistants quote, and check every month whether your business is named.'),
+  cards=[('AI visibility audit', 'We ask ChatGPT, Gemini, Perplexity and Google AI the questions your customers ask and record who gets named.'),
+         ('Answer-first content', 'Pages that open with a clear, quotable answer to what buyers ask, followed by detail and FAQs.'),
+         ('Schema and entity setup', 'Organization, service, FAQ and price markup so AI tools know who you are, what you sell and where.'),
+         ('AI crawler access and llms.txt', 'Your site opened to AI crawlers, with an llms.txt summary of your business for AI assistants.'),
+         ('Listings and mentions', 'Consistent profiles on Google, Bing, directories and review sites that AI answers draw from.'),
+         ('Monthly AI visibility report', 'Which AI tools name you, for which questions, and what we change next.')],
+  steps=[('AI visibility audit', 'Where you stand today in ChatGPT, Gemini, Perplexity and Google AI answers.'),
+         ('Fix the site', 'Schema, llms.txt, crawler access and clear answers on your key pages.'),
+         ('Build mentions', 'Listings, reviews and profiles on the sites AI tools trust.'),
+         ('Publish answers', 'New pages written around the questions your buyers ask AI.'),
+         ('Track and report', 'Monthly checks of the same questions across every AI tool.')],
+  faqs=[('What is the difference between SEO, AEO and GEO?', 'SEO helps your pages rank in Google’s normal results. AEO (answer engine optimisation) shapes your content so it can be used as a direct answer in featured snippets, voice search and AI Overviews. GEO (generative engine optimisation) helps AI assistants like ChatGPT, Gemini and Perplexity mention and recommend your business.'),
+        ('How much do AEO and GEO services cost in Bangalore?', 'AEO and GEO start from ₹6,999 per month plus taxes. The final price depends on your current content, listings and how competitive your market is. We send a written quote after a free call.'),
+        ('Can you guarantee my business will appear in ChatGPT?', 'No. AI assistants decide their own answers and change them often. We guarantee the work: a site AI tools can read, consistent listings, answer-first content and a monthly report on where you are named.'),
+        ('Do I still need SEO?', 'Yes. Google AI Overviews and Gemini draw on Google’s index, and ChatGPT and Perplexity also use web search results, so pages that rank well are more likely to be used in AI answers. AEO and GEO work best alongside SEO.'),
+        ('How long does it take to show up in AI answers?', 'It depends on your current reviews, listings and content. Fixes on your own site can be done quickly, while reviews and mentions on other sites build up over months.'),
+        ('Which businesses benefit most?', 'Businesses people research before they buy: clinics, real estate, education, B2B services, interiors, restaurants and local services.'),
+        ('Where are you based?', 'In Bangalore (Bengaluru), Karnataka. We work with businesses across Bangalore and with clients in India, the UK, the USA and Australia.')])
+
+C['local-seo-google-business-profile'] = dict(
+  tag='Show up in Google Maps when people nearby search for what you do.',
+  sub='Google Business Profile setup and optimisation, reviews, local citations, location pages and regular posts, so nearby customers find you, call you and ask for directions.',
+  h2='Get into the map pack',
+  p=('When someone searches for a service near them, Google shows three businesses on a map above the normal results, and those three get most of the calls. '
+     'Your place there depends on a complete, active Google Business Profile, steady genuine reviews, the same name, phone and address across the web, and pages about the areas you serve. '
+     'We set all of that up and keep it active every month, so your profile keeps showing up for nearby searches.'),
+  cards=[('Profile setup and verification', 'Your Google Business Profile created or claimed, with help through Google’s verification steps.'),
+         ('Profile optimisation', 'Categories, services, products, photos, hours and description filled in fully and kept current.'),
+         ('Reviews', 'A simple way to ask every happy customer for a review, and replies to every review, good or bad.'),
+         ('Local citations', 'Consistent listings on Justdial, Sulekha, Bing Places, Apple Maps and directories in your industry.'),
+         ('Location pages', 'Pages on your website for the areas and neighbourhoods you serve.'),
+         ('Posts and monthly report', 'Regular profile posts and a report on calls, direction requests and website clicks from Maps.')],
+  steps=[('Local audit', 'Your profile, reviews and listings compared with the businesses ranking above you.'),
+         ('Fix the profile', 'Categories, services, photos and details completed and corrected.'),
+         ('Citations and pages', 'Consistent listings across directories and location pages on your site.'),
+         ('Reviews and posts', 'A steady flow of genuine reviews and regular profile updates.'),
+         ('Track and report', 'Monthly report on Maps calls, directions and clicks.')],
+  faqs=[('How much does local SEO cost in Bangalore?', 'Local SEO and Google Business Profile management are part of our SEO plans, which start from ₹6,999 per month plus taxes. We send a written quote after a free call.'),
+        ('Can you verify my Google Business Profile?', 'We set up the profile and guide you through verification. Google asks the business owner to complete the final step, often with a short video.'),
+        ('I work from home or visit customers. Can I still show up on Maps?', 'Yes. Google allows service-area businesses to hide their address and show the areas they serve instead.'),
+        ('Do you buy or filter reviews?', 'No. Buying reviews or only asking happy customers to review is against Google’s rules. We help you ask every customer and reply to every review.'),
+        ('How long does it take to rank in Google Maps?', 'It depends on your category, competition and current reviews. Profile fixes count straight away, while reviews and citations build up over the following months.'),
+        ('Where are you based?', 'In Bangalore (Bengaluru), Karnataka. We work with local businesses across Bangalore and Karnataka.')])
+
+C['ai-voice-agents'] = dict(
+  tag='An AI calling agent that answers every call and books the appointment.',
+  sub='AI voice agents that answer incoming calls, call back new enquiries, ask your qualifying questions, book appointments and pass hot leads to your team, in English and major Indian languages, day and night.',
+  h2='Every call answered, even after hours',
+  p=('Many enquiries still come in as phone calls, and calls missed after hours or during busy times often go to a competitor. '
+     'An AI voice agent picks up every call, answers common questions about your services, prices and timings, books the appointment in your calendar and sends the details on WhatsApp. '
+     'It can also call back people who filled a form on your website or ads, ask your qualifying questions and transfer interested callers to your team.'),
+  cards=[('Incoming call answering', 'Every call answered with your services, prices, timings and location.'),
+         ('Lead call-backs', 'New enquiries from your website and ads called back quickly and asked your questions.'),
+         ('Appointment booking', 'Slots booked in your calendar, with confirmations sent on WhatsApp or SMS.'),
+         ('Lead qualification', 'Budget, location, timing and need asked on the call, so your team gets ready leads.'),
+         ('Transfer to your team', 'Interested or complex callers passed to a person when needed.'),
+         ('Call summaries', 'A short summary and the lead details sent to your CRM, WhatsApp or email after every call.')],
+  steps=[('Call flow design', 'The questions, answers and booking rules written with you.'),
+         ('Voice and language', 'A voice and languages that suit your customers.'),
+         ('Connect your tools', 'Phone number, calendar, CRM and WhatsApp linked.'),
+         ('Test and launch', 'Test calls until the agent sounds right, then go live.'),
+         ('Review and improve', 'Call summaries reviewed and the script improved.')],
+  faqs=[('What is an AI voice agent?', 'A phone assistant powered by AI that talks to callers in natural speech. It answers questions, books appointments, qualifies leads and hands calls to your team when needed.'),
+        ('Is an AI calling agent useful for clinics?', 'Yes. It answers appointment calls at any hour, books slots in your calendar, sends reminders and shares timings and directions, so your front desk handles fewer routine calls.'),
+        ('Is an AI calling agent useful for real estate?', 'Yes. It calls new property enquiries back quickly, asks about budget, location and timeline, books site visits and passes serious buyers to your sales team.'),
+        ('Which languages can it speak?', 'English and major Indian languages such as Hindi. We test the languages your customers use before launch.'),
+        ('Will callers know they are talking to AI?', 'We recommend the agent introduces itself as an automated assistant. Callers can ask to speak to a person at any time.'),
+        ('Can it call leads from my ads?', 'Yes. It can call people who filled your website or ad form and agreed to be contacted, following India’s calling rules.'),
+        ('How much does an AI voice agent cost?', 'Voice agents are priced per project, because the cost depends on call volume, languages and the tools it connects to. Contact us for a quote.')])
+
+C['crm-development'] = dict(
+  tag='Every lead in one place, and no follow-up forgotten.',
+  sub='CRM setup and custom CRM development in Bangalore: leads from your website, ads, WhatsApp and calls in one place, with a sales pipeline, follow-up reminders, team access and reports.',
+  h2='One place for every lead',
+  p=('When leads sit in WhatsApp chats, Excel sheets and notebooks, follow-ups get missed and nobody knows which source brings sales. '
+     'We build a CRM around how your team actually sells: every enquiry captured automatically, moved through clear stages, with reminders so no one is forgotten. '
+     'We can set up and customise a ready-made CRM such as Zoho or HubSpot, or build a custom CRM when your process does not fit one.'),
+  cards=[('Lead capture from every channel', 'Website forms, Meta and Google lead ads, WhatsApp and calls flowing in automatically.'),
+         ('Sales pipeline', 'Clear stages from new enquiry to won deal, with drag-and-drop updates.'),
+         ('Follow-up reminders', 'Tasks and automatic WhatsApp or email follow-ups, so no lead goes cold.'),
+         ('Team roles and access', 'Each salesperson sees their leads, and managers see everything.'),
+         ('Reports and dashboards', 'Leads by source, conversion by stage and sales by person, at a glance.'),
+         ('Integrations and data import', 'Your existing Excel data moved in and your tools connected.')],
+  steps=[('Map your sales process', 'How leads arrive, who follows up and what counts as a sale.'),
+         ('Design the CRM', 'Stages, fields, roles and reports planned with you.'),
+         ('Build and connect', 'CRM built or configured, with your channels and data connected.'),
+         ('Train your team', 'A walkthrough so everyone uses it from day one.'),
+         ('Support and improve', 'Changes and fixes as your process grows.')],
+  faqs=[('How much does CRM development cost in Bangalore?', 'CRM development starts from ₹9,999 plus taxes. The final price depends on your sales process, the number of users and the tools it connects to. We send a written quote after a free call.'),
+        ('Should I use Zoho or HubSpot, or a custom CRM?', 'If a ready-made CRM fits your process, we set it up and customise it. If your process is unusual or you want no per-user fees, a custom CRM can fit better. We suggest the right option on the free call.'),
+        ('Can you move my leads from Excel or Google Sheets?', 'Yes. We import your existing data and clean up duplicates during setup.'),
+        ('Can the CRM capture WhatsApp and ad leads automatically?', 'Yes. Website forms, Meta and Google lead ads and WhatsApp enquiries can flow straight into the CRM.'),
+        ('Can my team use it on their phones?', 'Yes. The CRM works in the browser on phones, and ready-made CRMs also have mobile apps.'),
+        ('Who owns the data?', 'You do. Your lead and customer data stays yours, and you can export it at any time.')])

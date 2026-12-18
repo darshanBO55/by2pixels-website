@@ -18,12 +18,15 @@
 - [Landing Pages](https://www.by2pixels.com/landing-page-design): High-converting landing page design for Google and Meta ads. One page, one goal: more enquiries from the traffic you already pay for.
 - [UX/UI Design](https://www.by2pixels.com/ux-ui-design): UX and UI design in Bengaluru for websites and apps: research, wireframes, interface design and prototypes that make products easy to use.
 - [Web & Mobile Apps](https://www.by2pixels.com/web-mobile-app-development): Web app, progressive web app and MVP development in Bengaluru: dashboards, admin panels and API integrations built to scale past your first users.
+- [CRM Development](https://www.by2pixels.com/crm-development): CRM development in Bangalore (Bengaluru): leads from your website, ads, WhatsApp and calls in one place, with a pipeline, reminders and reports. From ₹9,999 plus taxes.
 - [Hosting & Maintenance](https://www.by2pixels.com/website-hosting-maintenance): Managed website hosting and maintenance in Bengaluru: security updates, backups, uptime monitoring and speed fixes so your site stays fast and safe.
 
 ## Digital Marketing
 
 - [Digital Marketing](https://www.by2pixels.com/digital-marketing): Digital marketing agency in Bangalore (Bengaluru): SEO, Google and Meta ads, social media, LinkedIn B2B, email and analytics, focused on leads and revenue.
 - [SEO Services](https://www.by2pixels.com/seo-services): SEO company in Bangalore (Bengaluru) for SEO services: technical audits, on-page SEO, keyword research, local SEO and Google Business Profile, content and link building.
+- [AEO & GEO Services](https://www.by2pixels.com/aeo-geo-services): AEO and GEO services in Bangalore (Bengaluru): get your business named in ChatGPT, Gemini, Perplexity and Google AI Overviews. From ₹6,999/month plus taxes.
+- [Local SEO & Google Business Profile](https://www.by2pixels.com/local-seo-google-business-profile): Local SEO and Google Business Profile management in Bangalore (Bengaluru): show up in Google Maps with an optimised profile, genuine reviews and citations.
 - [Google & Meta Ads](https://www.by2pixels.com/google-meta-ads): Google Ads and Meta (Facebook and Instagram) ads management in Bengaluru, judged on cost per lead and return on ad spend, with full conversion tracking.
 - [Social Media Marketing](https://www.by2pixels.com/social-media-marketing): Social media marketing agency in Bangalore (Bengaluru): content calendars, reels and posts, community management and reporting for Instagram, Facebook and LinkedIn.
 - [LinkedIn & B2B Marketing](https://www.by2pixels.com/linkedin-b2b-marketing): LinkedIn ads, founder content and account-based outreach that bring B2B leads worth a sales call, for long sales cycles and high-value deals.
@@ -44,6 +47,7 @@
 
 - [AI Automation](https://www.by2pixels.com/ai-automation): AI automation agency in Bangalore (Bengaluru): AI chatbots, voice bots, WhatsApp and Instagram automation, lead qualification, booking and review generation.
 - [AI Chatbots & Voice Bots](https://www.by2pixels.com/ai-chatbots-voice-bots): AI chatbots and voice bots for websites, WhatsApp and phone lines that answer questions, qualify leads and book appointments 24/7 in your brand voice.
+- [AI Voice Agents](https://www.by2pixels.com/ai-voice-agents): AI voice agents in Bangalore (Bengaluru) that answer calls, call back enquiries, qualify leads and book appointments, for clinics, real estate and more.
 - [WhatsApp Automation](https://www.by2pixels.com/whatsapp-automation): WhatsApp Business API automation: instant replies, catalogues, broadcasts, lead capture, bookings and reminders on the app your customers check first.
 - [Instagram Automation](https://www.by2pixels.com/instagram-automation): Instagram automation that replies to comments and DMs instantly, sends prices and links, captures leads and hands hot conversations to your team.
 - [Lead Qualification](https://www.by2pixels.com/lead-qualification): AI lead qualification that asks the right questions, scores every enquiry and sends only sales-ready leads to your team, with the details already collected.
@@ -59,6 +63,7 @@
 - AI automation: from ₹7,999 plus taxes
 - Mobile app development: from ₹19,999 plus taxes
 - CRM development: from ₹9,999 plus taxes
+- AI voice agents: priced per project (contact for price)
 - E-commerce website: priced per project (contact for price)
 - Full list and FAQs: https://www.by2pixels.com/pricing
 
