@@ -51,14 +51,15 @@
 - [Appointment Reminders](https://www.by2pixels.com/appointment-reminders): Automated appointment reminders on WhatsApp, SMS and email that cut no-shows, with confirm and reschedule options built into every message.
 - [Review Generation](https://www.by2pixels.com/review-generation): Automated Google review requests after every visit or purchase, so happy customers leave 5-star reviews and your business climbs in Google Maps.
 
-## Starting prices (INR)
+## Starting prices (INR, plus taxes)
 
-- Website development: from ₹9,999
-- SEO: from ₹6,999 per month
-- AEO & GEO (AI search): from ₹6,999 per month
-- AI automation: from ₹7,999
-- Mobile app development: from ₹19,999
-- CRM development: from ₹9,999
+- Website development: from ₹9,999 plus taxes
+- SEO: from ₹6,999 per month plus taxes
+- AEO & GEO (AI search): from ₹6,999 per month plus taxes
+- AI automation: from ₹7,999 plus taxes
+- Mobile app development: from ₹19,999 plus taxes
+- CRM development: from ₹9,999 plus taxes
+- E-commerce website: priced per project (contact for price)
 - Full list and FAQs: https://www.by2pixels.com/pricing
 
 ## Company

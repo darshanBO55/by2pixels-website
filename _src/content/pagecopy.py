@@ -28,7 +28,7 @@ C['website-development'] = dict(
          ('Launch and support', 'We put it live, connect your domain and Google tools, and stay on hand for updates.')],
   faqs=[('Where is your website development company based?', 'In Bangalore (Bengaluru), Karnataka. We work with businesses across Bangalore and with clients in India, the UK, the USA and Australia.'),
         ('What kind of websites do you build?', 'Business websites, e-commerce stores, landing pages for ads, and web and mobile apps. Every site is designed for your business, works well on phones and is set up for Google from the start.'),
-        ('How much does a website cost in Bangalore?', 'Business websites start from ₹9,999. The final price depends on the number of pages, the features and whether you need an online store or a web app. After a free call we send a written quote, so you know the cost before we start.'),
+        ('How much does a website cost in Bangalore?', 'Business websites start from ₹9,999 plus taxes. The final price depends on the number of pages, the features and whether you need an online store or a web app. After a free call we send a written quote, so you know the cost before we start.'),
         ('Will my website be SEO friendly?', 'Yes. We build with clean code, fast loading, proper headings, meta tags, structured data and a sitemap, so search engines can read and rank every page.'),
         ('Do you redesign existing websites?', 'Yes. We can rebuild an existing site on a faster, more modern setup and keep the pages and content that already rank, with redirects so you hold on to your search traffic.'),
         ('Do you provide hosting and maintenance?', 'Yes. We offer hosting, security updates, backups and monthly maintenance after launch.')])
@@ -57,7 +57,7 @@ C['ecommerce-website-development'] = dict(
         ('Which payment gateways can you add?', 'Razorpay, PayU, Cashfree, Stripe, PayPal and others, covering UPI, cards, net banking and wallets.'),
         ('Can customers shop easily on mobile?', 'Yes. Every store is designed for phones first, with quick product pages, filters and a short checkout.'),
         ('Can you move my existing store to a new platform?', 'Yes. We can move products, customers and orders and set up redirects so you keep your search rankings.'),
-        ('How much does an e-commerce website cost in Bangalore?', 'It depends on the platform, the number of products and the features you need. We send a written quote after a free call.'),
+        ('How much does an e-commerce website cost in Bangalore?', 'E-commerce websites are priced per project, because the cost depends on the platform, the number of products and the features you need. Contact us for a price: we send a written quote after a free call.'),
         ('Will my store show up on Google?', 'We set up product and category pages with titles, descriptions and product schema, and connect Google Search Console and Merchant Center so your products can appear in search and Shopping.')])
 
 C['landing-page-design'] = dict(
@@ -135,7 +135,7 @@ C['web-mobile-app-development'] = dict(
   faqs=[('What is a progressive web app?', 'A web app that installs from the browser and works like a mobile app, without going through an app store.'),
         ('Do you build Android and iOS apps?', 'We mainly build web apps and progressive web apps, which work on Android and iPhone from one codebase. If you need an app in the Play Store and App Store, we will talk through the options on the call.'),
         ('Can you build an MVP to test my idea?', 'Yes. We build lean first versions with the core features you need to test the idea with real users.'),
-        ('How much does app development cost?', 'Mobile app development starts from ₹19,999. The final price depends on the features, the number of user types and the integrations. We scope it with you and send a written quote before we start.'),
+        ('How much does app development cost?', 'Mobile app development starts from ₹19,999 plus taxes. The final price depends on the features, the number of user types and the integrations. We scope it with you and send a written quote before we start.'),
         ('Do you support the app after launch?', 'Yes. We keep developing features and fixing issues as real user feedback comes in.')])
 
 C['website-hosting-maintenance'] = dict(
@@ -187,7 +187,7 @@ C['digital-marketing'] = dict(
   faqs=[('Where is your digital marketing agency based?', 'In Bangalore (Bengaluru), Karnataka. We work with businesses across Bangalore and with clients in India, the UK, the USA and Australia.'),
         ('Which digital marketing services do you offer?', 'SEO, Google and Meta ads, social media marketing, LinkedIn B2B marketing, email and CRM marketing, and analytics and reporting.'),
         ('How do you measure results?', 'By leads, sales and cost per lead. Conversion tracking is set up before campaigns go live, and you get a plain-language report every month.'),
-        ('How much does digital marketing cost?', 'SEO starts from ₹6,999 per month, and AEO and GEO (AI search optimisation) from ₹6,999 per month. Ads and social media depend on the channels, your ad budget and how much content you need, so we suggest a plan on the free call and send a written quote.'),
+        ('How much does digital marketing cost?', 'SEO starts from ₹6,999 per month plus taxes, and AEO and GEO (AI search optimisation) from ₹6,999 per month plus taxes. Ads and social media depend on the channels, your ad budget and how much content you need, so we suggest a plan on the free call and send a written quote.'),
         ('Do you work with small businesses?', 'Yes. We work with local businesses and growing brands, and we plan channels around your budget and your customers.'),
         ('Can you run ads and SEO together?', 'Yes. Ads bring enquiries quickly while SEO builds traffic that keeps coming, and we plan both around the same goals.')])
 
@@ -215,8 +215,8 @@ C['seo-services'] = dict(
         ('Do you do local SEO for Google Maps?', 'Yes. We optimise your Google Business Profile, reviews, local pages and citations so you show up in the map pack for nearby searches.'),
         ('Do you guarantee first-page rankings?', 'No honest agency can guarantee rankings, because Google decides them. We guarantee the work: fixes, content and links done properly and reported every month.'),
         ('What is included in an SEO audit?', 'Site speed, crawling and indexing, page titles and meta tags, content gaps, backlinks and how you compare with the competitors who rank above you.'),
-        ('How much do SEO services cost in Bangalore?', 'SEO starts from ₹6,999 per month. The final price depends on the size of your site, how competitive your searches are and how much content is needed. We send a written monthly quote after the audit call.'),
-        ('Do you offer AEO and GEO (AI search optimisation)?', 'Yes. AEO and GEO help your business get named in answers from ChatGPT, Gemini, Perplexity and Google AI Overviews. It starts from ₹6,999 per month and works best alongside SEO.'),
+        ('How much do SEO services cost in Bangalore?', 'SEO starts from ₹6,999 per month plus taxes. The final price depends on the size of your site, how competitive your searches are and how much content is needed. We send a written monthly quote after the audit call.'),
+        ('Do you offer AEO and GEO (AI search optimisation)?', 'Yes. AEO and GEO help your business get named in answers from ChatGPT, Gemini, Perplexity and Google AI Overviews. It starts from ₹6,999 per month plus taxes and works best alongside SEO.'),
         ('Do you help with ranking in AI search like ChatGPT and Google AI Overviews?', 'Yes. Clear, well-structured pages with schema markup and an llms.txt file make it easier for AI tools to understand and cite your business.')])
 
 C['google-meta-ads'] = dict(
@@ -558,7 +558,7 @@ C['ai-automation'] = dict(
         ('Which tools can it connect to?', 'Your calendar, CRM, WhatsApp Business, Instagram DMs and website forms, depending on the tools you already use.'),
         ('Does the bot reply in Indian languages?', 'Yes. Bots can reply in English, Hindi, Kannada and other languages your customers use.'),
         ('Which businesses is it best for?', 'Businesses that answer the same questions all day: clinics, salons, real estate, restaurants, fitness studios, coaching, home services and e-commerce.'),
-        ('How much does AI automation cost?', 'AI automation starts from ₹7,999. The final price depends on the channels (WhatsApp, Instagram, website or phone), the number of flows and the tools it connects to. We send a written quote after a free call.')])
+        ('How much does AI automation cost?', 'AI automation starts from ₹7,999 plus taxes. The final price depends on the channels (WhatsApp, Instagram, website or phone), the number of flows and the tools it connects to. We send a written quote after a free call.')])
 
 C['ai-chatbots-voice-bots'] = dict(
   kw='AI chatbot development company in Bangalore',

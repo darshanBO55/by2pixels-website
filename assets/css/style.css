@@ -651,3 +651,4 @@ html,body{overflow-x:clip}
 .price .price__a b{font-family:'Space Grotesk',sans-serif;font-size:32px;line-height:1;color:#00C896}
 .price .price__a em{font-style:normal;font-size:14px;opacity:.8}
 .price .link{margin-top:12px;display:inline-flex}
+.price .price__a b.price__ask{font-size:24px}
