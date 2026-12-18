@@ -241,7 +241,7 @@ ORG = {'@type': 'Organization', '@id': U + '#org', 'name': 'By2Pixels', 'alterna
        'email': 'contact@by2pixels.com', 'telephone': '+91-9731356699',
        'areaServed': ['India', 'United Kingdom', 'United States', 'Australia'],
        'knowsAbout': ['Website development', 'E-commerce website development', 'Search engine optimisation (SEO)', 'Google Ads', 'Meta ads', 'Social media marketing', 'LinkedIn B2B marketing', 'Influencer marketing', 'UGC video', 'WhatsApp automation', 'Instagram DM automation', 'AI chatbots', 'Lead qualification', 'Appointment booking automation'],
-       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/in/dharshanweb/']}
+       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/company/by2pixels/', 'https://www.linkedin.com/in/dharshanweb/']}
 
 def head(slug, d, crumbs, extra_graph):
     url = U + slug + '.html'
@@ -620,6 +620,7 @@ def llms_txt():
          '- Phone and WhatsApp: +91 97313 56699',
          '- Email: contact@by2pixels.com',
          '- Instagram: https://www.instagram.com/by2pixels/',
+         '- LinkedIn: https://www.linkedin.com/company/by2pixels/',
          '- Clients include Relgrow, MBQS (UK), Sri Sai Gold Palace, Samson Solar Energy, Detailing Daddy, Clove Dental, Taneira, The Tribe, IAS BABA and MAAC.', '']
     for h, subs in HUBS.items():
         L += [f'## {HUB_NAMES[h]}', '', f'- [{HUB_NAMES[h]}]({U}{h}): {P[h]["desc"]}']
