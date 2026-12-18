@@ -641,3 +641,13 @@ html,body{overflow-x:clip}
 .blip{opacity:0}
 @media (prefers-reduced-motion:reduce){.blip{opacity:1;animation:none}.blip::after{display:none}}
 .fit-note{margin:36px auto 0;text-align:center}
+
+/* starting prices (Dec 2026) */
+.price-note{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:18px 0 0;padding:10px 14px;border:1px solid rgba(0,200,150,.35);border-radius:10px;background:rgba(0,200,150,.06);font-size:15px;color:var(--slate-2);width:fit-content;max-width:100%}
+.price-note b{color:#00A37A;font-size:18px;font-weight:700}
+.price-note a{color:#00875F;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.price .price__a{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:10px 0 8px}
+.price .price__a span{font-size:13px;opacity:.75}
+.price .price__a b{font-family:'Space Grotesk',sans-serif;font-size:32px;line-height:1;color:#00C896}
+.price .price__a em{font-style:normal;font-size:14px;opacity:.8}
+.price .link{margin-top:12px;display:inline-flex}

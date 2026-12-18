@@ -193,7 +193,7 @@ def footcols():
     o = ''
     for h, subs in HUBS.items():
         o += f'<div><a class="foot__h" href="{h}.html">{HUB_NAMES[h]}</a><ul>' + ''.join(f'<li><a href="{s}.html">{E(name_of(s))}</a></li>' for s in subs) + '</ul></div>'
-    o += '<div><span class="foot__h">Company</span><ul><li><a href="/">Home</a></li><li><a href="about-us.html">About us</a></li><li><a href="why-choose-us.html">Why choose us</a></li><li><a href="/#work">Our work</a></li><li><a href="/#contact">Contact</a></li></ul></div>'
+    o += '<div><span class="foot__h">Company</span><ul><li><a href="/">Home</a></li><li><a href="about-us.html">About us</a></li><li><a href="why-choose-us.html">Why choose us</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="/#work">Our work</a></li><li><a href="/#contact">Contact</a></li></ul></div>'
     return f'<nav class="foot__cols" aria-label="Footer">{o}</nav>'
 
 PARTS = {p.stem: p.read_text() for p in (root/'_src/partials').glob('*.html')}
@@ -288,7 +288,7 @@ def head(slug, d, crumbs, extra_graph):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261209b">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body class="inner">
@@ -312,6 +312,7 @@ def hero(slug, d, crumbs, family, cards, pill):
       <h1 class="page-h1" data-r style="--d:.08s"><span>{E(d['h1'][0])}</span> <span class="g">{E(d['h1'][1])}</span></h1>
       <p class="sub" data-r style="--d:.16s">{E(tag)}</p>
       {f'<p class="body" data-r style="--d:.22s">{E(body)}</p>' if body else ''}
+      {price_note(slug)}
       <div class="cta" data-r style="--d:.3s">
         <a class="btn btn--glow" href="#contact">Get a free consultation {{{{i:arrow-right}}}}</a>
         <a class="link" href="https://wa.me/919731356699" target="_blank" rel="noopener">WhatsApp us {{{{i:arrow-right}}}}</a>
@@ -382,7 +383,30 @@ def tail(service=None):
 def service_schema(slug, d, family):
     return {'@type': 'Service', '@id': U + slug + '.html#service', 'name': d.get('name') or name_of(slug), 'serviceType': d['kw'], 'description': d['desc'],
             'url': U + slug + '.html', 'provider': {'@id': U + '#business'}, 'areaServed': [{'@type': 'City', 'name': 'Bengaluru'}, {'@type': 'Country', 'name': 'India'}, {'@type': 'Country', 'name': 'United Kingdom'}, {'@type': 'Country', 'name': 'United States'}, {'@type': 'Country', 'name': 'Australia'}],
-            **({'isRelatedTo': {'@id': U + family + '.html#service'}} if family and family != slug else {})}
+            **({'isRelatedTo': {'@id': U + family + '.html#service'}} if family and family != slug else {}),
+            **({'offers': price_offer(PAGE_PRICE[slug])} if slug in PAGE_PRICE else {})}
+
+# starting prices set by the owner (Dec 18 2026); shown as 'starting from', final price comes in a written quote
+PRICES = [  # key, name, INR, per, link, one-line description
+  ('website', 'Website development', 9999, '', 'website-development', 'Business websites that are mobile-first, fast and ready for Google, built to bring enquiries.'),
+  ('seo', 'SEO', 6999, 'month', 'seo-services', 'Technical fixes, on-page SEO, local SEO and Google Business Profile work, every month.'),
+  ('aeo', 'AEO & GEO (AI search)', 6999, 'month', 'seo-services', 'Get your business named in ChatGPT, Gemini, Perplexity and Google AI answers.'),
+  ('ai', 'AI automation', 7999, '', 'ai-automation', 'WhatsApp, Instagram and website bots that reply, qualify leads and book appointments.'),
+  ('app', 'Mobile app development', 19999, '', 'web-mobile-app-development', 'Mobile and web apps, from a first version to dashboards and integrations.'),
+  ('crm', 'CRM development', 9999, '', '', 'A CRM set up around your sales process: every lead in one place, with follow-ups and reports.')]
+PRICE_OF = {k: (n, a, per) for k, n, a, per, _, _ in PRICES}
+PAGE_PRICE = {'website-development': 'website', 'custom-web-development': 'website', 'seo-services': 'seo', 'ai-automation': 'ai', 'web-mobile-app-development': 'app'}
+def inr(a): return '₹' + f'{a:,}'
+def price_offer(key):
+    n, a, per = PRICE_OF[key]
+    spec = {'@type': 'UnitPriceSpecification' if per else 'PriceSpecification', 'minPrice': a, 'priceCurrency': 'INR', **({'unitText': 'per month', 'unitCode': 'MON'} if per else {})}
+    return {'@type': 'Offer', 'name': n + ' (starting price)', 'url': U + 'pricing', 'priceCurrency': 'INR', 'price': a, 'priceSpecification': spec, 'seller': {'@id': U + '#business'}}
+def price_note(slug):
+    key = PAGE_PRICE.get(slug)
+    if not key: return ''
+    n, a, per = PRICE_OF[key]
+    extra = ' · AEO &amp; GEO from <b>' + inr(PRICE_OF['aeo'][1]) + '</b>/month' if key == 'seo' else ''
+    return f'<p class="price-note" data-r style="--d:.26s">Starting from <b>{inr(a)}</b>{"/" + per if per else ""}{extra} <a href="pricing.html">See all prices</a></p>'
 
 BUSINESS = {'@type': ['ProfessionalService', 'LocalBusiness'], '@id': U + '#business', 'name': 'By2Pixels', 'url': U, 'telephone': '+91-9731356699', 'email': 'contact@by2pixels.com', 'image': U + 'assets/img/share.jpg',
   'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru', 'addressRegion': 'Karnataka', 'addressCountry': 'IN'}}
@@ -557,6 +581,39 @@ def build_company(slug):
     h += faq_block(d['faqs']) + tail()
     write(slug, h)
 
+def build_pricing():
+    slug = 'pricing'; d = P[slug]
+    crumbs = [('Home', '/'), ('Pricing', slug + '.html')]
+    url = U + slug + '.html'
+    answer = ('At By2Pixels in Bengaluru, a business website starts from ' + inr(9999) + ', SEO from ' + inr(6999) + ' per month, AEO and GEO (AI search optimisation) from ' + inr(6999) +
+              ' per month, AI automation from ' + inr(7999) + ', a mobile app from ' + inr(19999) + ' and a CRM from ' + inr(9999) + '. You get a written quote after a free call.')
+    catalog = {'@type': 'OfferCatalog', '@id': url + '#prices', 'name': 'By2Pixels starting prices', 'itemListElement': [price_offer(k) for k, *_ in PRICES]}
+    h = head(slug, d, crumbs, [BUSINESS, catalog, faq_schema(d['faqs'], url)]) + subnav([('prices', 'Prices'), ('factors', 'What changes the price'), ('faq', 'FAQ'), ('contact', 'Contact')]) + '\n<main id="main">\n'
+    h += hero(slug, d, crumbs, None, [], 'Pricing')
+    cards = ''.join(f'''<article class="pcard price" data-r><h3>{E(n)}</h3><p class="price__a"><span>Starting from</span> <b>{inr(a)}</b>{f'<em>/{per}</em>' if per else ''}</p><p>{E(t)}</p>{f'<a class="link" href="{l}.html">About this service {{{{i:arrow-right}}}}</a>' if l else ''}</article>''' for k, n, a, per, l, t in PRICES)
+    h += f'''
+<section class="sec dark grid-bg" id="prices">
+  <div class="wrap">
+    {sec_head('Starting prices', 'What it <span class="g">costs</span>', answer)}
+    <div class="cards3 cards3--3 prices" data-stagger>{cards}</div>
+    <p class="lead fit-note" data-r>Prices are in Indian rupees. These are starting prices; your written quote shows the final price, including any taxes, before work starts.</p>
+  </div>
+</section>
+<section class="sec light" id="factors">
+  <div class="wrap">
+    {sec_head('Your quote', 'What changes <span class="g">the price</span>', 'Every quote starts from the prices above and depends on a few things.', center=True)}
+    {cards_grid([('Pages and features', 'How many pages, and extras such as booking, payments, an online store or a members area.'),
+                 ('Integrations', 'Connections to WhatsApp, your CRM, calendar, payment gateway or other tools you already use.'),
+                 ('Content', 'Whether you supply the text, photos and videos, or we write and produce them.'),
+                 ('Competition', 'For SEO, AEO and GEO: how competitive your searches are and how much content is needed.'),
+                 ('Channels and flows', 'For automation: how many channels (WhatsApp, Instagram, website, phone) and conversation flows.'),
+                 ('Users and data', 'For apps and CRM: the number of user types, users and the data you need to move in.')])}
+  </div>
+</section>
+{faq_block(d['faqs'])}
+''' + tail()
+    write(slug, h)
+
 def build_legal(slug):
     d = P[slug]; crumbs = [('Home', '/'), (d['name'], slug + '.html')]
     raw = open(root/'_src/content/legal'/f'{slug}.html').read()
@@ -607,7 +664,7 @@ def build_404():
 
 def sitemap():
     today = datetime.date.today().isoformat()
-    urls = [('', '1.0')] + [(h, '0.9') for h in HUBS] + [(s, '0.8') for subs in HUBS.values() for s in subs] + [('about-us', '0.6'), ('why-choose-us', '0.6'), ('privacy-policy', '0.2'), ('terms', '0.2')]
+    urls = [('', '1.0')] + [(h, '0.9') for h in HUBS] + [(s, '0.8') for subs in HUBS.values() for s in subs] + [('pricing', '0.8'), ('about-us', '0.6'), ('why-choose-us', '0.6'), ('privacy-policy', '0.2'), ('terms', '0.2')]
     x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{U}{u}</loc><lastmod>{today}</lastmod><priority>{p}</priority></url>\n' for u, p in urls) + '</urlset>\n'
     (root/'sitemap.xml').write_text(x)
 
@@ -626,6 +683,7 @@ def llms_txt():
         L += [f'## {HUB_NAMES[h]}', '', f'- [{HUB_NAMES[h]}]({U}{h}): {P[h]["desc"]}']
         L += [f'- [{name_of(s)}]({U}{s}): {P[s]["desc"]}' for s in subs]
         L.append('')
+    L += ['## Starting prices (INR)', ''] + [f'- {n}: from {inr(a)}' + (f' per {per}' if per else '') for k, n, a, per, l, t in PRICES] + [f'- Full list and FAQs: {U}pricing', '']
     L += ['## Company', '', f'- [Home]({U}): services overview, work, process and FAQs',
           f'- [About By2Pixels]({U}about-us): {P["about-us"]["desc"]}',
           f'- [Why choose By2Pixels]({U}why-choose-us): {P["why-choose-us"]["desc"]}', '',
@@ -634,7 +692,7 @@ def llms_txt():
 
 def redirects():
     # permanent 301s from the old .html addresses to the clean URLs (the host's own .html handling only sends a temporary 307)
-    pages = list(HUBS) + [s for subs in HUBS.values() for s in subs] + ['about-us', 'why-choose-us', 'privacy-policy', 'terms']
+    pages = list(HUBS) + [s for subs in HUBS.values() for s in subs] + ['pricing', 'about-us', 'why-choose-us', 'privacy-policy', 'terms']
     (root/'_redirects').write_text('/index.html / 301\n' + ''.join(f'/{p}.html /{p} 301\n' for p in pages))
 
 if __name__ == '__main__':
@@ -643,9 +701,10 @@ if __name__ == '__main__':
     for subs in HUBS.values():
         for s in subs: build_service(s)
     for s in ['about-us', 'why-choose-us']: build_company(s)
+    build_pricing()
     for s in ['privacy-policy', 'terms']: build_legal(s)
     build_404()
     sitemap()
     llms_txt()
     redirects()
-    print('built', 1 + len(HUBS) + sum(map(len, HUBS.values())) + 4, 'pages')
+    print('built', 1 + len(HUBS) + sum(map(len, HUBS.values())) + 5, 'pages')

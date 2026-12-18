@@ -238,5 +238,16 @@ page('why-choose-us', kind='why', name='Why Choose Us', kw='why choose By2Pixels
   faqs=[('Will I have one point of contact?', 'Yes. You get a dedicated project manager who knows your account.'),
         ('How often will I get reports?', 'You get plain-language monthly reports, with updates in between while work is in progress.'),
         ('Can you handle web, marketing and automation together?', 'Yes. One team plans and runs all four, so your website, campaigns and automation work together.')])
+page('pricing', kind='pricing', name='Pricing', kw='website, SEO and AI automation prices in Bangalore', title='Website, SEO & AI Automation Prices in Bangalore | By2Pixels',
+  desc='By2Pixels starting prices: websites from ₹9,999, SEO from ₹6,999/month, AEO & GEO from ₹6,999/month, AI automation from ₹7,999, apps from ₹19,999, CRM from ₹9,999.',
+  h1=['Clear', 'starting prices'], tag='What websites, SEO, AEO and GEO, AI automation, apps and CRM cost at By2Pixels in Bengaluru.',
+  faqs=[('How much does a website cost in Bangalore?', 'At By2Pixels, business websites start from ₹9,999. The final price depends on the number of pages, the features and whether you need an online store or a web app.'),
+        ('How much does SEO cost per month in Bangalore?', 'SEO starts from ₹6,999 per month. The final price depends on the size of your site, how competitive your searches are and how much content is needed.'),
+        ('What are AEO and GEO, and what do they cost?', 'AEO (answer engine optimisation) and GEO (generative engine optimisation) help your business get named in answers from ChatGPT, Gemini, Perplexity and Google AI Overviews. At By2Pixels it starts from ₹6,999 per month.'),
+        ('How much does AI automation cost?', 'AI automation for WhatsApp, Instagram, your website or phone starts from ₹7,999. The final price depends on the channels, the number of flows and the tools it connects to.'),
+        ('How much does mobile app development cost?', 'Mobile app development starts from ₹19,999. The final price depends on the features, the number of user types and the integrations.'),
+        ('How much does a CRM cost?', 'A CRM set up for your business starts from ₹9,999. The final price depends on your sales process, the number of users and the tools it connects to.'),
+        ('Are these the final prices?', 'These are starting prices. You get a written quote, including any taxes, before any work starts.'),
+        ('Can I combine services?', 'Yes. Many businesses start with a website and add SEO, AEO and GEO or automation later. Ask for a combined quote on the free call.')])
 page('privacy-policy', kind='legal', name='Privacy Policy', title='Privacy Policy | By2Pixels', desc='How By2Pixels collects, uses and protects the information you share through www.by2pixels.com.', h1=['Privacy', 'policy'])
 page('terms', kind='legal', name='Terms of Service', title='Terms of Service | By2Pixels', desc='The terms that apply when you use www.by2pixels.com and By2Pixels services.', h1=['Terms of', 'service'])
