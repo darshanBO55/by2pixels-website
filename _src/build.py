@@ -241,7 +241,7 @@ ORG = {'@type': 'Organization', '@id': U + '#org', 'name': 'By2Pixels', 'alterna
        'email': 'contact@by2pixels.com', 'telephone': '+91-9731356699',
        'areaServed': ['India', 'United Kingdom', 'United States', 'Australia'],
        'knowsAbout': ['Website development', 'E-commerce website development', 'Search engine optimisation (SEO)', 'Google Ads', 'Meta ads', 'Social media marketing', 'LinkedIn B2B marketing', 'Influencer marketing', 'UGC video', 'WhatsApp automation', 'Instagram DM automation', 'AI chatbots', 'Lead qualification', 'Appointment booking automation'],
-       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/company/by2pixels/', 'https://www.linkedin.com/in/dharshanweb/']}
+       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/company/by2pixels/']}
 
 def head(slug, d, crumbs, extra_graph):
     url = U + slug + '.html'
