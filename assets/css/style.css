@@ -631,7 +631,7 @@ html,body{overflow-x:clip}
 .btn--call:hover{color:#fff;background:var(--green)}
 .btn--call:hover .i{transform:none}
 .hdr .menu + .btn--call{margin-left:0}
-@media (max-width:860px){.hdr .btn--call{display:inline-flex;margin-right:0}.burger{margin-left:8px!important}}
+@media (max-width:860px){.hdr .btn--call,.hdr .menu + .btn--call{display:inline-flex;margin-left:auto;margin-right:0;width:44px;height:44px}.hdr .wrap{gap:10px}.burger{margin-left:0!important}}
 .trustline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line-2);color:var(--slate-2);font-size:14px}
 .trustline__n b{font:700 20px/1 var(--display);color:var(--ink);margin-right:4px}
 .trustline__c{font-size:10px;color:var(--grey);letter-spacing:.04em}

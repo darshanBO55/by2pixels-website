@@ -357,7 +357,7 @@ C['influencer-marketing'] = dict(
      'We shortlist creators by audience, engagement and content style, check that their followers are genuine, agree fees and usage rights in writing, brief the content and track what each post brings in.'),
   cards=[('Creator and celebrity sourcing', 'Shortlists of creators by niche, city, language and budget, from nano creators to celebrities.'),
          ('Campaign management', 'Briefs, timelines, approvals and posting schedules handled from start to finish.'),
-         ('UGC video production', 'Short videos shot by creators, licensed for your ads, website and social pages.'),
+         ('Reels and video production', 'Reels, shorts and video ads planned, shot and edited for your brand every month.'),
          ('Ambassador programmes', 'Long-term partnerships with creators who post about your brand over months.'),
          ('Contracts and negotiation', 'Fees, deliverables and usage rights agreed in writing before any content is made.'),
          ('Performance tracking', 'Reach, engagement, clicks and sales tracked per creator and per post.')],
@@ -375,33 +375,12 @@ C['influencer-marketing'] = dict(
         ('Do you work with micro influencers?', 'Yes. We work across nano, micro, macro and celebrity tiers, and many brands get the best trust and engagement from micro creators.'),
         ('How much does influencer marketing cost in India?', 'Creator fees depend on their reach, niche and what they deliver. We share the creator shortlist with fees and our management fee before you commit.'),
         ('Who handles contracts and payments to creators?', 'We negotiate rates, deliverables and usage rights and put them in writing before any content is made.'),
-        ('How do you track influencer campaign results?', 'We track reach, engagement and conversions per creator and per post, using tracking links and codes, and report after every campaign.')])
-
-C['creator-celebrity-sourcing'] = dict(
-  kw='influencer and celebrity sourcing in India',
-  h1=['Creator and celebrity', 'sourcing'],
-  tag='Creators whose followers are your customers.',
-  sub='We find Instagram and YouTube creators and celebrities who match your brand, audience and budget, and check their audience before you pay anyone.',
-  h2='Choose creators by fit before follower count',
-  p=('A big following does not help if those followers are in the wrong city, the wrong age group or not real. '
-     'We start from your brief, search across niches, cities and languages, and check each creator\'s audience, engagement and past brand work. '
-     'You get a shortlist with the reasons each creator fits and their expected fees, so you can choose with confidence.'),
-  cards=[('Creators in every niche', 'Fashion, beauty, food, fitness, tech, travel, parenting, finance and more.'),
-         ('Audience fit', 'Each creator checked against your target audience, city and language.'),
-         ('Celebrities and macro creators', 'Well-known names for launches and campaigns that need wide reach.'),
-         ('Nano and micro creators', 'Smaller creators with close, engaged followings, good for local and niche brands.'),
-         ('Fake follower checks', 'Engagement patterns and audience quality reviewed before any deal is made.'),
-         ('Category exclusivity', 'Exclusivity negotiated where you need it, so competitors are kept off the same feed.')],
-  steps=[('Brief', 'We agree your goals, budget and the audience you want to reach.'),
-         ('Shortlist', 'A list of creators matched to your audience and category.'),
-         ('Vetting', 'Audience quality and engagement checked before we contact anyone.'),
-         ('Outreach and fees', 'We contact creators and negotiate rates and deliverables for you.'),
-         ('Handover to the campaign', 'Confirmed creators passed on to campaign management.')],
-  faqs=[('How do you check that an influencer is genuine?', 'We review audience quality, engagement patterns, past brand work and content style before we shortlist anyone.'),
-        ('Can you get celebrities for brand campaigns?', 'Yes. We approach celebrity and well-known talent for endorsement campaigns that need wider reach and credibility.'),
-        ('Do you find regional creators?', 'Yes. We shortlist creators by city, language and niche when your customers are local, including Kannada, Tamil, Telugu and Hindi creators.'),
-        ('How many creators will be on the shortlist?', 'It depends on your budget and goals. We usually share more options than you need so you can choose.'),
-        ('Which platforms do you source creators from?', 'Mainly Instagram and YouTube, plus LinkedIn for B2B brands.')])
+        ('How do you track influencer campaign results?', 'We track reach, engagement and conversions per creator and per post, using tracking links and codes, and report after every campaign.'),
+        ('How do you check that an influencer is genuine?', 'We review audience quality, engagement patterns, comment quality, past brand work and content style before we shortlist anyone, so you do not pay for fake followers.'),
+        ('Can you get celebrities for brand campaigns?', 'Yes. We approach celebrities and well-known creators for endorsement campaigns that need wider reach and credibility, and share their fees before you commit.'),
+        ('Do you find regional creators in Kannada, Tamil, Telugu or Hindi?', 'Yes. We shortlist creators by city, language and niche when your customers are local.'),
+        ('What are content usage rights and whitelisting?', 'Usage rights decide where and for how long you can reuse a creator\'s content, for example in ads or on your website. Whitelisting means running ads from the creator\'s own account. Both are agreed in writing before any content is made.'),
+        ('Do you run long-term brand ambassador programmes?', 'Yes. Ambassadors post about your brand regularly over several months, with a content plan, fixed terms and a review every quarter to decide which partnerships to renew.')])
 
 C['influencer-campaign-management'] = dict(
   kw='influencer campaign management agency',
@@ -429,107 +408,6 @@ C['influencer-campaign-management'] = dict(
         ('Can you manage creators I have already found?', 'Yes. We can run the campaign with your own creators or add new ones from our sourcing service.'),
         ('Do posts follow advertising disclosure rules?', 'Yes. Creators are briefed to label paid posts clearly, as ASCI guidelines in India require.')])
 
-C['ugc-video-production'] = dict(
-  kw='UGC video production agency in India',
-  h1=['UGC video', 'production'],
-  tag='Videos that look like a real customer made them.',
-  sub='Short videos shot by creators in a natural, everyday style for reels, shorts and ads, with usage rights agreed so you can run them as paid ads.',
-  h2='UGC works because it feels like a recommendation',
-  p=('People scroll past content that looks like an ad, and stop for someone who looks like them talking about a product they use. '
-     'That is what user-generated content gives you. We plan the hooks and angles around what your buyers ask, match the right creators to your product, and deliver several edits of each video so you can test which one works best in your ads.'),
-  cards=[('UGC videos', 'Videos shot by creators in a natural style that fits into social feeds.'),
-         ('Reels and short ads', 'Vertical video with a strong first few seconds, made for reels, shorts and stories.'),
-         ('Usage rights', 'Rights for ads, your website and social pages agreed before filming.'),
-         ('Product seeding', 'Products sent to the right creators to try and talk about.'),
-         ('Versions for testing', 'Several hooks and cuts from each shoot, ready to test in your ad account.'),
-         ('Organised delivery', 'All final videos labelled and delivered in one shared folder.')],
-  steps=[('Creative brief', 'Hooks, angles and formats planned around your goals.'),
-         ('Creator matching', 'Creators chosen to suit your product and message.'),
-         ('Filming', 'Creators shoot in a natural, everyday style.'),
-         ('Editing and versions', 'Several cuts and hooks edited for testing.'),
-         ('Rights and delivery', 'Usage rights confirmed and videos delivered ready to use.')],
-  faqs=[('What is UGC content?', 'User-generated content is video made in the style of a real customer: unpolished, honest and native to social feeds, which often makes it perform better in ads.'),
-        ('Can I use UGC videos in my ads?', 'Yes. Usage rights for ads are agreed with the creator before filming.'),
-        ('Which formats do you make?', 'Vertical videos for Instagram reels, YouTube shorts and ads, plus cut-downs and different hooks for testing.'),
-        ('How many videos do I get?', 'It depends on the package. We agree the number of creators, videos and edits with you before we start.'),
-        ('Do creators need to post the videos on their own accounts?', 'No. UGC can be made only for your use, or the creator can also post it if that is part of the agreement.')])
-
-C['talent-ambassador-programs'] = dict(
-  kw='brand ambassador programs',
-  h1=['Brand ambassador', 'programmes'],
-  tag='The same creators, talking about you month after month.',
-  sub='Long-term partnerships with creators who post about your brand regularly, with planned content, fixed terms and one contact managing the relationship.',
-  h2='Why long-term partners work better than one-off posts',
-  p=('A single sponsored post is easy to spot as an ad and easy to forget. When a creator talks about your brand again and again over months, their followers see it as a real recommendation. '
-     'We set up ambassador programmes with a fixed monthly or quarterly arrangement, a content plan for the whole period and regular reviews, so you can see which partnerships to renew.'),
-  cards=[('Programme design', 'Monthly or quarterly arrangements planned around your budget and goals.'),
-         ('Long-term contracts', 'Agreements for several months with clear deliverables and terms.'),
-         ('Relationship management', 'One contact looking after each creator for the whole programme.'),
-         ('Content plan', 'Posts planned across the length of the partnership.'),
-         ('Tracking over time', 'Reach, engagement and sales tracked across the whole programme.'),
-         ('Renewal advice', 'Clear advice on which partnerships to renew, grow or end.')],
-  steps=[('Programme plan', 'We agree the structure, length and posting plan.'),
-         ('Choose ambassadors', 'Creators chosen for long-term fit with your brand.'),
-         ('Contracts', 'Agreements with clear deliverables, terms and payments.'),
-         ('Ongoing content', 'Content planned and posted on a steady schedule.'),
-         ('Quarterly review', 'Results reviewed and renewal decisions made together.')],
-  faqs=[('Why choose a long-term ambassador over one-off posts?', 'Repeated mentions from the same trusted creator build familiarity and trust, which a single post rarely does.'),
-        ('How long does an ambassador programme run?', 'It is agreed with you and the creator, usually across several months of planned content.'),
-        ('Can ambassadors attend events or launches?', 'Yes. Appearances and launches can be included in the agreement.'),
-        ('Can my customers become brand ambassadors?', 'Yes. Programmes can include customers and fans as well as professional creators.'),
-        ('How are ambassadors paid?', 'Usually a fixed monthly fee, sometimes with commission on sales. We agree the structure in the contract.')])
-
-C['influencer-contracts-negotiation'] = dict(
-  kw='influencer contracts and negotiation',
-  h1=['Influencer contracts', 'and negotiation'],
-  tag='Fees, deadlines and usage rights agreed before any content is made.',
-  sub='We benchmark creator fees, negotiate the deal and put deliverables, usage rights and exclusivity in a clear written agreement.',
-  h2='The contract decides what you can do with the content',
-  p=('Most influencer disputes come from two things: fees that were never clearly agreed, and usage rights that were never written down. '
-     'Then the brand wants to run a post as an ad and finds it is not allowed. We compare fees against similar creators, negotiate on your behalf and write it all down: what will be posted, when, where you can reuse it and for how long.'),
-  cards=[('Fee benchmarking', 'Fees compared with similar creators and past campaigns before you agree.'),
-         ('Contract drafting', 'Clear agreements covering deliverables, deadlines and exclusivity.'),
-         ('Usage rights', 'Rights to run content as ads or on your website agreed up front.'),
-         ('Exclusivity', 'Category exclusivity agreed where it matters for your brand.'),
-         ('Payment terms', 'Payments linked to deliverables, which protects both sides.'),
-         ('Help with disagreements', 'We handle any issues with creators, so you do not have to.')],
-  steps=[('Benchmark the fee', 'We check the asking fee against similar creators.'),
-         ('Draft the contract', 'Deliverables, deadlines, rights and payments written down.'),
-         ('Negotiate rights', 'Ad usage and whitelisting agreed before filming.'),
-         ('Sign-off', 'Terms confirmed by you and the creator.'),
-         ('Track delivery', 'Posts and terms checked through to the end of the deal.')],
-  faqs=[('What should an influencer contract include?', 'Deliverables, deadlines, fees, approval steps, usage rights, exclusivity and what happens if a post is late or removed.'),
-        ('What are content usage rights?', 'They decide where and for how long you can reuse a creator\'s content, for example in ads or on your website.'),
-        ('Do you negotiate influencer fees?', 'Yes. We benchmark rates and negotiate fair fees and deliverables before anything is signed.'),
-        ('What is whitelisting?', 'Running ads from the creator\'s own account, with their permission. It has to be agreed in the contract.'),
-        ('Is the contract legally reviewed?', 'We use clear standard terms. For large or unusual deals we recommend your lawyer reviews the final agreement.')])
-
-C['influencer-performance-tracking'] = dict(
-  kw='influencer marketing performance tracking',
-  h1=['Influencer performance', 'tracking'],
-  tag='See which creator brought in sales.',
-  sub='Reach, engagement, clicks and sales tracked for every creator and every post, with a clear report after each campaign.',
-  h2='Influencer reports that go beyond likes',
-  p=('Likes and follower counts do not tell you whether a campaign paid off. Sales and sign-ups do. '
-     'Before a campaign starts we give each creator their own tracking link or discount code. While it runs we collect reach and engagement from the platforms, and afterwards we connect clicks and sales back to each creator and post. '
-     'You get a report that shows who to work with again.'),
-  cards=[('Results per creator', 'Reach, engagement and clicks tracked separately for each creator.'),
-         ('Tracking links and codes', 'UTM links and discount codes set up so sales are credited correctly.'),
-         ('Sales attribution', 'Sales and sign-ups linked back to the creator and post that drove them.'),
-         ('Engagement quality', 'Real engagement separated from bots and bought likes.'),
-         ('Benchmarks', 'Results compared with your past campaigns and similar brands.'),
-         ('Campaign reports', 'A clear report you can share after every campaign.')],
-  steps=[('Set up tracking', 'Links and codes created before launch.'),
-         ('Monitor', 'Results followed as content goes live.'),
-         ('Collect data', 'Reach, engagement and sales collected for each creator.'),
-         ('Analyse', 'Results compared with your goals and past campaigns.'),
-         ('Report', 'A report on what worked, what did not and what to do next.')],
-  faqs=[('How do you measure influencer ROI?', 'With unique links, discount codes and platform insights, we connect each creator\'s posts to clicks, sign-ups and sales.'),
-        ('What does the campaign report include?', 'Reach, engagement, clicks and conversions per creator and per post, plus what to keep and change next time.'),
-        ('Can you track campaigns run by my own team?', 'Yes. We can set up the tracking and reporting even if you manage the creators yourself.'),
-        ('Can you spot fake engagement?', 'Yes. We look at engagement patterns, comment quality and audience data to flag bots and bought likes.'),
-        ('How soon do I get the report?', 'Shortly after the campaign ends, once the platform data has settled.')])
-
 # ---------------- AI automation ----------------
 C['ai-automation'] = dict(
   kw='AI automation agency in Bangalore',
@@ -546,7 +424,8 @@ C['ai-automation'] = dict(
          ('Appointment reminders', 'WhatsApp, SMS and email reminders that cut no-shows.'),
          ('Review generation', 'A review request sent to every customer after a visit or purchase.'),
          ('WhatsApp automation', 'Instant replies, catalogues, bookings and broadcasts on WhatsApp Business.'),
-         ('Instagram automation', 'Automatic replies to comments and DMs that send prices, links and booking slots.')],
+         ('Instagram automation', 'Automatic replies to comments and DMs that send prices, links and booking slots.'),
+         ('AI ad creatives', 'Ad images, product photos and short video ads made with AI and finished by our designers.')],
   steps=[('Map the work', 'We look at your calls, DMs, bookings and follow-ups to find what to automate first.'),
          ('Design the flows', 'Scripts, prompts and decisions written around how you sell and serve customers.'),
          ('Connect your tools', 'Calendar, CRM, WhatsApp Business, Instagram and phone lines connected.'),
@@ -600,7 +479,7 @@ C['whatsapp-automation'] = dict(
          ('Booking in WhatsApp', 'Customers check slots and book without leaving the chat.'),
          ('Broadcasts', 'Offers, updates and reminders sent to customers who have opted in.'),
          ('API setup and verification', 'WhatsApp Business API onboarding and business verification handled for you.'),
-         ('Message reports', 'Response times, conversations and bookings tracked across every flow.')],
+         ('Lead qualification', 'The bot asks about need, budget, location and timing, scores each lead and sends hot leads to the right salesperson with the answers attached.')],
   steps=[('API setup', 'We apply for the WhatsApp Business API, move your number and verify your business.'),
          ('Reply flows', 'Automatic replies written for your most common questions.'),
          ('Catalogue and booking', 'Products and booking set up inside WhatsApp.'),
@@ -610,7 +489,9 @@ C['whatsapp-automation'] = dict(
         ('Can I keep my existing WhatsApp number?', 'Usually yes. Depending on the setup, your number can move fully to the API or keep working in the WhatsApp Business app alongside it. We explain the options before we start.'),
         ('Can WhatsApp send automatic replies and reminders?', 'Yes. The bot replies instantly, shares catalogues, books appointments and sends reminders and updates.'),
         ('Can I send broadcast messages?', 'Yes, to customers who have opted in, following WhatsApp\'s messaging rules.'),
-        ('Does WhatsApp charge for business messages?', 'Yes. Meta charges for some message types, such as marketing and utility templates, while replies within 24 hours of a customer message are free. We explain the current rates when we set up your account.')])
+        ('Does WhatsApp charge for business messages?', 'Yes. Meta charges for some message types, such as marketing and utility templates, while replies within 24 hours of a customer message are free. We explain the current rates when we set up your account.'),
+        ('Can the WhatsApp bot qualify leads?', 'Yes. It asks the questions your sales team would ask, such as need, budget, location and timing, and scores each lead using your own rules. Hot leads go straight to a salesperson, and the rest get helpful follow-ups until they are ready.'),
+        ('Can WhatsApp leads go into my CRM?', 'Yes. Each lead and its answers can be saved in Zoho, HubSpot, LeadSquared, Google Sheets or most other CRMs, with no double entry.')])
 
 C['instagram-automation'] = dict(
   kw='Instagram DM automation',
@@ -637,32 +518,6 @@ C['instagram-automation'] = dict(
         ('Do I need a business or creator account?', 'Yes. Automation works on Instagram professional accounts linked to a Facebook page.'),
         ('Can the leads go into my CRM?', 'Yes. Names and contact details collected in the DM can be sent to your CRM or a spreadsheet.'),
         ('Can I still reply to DMs myself?', 'Yes. Your team can take over any conversation, and the bot steps back.')])
-
-C['lead-qualification'] = dict(
-  kw='automated lead qualification',
-  h1=['Automated lead', 'qualification'],
-  tag='Your sales team calls the leads most likely to buy.',
-  sub='Every enquiry from your forms, calls, WhatsApp or DMs is asked the right questions, scored and sent to the right person, with the answers attached.',
-  h2='Know which leads to call first',
-  p=('When every enquiry lands in the same inbox, your team spends hours calling people who were only browsing, while serious buyers wait. '
-     'We set up questions that run the moment a lead comes in, asking about need, budget, location and timing. Each lead gets a score from your own rules. '
-     'Hot leads go straight to a salesperson with all the answers attached, and the rest get helpful follow-ups until they are ready.'),
-  cards=[('Instant scoring', 'Every new lead scored against your rules as soon as it arrives.'),
-         ('Qualifying questions', 'Chat and voice flows ask about budget, timing and need before a salesperson steps in.'),
-         ('Routing', 'Hot leads sent to the right salesperson, the rest to automated follow-ups.'),
-         ('CRM sync', 'Each lead and its answers saved in your CRM, with no double entry.'),
-         ('Follow-up reminders', 'Salespeople reminded about good leads that have not been called yet.'),
-         ('Lead reports', 'Lead numbers, quality and results by source, every month.')],
-  steps=[('Agree what a good lead is', 'We work with your sales team to define hot, warm and cold leads.'),
-         ('Build the questions', 'Short questions in chat, voice and forms that sort leads quickly.'),
-         ('Connect your CRM', 'Scores and answers saved where your team already works.'),
-         ('Set routing rules', 'Hot leads go to the right person, the rest get follow-ups.'),
-         ('Review and refine', 'Monthly checks of scores against the deals you closed.')],
-  faqs=[('What is lead qualification?', 'Finding out whether an enquiry is a good fit, for example budget, location, need and timing, before your team spends time on a call.'),
-        ('Where does qualification happen?', 'In the chat on your website, WhatsApp or Instagram, or right after a form is submitted.'),
-        ('Can I set my own scoring rules?', 'Yes. Scoring is based on the questions and answers that matter to your sales team, and we adjust it as you learn more.'),
-        ('What happens to leads that are not ready?', 'They can be sent helpful information and follow-ups automatically until they are ready to talk.'),
-        ('Which CRMs does it work with?', 'Zoho, HubSpot, Salesforce, LeadSquared, Google Sheets and most other tools that accept data from other apps.')])
 
 C['automated-booking-systems'] = dict(
   kw='online appointment booking system',
@@ -877,3 +732,81 @@ C['crm-development'] = dict(
         ('Can the CRM capture WhatsApp and ad leads automatically?', 'Yes. Website forms, Meta and Google lead ads and WhatsApp enquiries can flow straight into the CRM.'),
         ('Can my team use it on their phones?', 'Yes. The CRM works in the browser on phones, and ready-made CRMs also have mobile apps.'),
         ('Who owns the data?', 'You do. Your lead and customer data stays yours, and you can export it at any time.')])
+
+# ---------------- new pages (Dec 19 2026) ----------------
+C['reels-video-production'] = dict(
+  tag='Reels and short videos for your brand, every month.',
+  sub='Instagram reels, YouTube shorts and video ads planned around what your customers ask, then shot, edited and delivered ready to post or run as ads.',
+  h2='Short video is where your customers spend their time',
+  p=('Most people now find new brands through reels and shorts, and a page that posts no video gets little reach. '
+     'Making good videos every week is hard for a busy team, so we take on the whole job. We plan the topics and hooks with you, shoot at your location or with creators, edit each video for the platform and deliver a set every month. '
+     'You can post them on your own pages or run them as ads.'),
+  cards=[('Monthly reels', 'A set number of reels planned, shot and edited for you each month.'),
+         ('Hooks and scripts', 'Opening lines and scripts written around the questions your customers ask.'),
+         ('Shoots at your place', 'Filming at your shop, clinic, office or site, or with creators.'),
+         ('Creator videos', 'Natural, everyday videos made by creators, with usage rights agreed for ads.'),
+         ('Editing for each platform', 'Captions, music and cuts made to suit Instagram, YouTube Shorts and ads.'),
+         ('Versions for ads', 'Different hooks and cuts of each video, ready to test in your ad account.')],
+  steps=[('Plan the month', 'Topics, hooks and formats agreed with you.'),
+         ('Script', 'Short scripts and shot lists for each video.'),
+         ('Shoot', 'Filming at your location or by creators.'),
+         ('Edit', 'Videos edited with captions, music and cuts for each platform.'),
+         ('Deliver and review', 'Videos delivered in one folder, and next month planned from what worked.')],
+  faqs=[('Do you make Instagram reels for businesses in Bangalore?', 'Yes. We plan, shoot and edit reels for businesses across Bangalore, at your location or with creators, and deliver them ready to post.'),
+        ('How many reels do I get each month?', 'It depends on the package. We agree the number of videos, shoots and edits with you before we start.'),
+        ('Do you come to my location to shoot?', 'Yes. We can shoot at your shop, clinic, office, restaurant or site in Bangalore.'),
+        ('Can I use the videos in my ads?', 'Yes. Videos we shoot for you are yours to use. For videos made with creators, ad usage rights are agreed before filming.'),
+        ('What is UGC video?', 'User-generated content (UGC) is a video made in the style of a real customer: natural and honest, and native to social feeds. We make UGC videos as part of this service.'),
+        ('Do you post the videos for me?', 'We can. Posting and scheduling can be added, or we can work with your social media team.'),
+        ('How much does reels and video production cost?', 'Video production is priced per project or per month, because it depends on the number of videos, shoots and creators. Contact us for a quote.')])
+
+C['shopify-store-development'] = dict(
+  tag='A Shopify store that is easy to run and quick to buy from.',
+  sub='Shopify store setup and custom theme design in Bangalore, with Indian payment gateways, shipping, COD, WhatsApp and the apps your store needs, so you can manage products and orders yourself.',
+  h2='Sell online without a technical team',
+  p=('Shopify is the easiest way for most brands to sell online, because you can add products, run offers and manage orders yourself without a developer. '
+     'We set up your store, design a theme that matches your brand, connect Indian payment gateways, shipping partners and cash on delivery, and add the apps you need for reviews, WhatsApp and marketing. '
+     'We can also move an existing store from WooCommerce or another platform to Shopify.'),
+  cards=[('Store setup', 'Shopify account, products, collections, pages and settings set up for you.'),
+         ('Custom theme design', 'A store design that matches your brand and works well on phones.'),
+         ('Payments and COD', 'Razorpay, PayU, Cashfree or other Indian gateways, plus cash on delivery.'),
+         ('Shipping and delivery', 'Shiprocket, Delhivery or your own courier connected, with delivery rules and charges.'),
+         ('Apps and integrations', 'Reviews, WhatsApp, abandoned cart messages, GST invoices and marketing apps.'),
+         ('Store migration', 'Products, customers and orders moved from WooCommerce or another platform.')],
+  steps=[('Plan the store', 'Products, collections, payments and shipping planned with you.'),
+         ('Design', 'Home, collection and product pages designed for your brand.'),
+         ('Build and connect', 'Store built, and payments, shipping and apps connected.'),
+         ('Test orders', 'Test orders placed on phone and desktop before launch.'),
+         ('Launch and training', 'Store goes live, and we show your team how to run it.')],
+  faqs=[('Are you a Shopify developer in Bangalore?', 'Yes. We build and customise Shopify stores for brands in Bangalore and across India.'),
+        ('Should I choose Shopify or a custom e-commerce website?', 'Shopify suits most brands that want to manage products and orders themselves and launch quickly. A custom website suits stores with unusual features. We suggest the right option on the free call.'),
+        ('Can you connect Indian payment gateways and COD?', 'Yes. We connect Razorpay, PayU, Cashfree or other gateways your business uses, and set up cash on delivery.'),
+        ('Can you move my WooCommerce store to Shopify?', 'Yes. We move products, customers and order history, and set up redirects so your Google rankings are kept.'),
+        ('Will I be able to manage the store myself?', 'Yes. Shopify is easy to use, and we show your team how to add products, run offers and handle orders.'),
+        ('Do I pay Shopify separately?', 'Yes. Shopify charges its own monthly plan and some apps charge their own fees. We help you choose a plan that suits your store.'),
+        ('How much does a Shopify store cost?', 'Shopify stores are priced per project, because the cost depends on the number of products, the design and the apps and integrations you need. Contact us for a quote.')])
+
+C['ai-ad-creatives'] = dict(
+  tag='More ad creatives, made faster, without a photo shoot every time.',
+  sub='AI-made ad images, product photos, banners and short video ads for Meta and Google, finished and checked by our designers and delivered in every size your ads need.',
+  h2='Fresh creatives keep your ads working',
+  p=('Ads lose their effect when people see the same image too many times, but booking a photo shoot for every new creative is slow and costly. '
+     'We use AI tools to make product photos, lifestyle scenes, banners and short video ads from your existing product photos and brand style. '
+     'Our designers then fix the details, add your logo, offer and text, and make sure your product looks exactly like the real thing. You get several versions to test, in every size your ads need.'),
+  cards=[('AI product photos', 'Your product placed in clean studio or lifestyle scenes, made from photos you already have.'),
+         ('Ad images and banners', 'Static ads for Meta, Google and your website, in every size you need.'),
+         ('Short video ads', 'Short AI-assisted video ads and motion graphics for reels and stories.'),
+         ('Versions for testing', 'Several looks, hooks and offers of each creative, ready to test.'),
+         ('Checked by designers', 'Every creative checked and finished by a designer, so your product and brand stay accurate.'),
+         ('Brand style kept', 'Your colours, fonts, logo and tone used in every creative.')],
+  steps=[('Brief', 'Products, offers, audience and brand style agreed with you.'),
+         ('Generate', 'AI drafts of images and videos made from your photos and brief.'),
+         ('Design and check', 'Designers finish each creative and check the product details.'),
+         ('Resize', 'Creatives delivered in every size for Meta, Google and your website.'),
+         ('Test and refresh', 'New creatives made from what performs best in your ads.')],
+  faqs=[('What are AI ad creatives?', 'Ad images, product photos and short video ads made with the help of AI tools, then finished by designers. They let you test more ideas without a photo shoot each time.'),
+        ('Will my product look real in AI photos?', 'Yes. We work from your real product photos, and a designer checks every image so the product matches what customers receive.'),
+        ('Can I use AI creatives in Meta and Google ads?', 'Yes. We make them in the sizes and formats Meta and Google ads need, and follow their ad policies.'),
+        ('Do I still need a photo shoot?', 'For some brands, an occasional shoot is still useful for hero images. AI creatives help you make many more variations between shoots.'),
+        ('Can you make AI video ads?', 'Yes. We make short AI-assisted video ads and motion graphics for reels, stories and shorts.'),
+        ('How much do AI ad creatives cost?', 'AI ad creatives are priced per project or per month, depending on how many creatives and versions you need. Contact us for a quote.')])

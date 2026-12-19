@@ -3,10 +3,10 @@
 # kw: the search phrase the page targets. h1: keyword heading. tag: the short punchy line.
 
 HUBS = {
-  'website-development': ['custom-web-development', 'ecommerce-website-development', 'landing-page-design', 'ux-ui-design', 'web-mobile-app-development', 'crm-development', 'website-hosting-maintenance'],
+  'website-development': ['custom-web-development', 'ecommerce-website-development', 'shopify-store-development', 'landing-page-design', 'ux-ui-design', 'web-mobile-app-development', 'crm-development', 'website-hosting-maintenance'],
   'digital-marketing': ['seo-services', 'aeo-geo-services', 'local-seo-google-business-profile', 'google-meta-ads', 'social-media-marketing', 'linkedin-b2b-marketing', 'email-crm-marketing', 'analytics-reporting'],
-  'influencer-marketing': ['creator-celebrity-sourcing', 'influencer-campaign-management', 'ugc-video-production', 'talent-ambassador-programs', 'influencer-contracts-negotiation', 'influencer-performance-tracking'],
-  'ai-automation': ['ai-chatbots-voice-bots', 'ai-voice-agents', 'whatsapp-automation', 'instagram-automation', 'lead-qualification', 'automated-booking-systems', 'appointment-reminders', 'review-generation'],
+  'influencer-marketing': ['influencer-campaign-management', 'reels-video-production'],
+  'ai-automation': ['ai-chatbots-voice-bots', 'ai-voice-agents', 'whatsapp-automation', 'instagram-automation', 'automated-booking-systems', 'appointment-reminders', 'review-generation', 'ai-ad-creatives'],
 }
 HUB_NAMES = {'website-development': 'Website Development', 'digital-marketing': 'Digital Marketing', 'influencer-marketing': 'Influencer Marketing', 'ai-automation': 'AI Automation'}
 HUB_ICON = {'website-development': 'monitor', 'digital-marketing': 'trending-up', 'influencer-marketing': 'megaphone', 'ai-automation': 'bot'}
@@ -35,7 +35,7 @@ page('digital-marketing', name='Digital Marketing', kw='digital marketing agency
         ('Can you run ads and SEO together?', 'Yes. Ads bring enquiries quickly while SEO builds traffic that keeps coming, and we plan both around the same goals.')])
 page('influencer-marketing', name='Influencer Marketing', kw='influencer marketing agency in Bengaluru',
   title='Influencer Marketing Agency in Bangalore | By2Pixels',
-  desc='Influencer marketing agency in Bangalore (Bengaluru): creator and celebrity sourcing, campaign management, UGC video, contracts and performance tracking.',
+  desc='Influencer marketing agency in Bangalore (Bengaluru): creator and celebrity sourcing, campaign management, reels and video production, contracts and performance tracking.',
   h1=['Influencer marketing', 'agency in Bengaluru'], tag='Influence that feels real, not rented.',
   faqs=[('Where is your influencer marketing agency based?', 'In Bangalore (Bengaluru), Karnataka. We work with businesses across Bangalore and with clients in India, the UK, the USA and Australia.'),
         ('How do you choose influencers for my brand?', 'We shortlist creators by audience fit, engagement and content style, not follower count alone, then match them to your budget and goals.'),
@@ -238,6 +238,16 @@ page('ai-voice-agents', name='AI Voice Agents', kw='AI voice agent in Bangalore'
 page('crm-development', name='CRM Development', kw='CRM development company in Bangalore', title='CRM Development Company in Bangalore | Custom CRM | By2Pixels',
   desc='CRM development in Bangalore (Bengaluru): leads from your website, ads, WhatsApp and calls in one place, with a pipeline, reminders and reports. From ₹9,999 plus taxes.',
   h1=['CRM development', 'in Bangalore'], faqs=[])
+
+page('reels-video-production', name='Reels & Video Production', kw='reels video production in Bangalore', title='Reels & Video Production in Bangalore | By2Pixels',
+  desc='Reels and short video production in Bangalore (Bengaluru): Instagram reels, YouTube shorts and video ads, planned, shot and edited every month for your brand.',
+  h1=['Reels and video production', 'in Bangalore'], faqs=[])
+page('shopify-store-development', name='Shopify Store Development', kw='Shopify developer in Bangalore', title='Shopify Store Development in Bangalore | Shopify Developer | By2Pixels',
+  desc='Shopify store development in Bangalore (Bengaluru): Shopify setup, theme design, Indian payment gateways, shipping, apps and store migration for D2C brands.',
+  h1=['Shopify store development', 'in Bangalore'], faqs=[])
+page('ai-ad-creatives', name='AI Ad Creatives', kw='AI ad creatives in Bangalore', title='AI Ad Creatives & AI Product Photos in Bangalore | By2Pixels',
+  desc='AI ad creatives and AI product photos in Bangalore (Bengaluru): ad images, banners and short video ads made with AI and checked by designers, for Meta and Google ads.',
+  h1=['AI ad creatives', 'in Bangalore'], faqs=[])
 
 # ---------- company & legal ----------
 page('about-us', kind='about', name='About Us', kw='about By2Pixels', title='About By2Pixels | Digital Marketing Agency in Bangalore',

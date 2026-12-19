@@ -152,6 +152,7 @@ CHATS = {
 }
 CHATS['ai-chatbots-voice-bots'] = ('Website assistant', [('me', 'Do you offer weekend appointments?'), ('bot', 'Yes, we are open Saturday and Sunday from 10 am. Shall I book one for you?'), ('me', 'Sunday morning'), ('bot', 'Sunday 10:30 am is free. Booked, and the details are on WhatsApp.')])
 CHATS['ai-automation'] = CHATS['automated-booking-systems']
+CHATS['ai-ad-creatives'] = ('Creative request', [('me', 'Need new ads for our summer sale, 3 products'), ('bot', 'Got it. Send the product photos and the offer, and we will share the first versions for review.'), ('me', 'Sent. Square and story sizes please'), ('bot', 'Done. Your ads are ready in square, portrait and story sizes.')])
 CHATS['ai-voice-agents'] = ('AI call · Incoming', [('bot', 'Hello, thanks for calling. I am the clinic’s automated assistant. How can I help?'), ('me', 'I want an appointment this Saturday'), ('bot', 'Saturday 11:30 am is free. Shall I book it?'), ('me', 'Yes please'), ('bot', 'Booked. The details are on your WhatsApp now.')])
 WEBPAIRS = [('the-tribe-website', 'taneira-ecommerce'), ('relgrow-lead-generation', 'mb-quantity-surveying-digital-marketing'), ('taneira-ecommerce', 'sri-sai-gold-palace-influencer-marketing'),
             ('mb-quantity-surveying-digital-marketing', 'the-tribe-website'), ('detailing-daddy-influencer-marketing', 'relgrow-lead-generation'), ('sri-sai-gold-palace-influencer-marketing', 'taneira-ecommerce'), ('relgrow-lead-generation', 'the-tribe-website')]
@@ -246,7 +247,7 @@ ORG = {'@type': 'Organization', '@id': U + '#org', 'name': 'By2Pixels', 'alterna
        'founder': {'@type': 'Person', '@id': U + '#founder', 'name': 'Dharshan R', 'jobTitle': 'Managing Director', 'worksFor': {'@id': U + '#org'}, 'sameAs': ['https://www.linkedin.com/in/dharshanweb/']},
        'email': 'contact@by2pixels.com', 'telephone': '+91-9731356699',
        'areaServed': ['India', 'United Kingdom', 'United States', 'Australia'],
-       'knowsAbout': ['Website development', 'E-commerce website development', 'Search engine optimisation (SEO)', 'Google Ads', 'Meta ads', 'Social media marketing', 'LinkedIn B2B marketing', 'Influencer marketing', 'UGC video', 'WhatsApp automation', 'Instagram DM automation', 'AI chatbots', 'Lead qualification', 'Appointment booking automation'],
+       'knowsAbout': ['Website development', 'E-commerce website development', 'Search engine optimisation (SEO)', 'Google Ads', 'Meta ads', 'Social media marketing', 'LinkedIn B2B marketing', 'Shopify store development', 'Influencer marketing', 'Reels and video production', 'WhatsApp automation', 'Instagram DM automation', 'AI chatbots', 'AI voice agents', 'AI ad creatives', 'Appointment booking automation'],
        'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/company/by2pixels/']}
 
 def head(slug, d, crumbs, extra_graph):
@@ -294,7 +295,7 @@ def head(slug, d, crumbs, extra_graph):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261218c">
+<link rel="stylesheet" href="assets/css/style.css?v=20261219b">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body class="inner">
@@ -358,7 +359,7 @@ SLUG_ICON = {'custom-web-development': 'code', 'ecommerce-website-development': 
   'ugc-video-production': 'clapperboard', 'talent-ambassador-programs': 'heart-handshake', 'influencer-contracts-negotiation': 'file-text', 'influencer-performance-tracking': 'trending-up',
   'ai-chatbots-voice-bots': 'bot', 'whatsapp-automation': 'message-circle', 'instagram-automation': 'heart', 'lead-qualification': 'filter', 'automated-booking-systems': 'calendar-check',
   'appointment-reminders': 'bell', 'review-generation': 'star', 'aeo-geo-services': 'sparkles', 'local-seo-google-business-profile': 'map-pin',
-  'ai-voice-agents': 'headphones', 'crm-development': 'database'}
+  'ai-voice-agents': 'headphones', 'crm-development': 'database', 'reels-video-production': 'clapperboard', 'shopify-store-development': 'store', 'ai-ad-creatives': 'wand-sparkles'}
 def svc_cards(slugs):
     o = ''
     used = set()
@@ -402,9 +403,12 @@ PRICES = [  # key, name, INR, per, link, one-line description
   ('app', 'Mobile app development', 19999, '', 'web-mobile-app-development', 'Mobile and web apps, from a first version to dashboards and integrations.'),
   ('crm', 'CRM development', 9999, '', 'crm-development', 'A CRM set up around your sales process: every lead in one place, with follow-ups and reports.'),
   ('voice', 'AI voice agents', 0, '', 'ai-voice-agents', 'AI calling agents that answer calls, call back enquiries and book appointments. Priced per project.'),
-  ('ecom', 'E-commerce website', 0, '', 'ecommerce-website-development', 'Online stores with payments, product filters and fast mobile checkout. Priced per project.')]  # 0 = contact for price
+  ('ecom', 'E-commerce website', 0, '', 'ecommerce-website-development', 'Online stores with payments, product filters and fast mobile checkout. Priced per project.'),
+  ('shopify', 'Shopify store', 0, '', 'shopify-store-development', 'Shopify stores with Indian payments, COD, shipping and the apps you need. Priced per project.'),
+  ('reels', 'Reels & video production', 0, '', 'reels-video-production', 'Reels, shorts and video ads planned, shot and edited for you. Priced per project or per month.'),
+  ('adcreative', 'AI ad creatives', 0, '', 'ai-ad-creatives', 'AI-made ad images, product photos and short video ads, finished by designers. Priced per project or per month.')]  # 0 = contact for price
 PRICE_OF = {k: (n, a, per) for k, n, a, per, _, _ in PRICES}
-PAGE_PRICE = {'ai-voice-agents': 'voice', 'ecommerce-website-development': 'ecom', 'website-development': 'website', 'custom-web-development': 'website', 'seo-services': 'seo', 'aeo-geo-services': 'aeo', 'local-seo-google-business-profile': 'seo', 'crm-development': 'crm', 'ai-automation': 'ai', 'web-mobile-app-development': 'app'}
+PAGE_PRICE = {'ai-voice-agents': 'voice', 'ecommerce-website-development': 'ecom', 'website-development': 'website', 'custom-web-development': 'website', 'seo-services': 'seo', 'aeo-geo-services': 'aeo', 'local-seo-google-business-profile': 'seo', 'crm-development': 'crm', 'ai-automation': 'ai', 'web-mobile-app-development': 'app', 'shopify-store-development': 'shopify', 'reels-video-production': 'reels', 'ai-ad-creatives': 'adcreative'}
 def inr(a): return '₹' + f'{a:,}'
 def price_offer(key):
     n, a, per = PRICE_OF[key]
@@ -597,7 +601,7 @@ def build_pricing():
     crumbs = [('Home', '/'), ('Pricing', slug + '.html')]
     url = U + slug + '.html'
     answer = ('At By2Pixels in Bengaluru, a business website starts from ' + inr(9999) + ', SEO from ' + inr(6999) + ' per month, AEO and GEO (AI search optimisation) from ' + inr(6999) +
-              ' per month, AI automation from ' + inr(7999) + ', a mobile app from ' + inr(19999) + ' and a CRM from ' + inr(9999) + ', all plus taxes. E-commerce websites and AI voice agents are priced per project. You get a written quote after a free call.')
+              ' per month, AI automation from ' + inr(7999) + ', a mobile app from ' + inr(19999) + ' and a CRM from ' + inr(9999) + ', all plus taxes. E-commerce websites, Shopify stores, AI voice agents, reels and video production and AI ad creatives are priced per project. You get a written quote after a free call.')
     catalog = {'@type': 'OfferCatalog', '@id': url + '#prices', 'name': 'By2Pixels starting prices', 'itemListElement': [price_offer(k) for k, n, a, *_ in PRICES if a]}
     h = head(slug, d, crumbs, [BUSINESS, catalog, faq_schema(d['faqs'], url)]) + subnav([('prices', 'Prices'), ('factors', 'What changes the price'), ('faq', 'FAQ'), ('contact', 'Contact')]) + '\n<main id="main">\n'
     h += hero(slug, d, crumbs, None, [], 'Pricing')
@@ -701,10 +705,16 @@ def llms_txt():
           '## Optional', '', f'- [Privacy policy]({U}privacy-policy)', f'- [Terms]({U}terms)', '']
     (root/'llms.txt').write_text('\n'.join(L))
 
+# pages merged or renamed on Dec 19 2026: old address -> the page that now covers it
+MERGED = {'creator-celebrity-sourcing': 'influencer-marketing', 'talent-ambassador-programs': 'influencer-marketing', 'influencer-contracts-negotiation': 'influencer-marketing',
+          'influencer-performance-tracking': 'influencer-marketing', 'lead-qualification': 'whatsapp-automation', 'ugc-video-production': 'reels-video-production'}
 def redirects():
     # permanent 301s from the old .html addresses to the clean URLs (the host's own .html handling only sends a temporary 307)
     pages = list(HUBS) + [s for subs in HUBS.values() for s in subs] + ['pricing', 'about-us', 'why-choose-us', 'privacy-policy', 'terms']
-    (root/'_redirects').write_text('/index.html / 301\n' + ''.join(f'/{p}.html /{p} 301\n' for p in pages))
+    merged = ''.join(f'/{o} /{n} 301\n/{o}.html /{n} 301\n' for o, n in MERGED.items())
+    (root/'_redirects').write_text('/index.html / 301\n' + merged + ''.join(f'/{p}.html /{p} 301\n' for p in pages))
+    for o in MERGED:  # the old built files must go, or the host would keep serving them
+        (root/f'{o}.html').unlink(missing_ok=True)
 
 if __name__ == '__main__':
     build_home()
