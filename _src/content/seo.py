@@ -188,15 +188,15 @@ page('ai-chatbots-voice-bots', kw='AI chatbot development in Bengaluru', title='
   faqs=[('Where can an AI chatbot be used?', 'On your website, WhatsApp, Instagram and phone lines, wherever customers ask you questions.'),
         ('Will the chatbot sound like my business?', 'Yes. Scripts and answers are written around your services, prices and tone, and tested before launch.'),
         ('Can the bot hand over to a person?', 'Yes. When a question needs a human, the conversation is passed to your team with the details already collected.')])
-page('whatsapp-automation', kw='WhatsApp automation for business', title='WhatsApp Business Automation & Chatbot | By2Pixels',
-  desc='WhatsApp Business API automation: instant replies, catalogues, broadcasts, lead capture, bookings and reminders on the app your customers check first.',
-  h1=['WhatsApp automation', 'for business'],
+page('whatsapp-automation', kw='WhatsApp automation for business', title='WhatsApp Automation Company in Bangalore | By2Pixels',
+  desc='WhatsApp automation in Bangalore (Bengaluru): instant replies, catalogues, broadcasts, lead capture, bookings and reminders on the WhatsApp Business API.',
+  h1=['WhatsApp automation', 'company in Bangalore'],
   faqs=[('Do I need the WhatsApp Business API?', 'For automation at scale, yes. We help set up the WhatsApp Business API on your number and connect it to the bot.'),
         ('Can WhatsApp send automatic replies and reminders?', 'Yes. The bot replies instantly, shares catalogues, books appointments and sends reminders and updates.'),
         ('Can I send broadcast messages?', 'Yes, to customers who have opted in, following WhatsApp’s messaging rules.')])
-page('instagram-automation', kw='Instagram DM automation', title='Instagram DM & Comment Automation | By2Pixels Bengaluru',
-  desc='Instagram automation that replies to comments and DMs instantly, sends prices and links, captures leads and hands hot conversations to your team.',
-  h1=['Instagram DM', 'automation'],
+page('instagram-automation', kw='Instagram DM automation', title='Instagram DM Automation in Bangalore | By2Pixels',
+  desc='Instagram DM automation in Bangalore (Bengaluru): instant replies to comments and DMs with prices and links, lead capture and hand-off to your team.',
+  h1=['Instagram DM automation', 'in Bangalore'],
   faqs=[('How does comment-to-DM automation work?', 'When someone comments a keyword like “price” on a post or reel, they automatically get a DM with the details or a booking link.'),
         ('Is Instagram automation allowed?', 'Yes, when it uses Instagram’s official messaging tools, which is how we set it up.'),
         ('Can the leads go into my CRM?', 'Yes. Names and contact details collected in the DM can be sent to your CRM or a spreadsheet.')])
@@ -218,9 +218,9 @@ page('appointment-reminders', kw='automated appointment reminders', title='Autom
   faqs=[('How do appointment reminders reduce no-shows?', 'Customers are reminded at the right times and can confirm or reschedule in one tap, so empty slots can be refilled.'),
         ('Which channels can reminders use?', 'WhatsApp, SMS and email.'),
         ('When are reminders sent?', 'On a schedule you choose, for example a day before and a few hours before the appointment.')])
-page('review-generation', kw='Google review generation', title='Google Review Generation for Local Businesses | By2Pixels',
+page('review-generation', kw='Google review generation', title='Google Review Generation in Bangalore | By2Pixels',
   desc='Automated Google review requests after every visit or purchase, so happy customers leave 5-star reviews and your business climbs in Google Maps.',
-  h1=['Google review', 'generation'],
+  h1=['Google review generation', 'in Bangalore'],
   faqs=[('How do you get more Google reviews?', 'We send a short, friendly review request by WhatsApp, SMS or email right after a good visit or purchase, with a one-tap link to your Google review page.'),
         ('Is it allowed to ask customers for reviews?', 'Yes. Google allows asking for reviews. It does not allow buying reviews or offering rewards for them, and we never do.'),
         ('Do more reviews help local SEO?', 'Yes. The number, quality and freshness of reviews are among the signals for ranking in Google Maps.')])

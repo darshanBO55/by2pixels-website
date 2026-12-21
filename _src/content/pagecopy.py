@@ -467,7 +467,7 @@ C['ai-chatbots-voice-bots'] = dict(
 
 C['whatsapp-automation'] = dict(
   kw='WhatsApp automation company in Bangalore',
-  h1=['WhatsApp automation', 'for business'],
+  h1=['WhatsApp automation', 'company in Bangalore'],
   tag='Instant replies on the app your customers message first.',
   sub='WhatsApp Business API automation that answers questions, shares your catalogue, books appointments and sends broadcasts to customers who have opted in.',
   h2='Your busiest channel, answered in seconds',
@@ -495,7 +495,7 @@ C['whatsapp-automation'] = dict(
 
 C['instagram-automation'] = dict(
   kw='Instagram DM automation',
-  h1=['Instagram DM', 'automation'],
+  h1=['Instagram DM automation', 'in Bangalore'],
   tag='Every comment and DM answered straight away.',
   sub='When someone comments "price" on a reel or sends a DM, they get a reply with the details, a link or a booking slot, and you get their contact details as a lead.',
   h2='Turn comments and DMs into leads automatically',
@@ -572,7 +572,7 @@ C['appointment-reminders'] = dict(
 
 C['review-generation'] = dict(
   kw='Google review generation',
-  h1=['Google review', 'generation'],
+  h1=['Google review generation', 'in Bangalore'],
   tag='More Google reviews from the customers you already serve.',
   sub='An automatic review request by WhatsApp, SMS or email after every visit or purchase, with a one-tap link to your Google review page.',
   h2='Ask every customer at the right moment',
