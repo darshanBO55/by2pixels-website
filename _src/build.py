@@ -609,10 +609,10 @@ def build_pricing():
     h += f'''
 <section class="sec light" id="offer">
   <div class="wrap">
-    {sec_head('New Year offer', 'A business website for <span class="g">₹7,999</span>', 'Our starter website package is ₹2,000 off for the New Year. Same package, same quality, delivered in two weeks.', center=True)}
+    {sec_head('New Year offer', 'A business website for <span class="g">₹7,999</span>', 'Our starter website package is ₹2,000 off for the New Year, until 15 January 2027. Same package, same quality, delivered in two weeks.', center=True)}
     <div class="offer" data-r>
       <div class="offer__card"><span class="pill">New Year offer <span class="dot"></span></span>
-        <p class="offer__price"><s>₹9,999</s>₹7,999</p><p>plus taxes (GST)</p>
+        <p class="offer__price"><s>₹9,999</s>₹7,999</p><p>plus taxes (GST) · offer ends 15 January 2027</p>
         <ul><li>8 to 10 pages, designed for mobile first</li><li>1 year of hosting included</li><li>Basic SEO setup, so Google can find and read every page</li><li>Live within 2 weeks of getting your content</li></ul>
         <div class="offer__cta"><a class="btn" href="https://wa.me/919731356699?text=Hi%20By2Pixels%2C%20I%20want%20the%20New%20Year%20website%20offer%20at%20%E2%82%B97%2C999." target="_blank" rel="noopener">Claim on WhatsApp {{{{i:arrow-right}}}}</a><a class="btn btn--ghost" href="#contact">Send an enquiry</a></div></div>
       <div class="offer__x"><h3>Not included in this package</h3><p>So your quote has no surprises, these are priced separately if you need them:</p>
