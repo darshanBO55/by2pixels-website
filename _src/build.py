@@ -295,7 +295,7 @@ def head(slug, d, crumbs, extra_graph):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261219b">
+<link rel="stylesheet" href="assets/css/style.css?v=20261223">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body class="inner">
@@ -603,10 +603,24 @@ def build_pricing():
     answer = ('At By2Pixels in Bengaluru, a business website starts from ' + inr(9999) + ', SEO from ' + inr(6999) + ' per month, AEO and GEO (AI search optimisation) from ' + inr(6999) +
               ' per month, AI automation from ' + inr(7999) + ', a mobile app from ' + inr(19999) + ' and a CRM from ' + inr(9999) + ', all plus taxes. E-commerce websites, Shopify stores, AI voice agents, reels and video production and AI ad creatives are priced per project. You get a written quote after a free call.')
     catalog = {'@type': 'OfferCatalog', '@id': url + '#prices', 'name': 'By2Pixels starting prices', 'itemListElement': [price_offer(k) for k, n, a, *_ in PRICES if a]}
-    h = head(slug, d, crumbs, [BUSINESS, catalog, faq_schema(d['faqs'], url)]) + subnav([('prices', 'Prices'), ('factors', 'What changes the price'), ('faq', 'FAQ'), ('contact', 'Contact')]) + '\n<main id="main">\n'
+    h = head(slug, d, crumbs, [BUSINESS, catalog, faq_schema(d['faqs'], url)]) + subnav([('offer', 'New Year offer'), ('prices', 'Prices'), ('factors', 'What changes the price'), ('faq', 'FAQ'), ('contact', 'Contact')]) + '\n<main id="main">\n'
     h += hero(slug, d, crumbs, None, [], 'Pricing')
     cards = ''.join(f'''<article class="pcard price" data-r><h3>{E(n)}</h3><p class="price__a">{f'<span>Starting from</span> <b>{inr(a)}</b>' + (f'<em>/{per}</em>' if per else '') + '<em>+ taxes</em>' if a else '<b class="price__ask">Contact for price</b>'}</p><p>{E(t)}</p>{f'<a class="link" href="{l}.html">About this service {{{{i:arrow-right}}}}</a>' if l else ''}</article>''' for k, n, a, per, l, t in PRICES)
     h += f'''
+<section class="sec light" id="offer">
+  <div class="wrap">
+    {sec_head('New Year offer', 'A business website for <span class="g">₹7,999</span>', 'Our starter website package is ₹2,000 off for the New Year. Same package, same quality, delivered in two weeks.', center=True)}
+    <div class="offer" data-r>
+      <div class="offer__card"><span class="pill">New Year offer <span class="dot"></span></span>
+        <p class="offer__price"><s>₹9,999</s>₹7,999</p><p>plus taxes (GST)</p>
+        <ul><li>8 to 10 pages, designed for mobile first</li><li>1 year of hosting included</li><li>Basic SEO setup, so Google can find and read every page</li><li>Live within 2 weeks of getting your content</li></ul>
+        <div class="offer__cta"><a class="btn" href="https://wa.me/919731356699?text=Hi%20By2Pixels%2C%20I%20want%20the%20New%20Year%20website%20offer%20at%20%E2%82%B97%2C999." target="_blank" rel="noopener">Claim on WhatsApp {{{{i:arrow-right}}}}</a><a class="btn btn--ghost" href="#contact">Send an enquiry</a></div></div>
+      <div class="offer__x"><h3>Not included in this package</h3><p>So your quote has no surprises, these are priced separately if you need them:</p>
+        <ul><li>Domain name (or use the one you already have)</li><li>Payment gateway or online store</li><li>Google Analytics and conversion tracking setup</li><li>Full on-page SEO and monthly SEO</li><li>AI chatbot or WhatsApp automation</li><li>Custom dashboards or members areas</li></ul>
+        <p>Need any of these? Ask on the free call and we put them in one written quote.</p></div>
+    </div>
+  </div>
+</section>
 <section class="sec dark grid-bg" id="prices">
   <div class="wrap">
     {sec_head('Starting prices', 'What it <span class="g">costs</span>', answer)}
