@@ -62,7 +62,9 @@ C['ecommerce-website-development'] = dict(
 
 C['landing-page-design'] = dict(
   kw='landing page design company in Bangalore',
-  h1=['Landing page design', 'for ads and leads'],
+  title='Landing Page Design in Bangalore for Ads & Leads | By2Pixels',
+  desc='Landing page design in Bangalore (Bengaluru) for Google and Meta ads: one page, one offer, a fast mobile layout and every enquiry tracked.',
+  h1=['Landing page design', 'in Bangalore'],
   tag='One page, one offer, one thing for the visitor to do.',
   sub='We design and build landing pages for Google and Meta ad campaigns, launches and offers, matched to the ad people clicked and set up to track every enquiry.',
   h2='Why your ads need their own landing page',
@@ -84,7 +86,9 @@ C['landing-page-design'] = dict(
         ('What makes a landing page convert well?', 'A headline that matches the ad, a clear offer, proof such as reviews or client logos, a short form and a page that loads quickly on mobile.'),
         ('Do you A/B test landing pages?', 'Yes. We can test headlines, offers and forms to find the version that brings the most leads.'),
         ('Will the landing page track conversions?', 'Yes. We connect form submissions and calls to Google Ads, Meta and Google Analytics so you can see which ads bring leads.'),
-        ('Do you write the content as well?', 'Yes. We write the headline, sections and form text, based on your offer and what your customers usually ask.')])
+        ('Do you write the content as well?', 'Yes. We write the headline, sections and form text, based on your offer and what your customers usually ask.'),
+        ('Can you build a landing page for a website you did not make?', 'Yes. The page can sit on your existing domain or a subdomain, so your main website stays as it is.'),
+        ('How much does a landing page cost in Bangalore?', 'It depends on the length of the page, whether we write the copy and which tools it connects to. Tell us about your campaign and we will send a fixed quote.')])
 
 C['ux-ui-design'] = dict(
   kw='UI UX design company in Bangalore',
@@ -272,9 +276,11 @@ C['social-media-marketing'] = dict(
 
 C['linkedin-b2b-marketing'] = dict(
   kw='LinkedIn marketing agency in Bangalore',
-  h1=['LinkedIn and B2B marketing', 'in Bangalore'],
+  title='LinkedIn Marketing Agency in Bangalore | B2B Leads | By2Pixels',
+  desc='LinkedIn marketing agency in Bangalore (Bengaluru) for B2B companies: LinkedIn ads, founder and company page content, and account-based campaigns.',
+  h1=['LinkedIn marketing agency', 'in Bangalore'],
   tag='Reach the people who sign off the budget.',
-  sub='LinkedIn ads, founder and company content, account-based campaigns and gated resources for B2B companies with long sales cycles and high-value deals.',
+  sub='We help B2B companies in Bangalore win leads on LinkedIn with ads, founder and company content, account-based campaigns and downloadable resources, built for long sales cycles and high-value deals.',
   h2='B2B marketing for how businesses buy',
   p=('B2B buyers rarely buy after one ad. They read, compare and bring in colleagues over weeks or months before they talk to sales. '
      'We help you stay in front of them through that whole time: regular posts from your founder and company page, LinkedIn ads aimed at the right job titles and companies, and useful resources that turn readers into leads your sales team can follow up.'),
@@ -293,7 +299,9 @@ C['linkedin-b2b-marketing'] = dict(
         ('Do you manage founder or company LinkedIn profiles?', 'Yes. We plan and write content for founder and company pages to build trust with decision-makers.'),
         ('Can you run LinkedIn ads?', 'Yes. We set up and manage LinkedIn ad campaigns, including lead gen forms and conversion tracking.'),
         ('Are LinkedIn ads expensive?', 'Clicks cost more on LinkedIn than on Meta, but you reach exactly the decision-makers you want. For high-value B2B deals that usually makes the cost worth it.'),
-        ('Do you work with companies outside India?', 'Yes. We run B2B campaigns for clients in India, the UK, the USA and Australia.')])
+        ('Do you work with companies outside India?', 'Yes. We run B2B campaigns for clients in India, the UK, the USA and Australia.'),
+        ('How long does LinkedIn marketing take to work?', 'Ads can start bringing leads soon after launch. Content takes longer, because people need to see your posts regularly before they trust you, so plan for months of steady posting.'),
+        ('How much does a LinkedIn marketing agency cost in Bangalore?', 'It depends on whether you need ads, content or both, and how many profiles we manage. Ad spend is paid directly to LinkedIn and is separate from our fee. Contact us for a quote.')])
 
 C['email-crm-marketing'] = dict(
   kw='email marketing agency in Bangalore',
@@ -322,8 +330,10 @@ C['email-crm-marketing'] = dict(
         ('Can emails be sent on WhatsApp too?', 'We can pair email with WhatsApp messages through our WhatsApp automation, so customers hear from you on the channel they prefer.')])
 
 C['analytics-reporting'] = dict(
-  kw='marketing analytics and reporting services',
-  h1=['Marketing analytics', 'and reporting'],
+  kw='marketing analytics services in Bangalore',
+  title='Marketing Analytics & Reporting Dashboards in Bangalore | By2Pixels',
+  desc='Marketing analytics in Bangalore (Bengaluru): Google Analytics 4, conversion tracking and a clear monthly dashboard of traffic, leads and cost per lead.',
+  h1=['Marketing analytics', 'and reporting in Bangalore'],
   tag='Know which marketing brings in customers.',
   sub='Google Analytics 4, Tag Manager and conversion tracking, plus one monthly dashboard that shows traffic, leads, cost per lead and sales across every channel.',
   h2='Reports that tell you what to do next',
@@ -344,7 +354,9 @@ C['analytics-reporting'] = dict(
         ('What will my monthly report show?', 'Traffic, leads, cost per lead, sales where they can be tracked, and what we plan to change next, in plain language.'),
         ('Can you combine data from different channels?', 'Yes. We bring website, ads and social data into one dashboard so you can compare channels side by side.'),
         ('Can you track WhatsApp and phone enquiries?', 'Yes. Clicks on call and WhatsApp buttons are tracked as conversions, and call tracking can be added for phone leads.'),
-        ('Can you fix tracking that someone else set up?', 'Yes. We audit the existing setup, fix what is broken and remove duplicate or missing events.')])
+        ('Can you fix tracking that someone else set up?', 'Yes. We audit the existing setup, fix what is broken and remove duplicate or missing events.'),
+        ('Can GA4 show data from before it was installed?', 'No. Google Analytics only records visits from the day it is set up, so it is worth installing it before you start spending on ads.'),
+        ('Who owns the analytics accounts?', 'You do. We set everything up in your own Google accounts and work with the access you give us.')])
 
 # ---------------- influencer marketing ----------------
 C['influencer-marketing'] = dict(
@@ -517,7 +529,9 @@ C['instagram-automation'] = dict(
         ('Is Instagram automation allowed?', 'Yes, when it uses Instagram\'s official messaging tools, which is how we set it up.'),
         ('Do I need a business or creator account?', 'Yes. Automation works on Instagram professional accounts linked to a Facebook page.'),
         ('Can the leads go into my CRM?', 'Yes. Names and contact details collected in the DM can be sent to your CRM or a spreadsheet.'),
-        ('Can I still reply to DMs myself?', 'Yes. Your team can take over any conversation, and the bot steps back.')])
+        ('Can I still reply to DMs myself?', 'Yes. Your team can take over any conversation, and the bot steps back.'),
+        ('Can I send bulk DMs to all my followers?', 'No. Instagram\'s official tools are for people who comment or message you first. Tools that mass-message strangers break Instagram\'s rules and can get an account restricted.'),
+        ('How much does Instagram automation cost?', 'It depends on how many keywords and chat flows you need and which tools it connects to. Tell us how your DMs work today and we will send a quote.')])
 
 C['automated-booking-systems'] = dict(
   kw='online appointment booking system',
@@ -572,6 +586,7 @@ C['appointment-reminders'] = dict(
 
 C['review-generation'] = dict(
   kw='Google review generation',
+  desc='Google review generation in Bangalore (Bengaluru): an automatic, friendly review request to every customer after a visit or purchase, within Google rules.',
   h1=['Google review generation', 'in Bangalore'],
   tag='More Google reviews from the customers you already serve.',
   sub='An automatic review request by WhatsApp, SMS or email after every visit or purchase, with a one-tap link to your Google review page.',
@@ -594,7 +609,9 @@ C['review-generation'] = dict(
         ('Is it allowed to ask customers for reviews?', 'Yes. Google allows asking for reviews. It does not allow buying reviews, offering rewards for them or asking only happy customers, and we never do any of these.'),
         ('Do more reviews help local SEO?', 'Yes. The number, quality and freshness of reviews are among the signals for ranking in Google Maps.'),
         ('What if a customer leaves a bad review?', 'You are alerted straight away so you can reply publicly and contact the customer to sort it out. A good reply often matters as much as the review.'),
-        ('Can you collect reviews on other platforms?', 'Yes. Requests can link to Facebook, Practo, Justdial or other review sites that matter in your industry.')])
+        ('Can you collect reviews on other platforms?', 'Yes. Requests can link to Facebook, Practo, Justdial or other review sites that matter in your industry.'),
+        ('Do I need a verified Google Business Profile first?', 'Yes. Reviews are collected on your Google Business Profile, so it should be verified before you start. We can help you set it up.'),
+        ('Can you remove bad Google reviews?', 'Nobody can remove a genuine review for you. If a review breaks Google\'s policies, such as spam or a review from someone who was never a customer, we can help you report it.')])
 
 # ---------------- company pages ----------------
 C['about-us'] = dict(
@@ -810,3 +827,55 @@ C['ai-ad-creatives'] = dict(
         ('Do I still need a photo shoot?', 'For some brands, an occasional shoot is still useful for hero images. AI creatives help you make many more variations between shoots.'),
         ('Can you make AI video ads?', 'Yes. We make short AI-assisted video ads and motion graphics for reels, stories and shorts.'),
         ('How much do AI ad creatives cost?', 'AI ad creatives are priced per project or per month, depending on how many creatives and versions you need. Contact us for a quote.')])
+
+# ---------------- "Is it for you?" sections (24 Dec 2026) ----------------
+C['landing-page-design']['more'] = dict(
+  pill='Is it for you?', h2='Landing page, home page or full website?',
+  lead='A landing page is the right choice when you are paying for clicks or promoting one thing. Here is how to decide.',
+  cards=[('You run Google or Meta ads', 'Send each campaign to a page about that exact offer, so the click and the page match.'),
+         ('You are launching something', 'A new project, course, clinic service or product gets its own page while the main website stays the same.'),
+         ('You sell more than one service', 'One page per service keeps the message clear and shows which service brings enquiries.'),
+         ('You need leads on WhatsApp', 'The main button can open a WhatsApp chat with the message already filled in.'),
+         ('Your ads get clicks but few enquiries', 'The page is the first thing to check: the headline, the load time and the length of the form.'),
+         ('When you need a website first', 'If customers look you up by name and find nothing, start with a full website and add landing pages later.')],
+  note='Not sure which one fits? Send us your ad or offer and we will tell you what we would build.')
+C['linkedin-b2b-marketing']['more'] = dict(
+  pill='Is it for you?', h2='When LinkedIn is worth the money',
+  lead='LinkedIn clicks cost more than most channels, so it suits some businesses far better than others.',
+  cards=[('IT and software companies', 'Reach founders, CTOs and operations heads by job title and company size.'),
+         ('Manufacturers and suppliers', 'Get in front of purchase and plant managers who rarely search for new vendors.'),
+         ('Consultants and professional firms', 'Regular posts from the founder show how you think before the first call.'),
+         ('Companies selling abroad', 'Target buyers by country and industry from Bangalore, without a local sales team.'),
+         ('Ads, content or both', 'Ads bring reach quickly. Content builds trust slowly. Most B2B companies do best with a small amount of each.'),
+         ('When to choose another channel', 'If you sell low-priced products to consumers, Meta and Google ads usually bring cheaper leads.')],
+  note='Tell us who you sell to and we will say honestly whether LinkedIn is the right place to start.')
+C['analytics-reporting']['more'] = dict(
+  pill='Is it for you?', h2='Signs your tracking needs work',
+  lead='You do not need to be a data person to spot these. If two or more sound familiar, start with a tracking audit.',
+  cards=[('Your numbers do not match', 'Google Ads, Meta and Analytics count conversions in different ways. We set up one agreed number for enquiries.'),
+         ('Only page views are tracked', 'Page views do not pay the bills. Calls, WhatsApp clicks, forms and sales should be recorded too.'),
+         ('You cannot name your best channel', 'If you do not know where last month\'s customers came from, you cannot choose where to spend next.'),
+         ('Your website was rebuilt', 'Tracking often breaks when a site is redesigned, and nobody notices until a report looks empty.'),
+         ('You pay for ads without conversion data', 'Google and Meta use conversion data to find similar customers, so missing data makes ads less effective.'),
+         ('Reports arrive but nothing changes', 'A useful report ends with a decision: what to stop, what to keep and what to try.')],
+  note='We can start with a one-time audit and setup, or handle reporting every month.')
+C['instagram-automation']['more'] = dict(
+  pill='Is it for you?', h2='Who gets the most from DM automation',
+  lead='It works best when people already comment on your posts or message you with the same few questions.',
+  cards=[('Fashion, jewellery and home brands', 'Reply to "price?" and "available?" with the product link and sizes while the buyer is still interested.'),
+         ('Salons, clinics and gyms', 'Share the service list and open booking slots straight inside the chat.'),
+         ('Coaches and educators', 'Send the guide, webinar link or course details to everyone who comments the keyword.'),
+         ('Restaurants and cafes', 'Answer menu, location and table questions without keeping someone on the phone.'),
+         ('Works with paid and creator reels', 'Add a keyword to a reel you are promoting so its comments turn into chats you can follow up.'),
+         ('When to wait', 'If your posts get very few comments or DMs, work on your content first. Automation answers interest, it does not create it.')],
+  note='Send us your Instagram handle and we will suggest the first two or three keywords to set up.')
+C['review-generation']['more'] = dict(
+  pill='Do it right', h2='Asking for Google reviews, done properly',
+  lead='A few simple habits bring in more genuine reviews and keep your profile safe.',
+  cards=[('Ask everyone', 'Send the same request to every customer. Google does not allow asking only the happy ones.'),
+         ('Ask soon', 'The best time is the same day, while the visit or delivery is still fresh.'),
+         ('Make it one tap', 'Use your direct review link or a QR code at the counter, so nobody has to search for you.'),
+         ('Never offer a reward', 'Discounts or gifts for reviews break Google\'s rules and can get reviews removed.'),
+         ('Reply to each one', 'A short, polite reply shows future customers that someone is listening.'),
+         ('Keep it steady', 'A few new reviews every week look more natural and stay more useful than a burst once a year.')],
+  note='You can do all of this by hand. We automate it so it still happens on your busiest days.')

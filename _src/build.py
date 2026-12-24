@@ -38,7 +38,7 @@ def _sec(o, n, **k):
     return {'cls': '', 'eyebrow': k.get('eyebrow', ''), 'h2': k.get('h2', ''), 'p': k.get('p', ''), 'cards': [list(c) for c in k.get('cards', [])], 'links': [], 'steps': [], 'paras': []}
 for slug, c in COPY.items():
     o = OLD[slug]; d = P[slug]
-    for key in ('h1', 'tag', 'kw', 'desc', 'title', 'faqs'):
+    for key in ('h1', 'tag', 'kw', 'desc', 'title', 'faqs', 'more'):
         if key in c: d[key] = c[key]
     if 'sub' in c: o['sub'] = c['sub']
     secs = [s for s in o['sections'] if s['cls'] != 'stats-band']
@@ -248,7 +248,7 @@ ORG = {'@type': 'Organization', '@id': U + '#org', 'name': 'By2Pixels', 'alterna
        'email': 'contact@by2pixels.com', 'telephone': '+91-9731356699',
        'areaServed': ['India', 'United Kingdom', 'United States', 'Australia'],
        'knowsAbout': ['Website development', 'E-commerce website development', 'Search engine optimisation (SEO)', 'Google Ads', 'Meta ads', 'Social media marketing', 'LinkedIn B2B marketing', 'Shopify store development', 'Influencer marketing', 'Reels and video production', 'WhatsApp automation', 'Instagram DM automation', 'AI chatbots', 'AI voice agents', 'AI ad creatives', 'Appointment booking automation'],
-       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/company/by2pixels/']}
+       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/company/by2pixels/', 'https://clutch.co/profile/by2pixels', 'https://www.goodfirms.co/company/by2pixels']}
 
 def head(slug, d, crumbs, extra_graph):
     url = U + slug + '.html'
@@ -295,7 +295,7 @@ def head(slug, d, crumbs, extra_graph):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261223">
+<link rel="stylesheet" href="assets/css/style.css?v=20261224">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body class="inner">
@@ -426,6 +426,28 @@ def price_note(slug):
 BUSINESS = {'@type': ['ProfessionalService', 'LocalBusiness'], '@id': U + '#business', 'name': 'By2Pixels', 'url': U, 'telephone': '+91-9731356699', 'email': 'contact@by2pixels.com', 'image': U + 'assets/img/share.jpg',
   'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru', 'addressRegion': 'Karnataka', 'addressCountry': 'IN'}}
 
+# links between service pages in different hubs (the related cards only cover the page's own hub)
+ALSO = {
+  'google-meta-ads': [('landing-page-design', 'landing page design for ads'), ('analytics-reporting', 'conversion tracking and reporting')],
+  'seo-services': [('review-generation', 'Google review generation'), ('analytics-reporting', 'marketing analytics and reporting')],
+  'local-seo-google-business-profile': [('review-generation', 'automated Google review requests')],
+  'social-media-marketing': [('instagram-automation', 'Instagram DM automation')],
+  'reels-video-production': [('instagram-automation', 'Instagram comment-to-DM automation')],
+  'influencer-campaign-management': [('instagram-automation', 'Instagram DM automation')],
+  'ai-ad-creatives': [('landing-page-design', 'landing page design'), ('google-meta-ads', 'Google and Meta ads management')],
+  'crm-development': [('linkedin-b2b-marketing', 'LinkedIn marketing for B2B companies')],
+  'custom-web-development': [('linkedin-b2b-marketing', 'LinkedIn and B2B marketing'), ('analytics-reporting', 'GA4 and conversion tracking')],
+  'ecommerce-website-development': [('analytics-reporting', 'sales tracking and dashboards'), ('review-generation', 'automated review requests')],
+  'landing-page-design': [('google-meta-ads', 'Google and Meta ads'), ('linkedin-b2b-marketing', 'LinkedIn ads for B2B')],
+  'linkedin-b2b-marketing': [('landing-page-design', 'landing pages for LinkedIn ads'), ('crm-development', 'a custom CRM for your sales team')],
+  'analytics-reporting': [('landing-page-design', 'landing page design'), ('crm-development', 'CRM development')],
+  'instagram-automation': [('social-media-marketing', 'social media marketing'), ('reels-video-production', 'reels production')],
+  'review-generation': [('local-seo-google-business-profile', 'local SEO and Google Business Profile services')],
+}
+def also(slug):
+    ls = [f'<a class="tlink" href="{s}.html">{E(t)}</a>' for s, t in ALSO.get(slug, [])]
+    return f'<p class="lead also" data-r>Also works well with {" and ".join(ls)}.</p>' if ls else ''
+
 def build_service(slug):
     d = P[slug]; o = OLD[slug]; family = hub_of(slug)
     secs = [s for s in o['sections'] if s['cls'] != 'stats-band']
@@ -468,6 +490,7 @@ def build_service(slug):
   <div class="wrap">
     {sec_head('More ' + HUB_NAMES[family], f'Related <span class="g">{E(HUB_NAMES[family])}</span> services', 'Services that work well alongside ' + name_of(slug) + '.', center=True)}
     {svc_cards(sibs)}
+    {also(slug)}
     <p class="more"><a class="link" href="{family}.html">All {E(HUB_NAMES[family])} services {{{{i:arrow-right}}}}</a></p>
   </div>
 </section>
@@ -707,6 +730,8 @@ def llms_txt():
          '- Email: contact@by2pixels.com',
          '- Instagram: https://www.instagram.com/by2pixels/',
          '- LinkedIn: https://www.linkedin.com/company/by2pixels/',
+         '- Clutch: https://clutch.co/profile/by2pixels',
+         '- GoodFirms: https://www.goodfirms.co/company/by2pixels',
          '- Clients include Relgrow, MBQS (UK), Sri Sai Gold Palace, Samson Solar Energy, Detailing Daddy, Clove Dental, Taneira, The Tribe, IAS BABA and MAAC.', '']
     for h, subs in HUBS.items():
         L += [f'## {HUB_NAMES[h]}', '', f'- [{HUB_NAMES[h]}]({U}{h}): {P[h]["desc"]}']
