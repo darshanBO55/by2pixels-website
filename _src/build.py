@@ -248,7 +248,7 @@ ORG = {'@type': 'Organization', '@id': U + '#org', 'name': 'By2Pixels', 'alterna
        'email': 'contact@by2pixels.com', 'telephone': '+91-9731356699',
        'areaServed': ['India', 'United Kingdom', 'United States', 'Australia'],
        'knowsAbout': ['Website development', 'E-commerce website development', 'Search engine optimisation (SEO)', 'Google Ads', 'Meta ads', 'Social media marketing', 'LinkedIn B2B marketing', 'Shopify store development', 'Influencer marketing', 'Reels and video production', 'WhatsApp automation', 'Instagram DM automation', 'AI chatbots', 'AI voice agents', 'AI ad creatives', 'Appointment booking automation'],
-       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/company/by2pixels/', 'https://clutch.co/profile/by2pixels', 'https://www.goodfirms.co/company/by2pixels']}
+       'sameAs': ['https://www.instagram.com/by2pixels/', 'https://www.linkedin.com/company/by2pixels/', 'https://x.com/by2pixels', 'https://clutch.co/profile/by2pixels', 'https://www.goodfirms.co/company/by2pixels']}
 
 def head(slug, d, crumbs, extra_graph):
     url = U + slug + '.html'
@@ -280,6 +280,7 @@ def head(slug, d, crumbs, extra_graph):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@by2pixels">
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{ds}">
 <meta name="twitter:image" content="{U}assets/img/share.jpg">
@@ -295,7 +296,7 @@ def head(slug, d, crumbs, extra_graph):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261224">
+<link rel="stylesheet" href="assets/css/style.css?v=20261230">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body class="inner">
@@ -730,6 +731,7 @@ def llms_txt():
          '- Email: contact@by2pixels.com',
          '- Instagram: https://www.instagram.com/by2pixels/',
          '- LinkedIn: https://www.linkedin.com/company/by2pixels/',
+         '- X: https://x.com/by2pixels',
          '- Clutch: https://clutch.co/profile/by2pixels',
          '- GoodFirms: https://www.goodfirms.co/company/by2pixels',
          '- Clients include Relgrow, MBQS (UK), Sri Sai Gold Palace, Samson Solar Energy, Detailing Daddy, Clove Dental, Taneira, The Tribe, IAS BABA and MAAC.', '']
