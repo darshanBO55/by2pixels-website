@@ -758,6 +758,16 @@ def redirects():
     for o in MERGED:  # the old built files must go, or the host would keep serving them
         (root/f'{o}.html').unlink(missing_ok=True)
 
+def check_csp():
+    # _headers only lets known inline scripts run. If one is edited, its new hash must go into script-src or Analytics stops.
+    import base64, hashlib, re
+    allowed = (root/'_headers').read_text()
+    for page in root.glob('*.html'):
+        for attrs, body in re.findall(r'<script([^>]*)>(.*?)</script>', page.read_text(), re.S):
+            if 'src=' in attrs or 'ld+json' in attrs: continue
+            digest = 'sha256-' + base64.b64encode(hashlib.sha256(body.encode()).digest()).decode()
+            if digest not in allowed: raise SystemExit(f"{page.name}: add '{digest}' to script-src in _headers")
+
 if __name__ == '__main__':
     build_home()
     for h in HUBS: build_hub(h)
@@ -770,4 +780,5 @@ if __name__ == '__main__':
     sitemap()
     llms_txt()
     redirects()
+    check_csp()
     print('built', 1 + len(HUBS) + sum(map(len, HUBS.values())) + 5, 'pages')
